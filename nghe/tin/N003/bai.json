@@ -1,0 +1,188 @@
+{
+ "id": "N003",
+ "loai": "tin",
+ "mang": "Chứng khoán, crypto",
+ "tuan": 1,
+ "chang": 1,
+ "ten": "Bitcoin giảm giá mạnh trong năm 2026",
+ "boiCanh": "Tin cuối năm 2026. Đây không phải lời khuyên mua bán.",
+ "tuMoi": [
+  {
+   "en": "digital",
+   "vi": "kỹ thuật số"
+  },
+  {
+   "en": "fall",
+   "vi": "giảm, rơi"
+  },
+  {
+   "en": "dollar",
+   "vi": "đô la"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Tin",
+   "en": "Bitcoin is digital money.",
+   "vi": "Bitcoin là tiền kỹ thuật số.",
+   "khoa": [
+    "digital",
+    "money"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Tin",
+   "en": "Its price fell a lot in 2026.",
+   "vi": "Giá của nó giảm nhiều trong năm 2026.",
+   "khoa": [
+    "price",
+    "fell"
+   ],
+   "mp3": "c02.mp3",
+   "doc": "Its price fell a lot in twenty twenty-six."
+  },
+  {
+   "n": 3,
+   "vai": "Tin",
+   "en": "At year end, it is under 50,000 dollars.",
+   "vi": "Cuối năm, nó dưới 50.000 đô la.",
+   "khoa": [
+    "under",
+    "dollars"
+   ],
+   "mp3": "c03.mp3",
+   "doc": "At year end, it is under fifty thousand dollars."
+  },
+  {
+   "n": 4,
+   "vai": "Tin",
+   "en": "In January 2026, it was about 87,000 dollars.",
+   "vi": "Tháng 1 năm 2026, nó khoảng 87.000 đô la.",
+   "khoa": [
+    "January",
+    "dollars"
+   ],
+   "mp3": "c04.mp3",
+   "doc": "In January twenty twenty-six, it was about eighty-seven thousand dollars."
+  },
+  {
+   "n": 5,
+   "vai": "Tin",
+   "en": "It fell about 43 percent.",
+   "vi": "Nó giảm khoảng 43%.",
+   "khoa": [
+    "fell",
+    "percent"
+   ],
+   "mp3": "c05.mp3",
+   "doc": "It fell about forty-three percent."
+  },
+  {
+   "n": 6,
+   "vai": "Tin",
+   "en": "That is close to half.",
+   "vi": "Gần một nửa.",
+   "khoa": [
+    "half"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Tin",
+   "en": "It also fell in 2025.",
+   "vi": "Năm 2025 nó cũng giảm.",
+   "khoa": [
+    "also",
+    "fell"
+   ],
+   "mp3": "c07.mp3",
+   "doc": "It also fell in twenty twenty-five."
+  },
+  {
+   "n": 8,
+   "vai": "Tin",
+   "en": "This is two bad years together.",
+   "vi": "Vậy là hai năm xấu liền nhau.",
+   "khoa": [
+    "bad",
+    "years"
+   ],
+   "mp3": "c08.mp3"
+  },
+  {
+   "n": 9,
+   "vai": "Tin",
+   "en": "Some people took a lot of money out.",
+   "vi": "Một số người đã rút nhiều tiền ra.",
+   "khoa": [
+    "people",
+    "money"
+   ],
+   "mp3": "c09.mp3"
+  },
+  {
+   "n": 10,
+   "vai": "Tin",
+   "en": "Nobody knows the price next year.",
+   "vi": "Không ai biết giá năm sau.",
+   "khoa": [
+    "Nobody",
+    "price"
+   ],
+   "mp3": "c10.mp3"
+  }
+ ],
+ "bac": [
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   1,
+   2,
+   3,
+   5,
+   7,
+   10
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ ],
+ "yChinh": {
+  "hoi": "Năm 2026 giá bitcoin thế nào?",
+  "chon": [
+   "Tăng gấp đôi",
+   "Gần như không đổi",
+   "Giảm gần một nửa"
+  ],
+  "dung": 2
+ },
+ "nguon": [
+  {
+   "ten": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-end-bumpy-2026-215406862.html",
+   "ngay": "2027-01-01"
+  },
+  {
+   "ten": "Yahoo Finance (24/7 Wall St.)",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-lost-nearly-half-value-175352124.html",
+   "ngay": "2026-12-26"
+  }
+ ],
+ "duyet": "chua"
+}

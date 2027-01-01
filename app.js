@@ -388,9 +388,12 @@ function renderHome(v) {
     h += '<button class="ng-link" data-go="ngmap"><b>Hành trình</b><span>Tuần ' + esc(tuan) + (TEN_TUAN[tuan] ? ': ' + TEN_TUAN[tuan] : '') + ' · đã học ' + roi + '/' + trong.length + '</span>' +
       '<span class="ng-bar" aria-hidden="true"><i style="width:' + Math.round(roi / Math.max(1, trong.length) * 100) + '%"></i></span></button>';
   }
+  h += '<button class="ng-link" data-act="tin"><b>Tin tuần này</b><span>Chính trị, kinh tế, crypto, AI, dạy Toán · tiếng Anh dễ</span></button>';
   h += nutBaiDo() + '<button class="ng-link" data-go="kho"><b>Kho luyện thêm</b><span>Thẻ câu, luyện nói, nhập vai, email, từ điển Toán</span></button>';
   v.innerHTML = h + canhBao();
 }
+
+TIN.gan({ ve: function () { if (VIEW === 'tin') render(); }, tocDo: function () { return NGS.tocDo; }, ic: IC });
 
 // ---------- Hành trình: bản đồ phim, mỗi tuần một bí ẩn ----------
 function renderNgmap(v) {
@@ -1085,7 +1088,7 @@ function emCopy() {
 var VIEW = 'home';
 function go(name) {
   if (name !== 'emx') { EMS.id = null; EMS.vals = {}; EMS.warned = false; }   // chữ Thầy gõ trong email mẫu không được giữ lại khi rời màn
-  spLeave(); BUOI.roi(); DO.roi(); RANH.roi(); VIEW = name; if (canSpeak) { try { speechSynthesis.cancel(); } catch (e) { /* bỏ qua */ } }
+  spLeave(); BUOI.roi(); DO.roi(); RANH.roi(); TIN.roi(); VIEW = name; if (canSpeak) { try { speechSynthesis.cancel(); } catch (e) { /* bỏ qua */ } }
   render();
   window.scrollTo(0, 0);
 }
@@ -1098,6 +1101,7 @@ function render() {
   else if (VIEW === 'nghx') BUOI.ve(v);
   else if (VIEW === 'ngdo') DO.ve(v);
   else if (VIEW === 'ngranh') RANH.ve(v);
+  else if (VIEW === 'tin') TIN.ve(v);
   else if (VIEW === 'lib') renderLib(v);
   else if (VIEW === 'math') renderMath(v);
   else if (VIEW === 'listen') renderListen(v);
@@ -1119,7 +1123,7 @@ function render() {
   }
   if (['listen', 'speak', 'nvm', 'em'].indexOf(VIEW) >= 0 || (VIEW === 'lib' && !LIB.open) || (VIEW === 'math' && !MATH.open)) v.insertAdjacentHTML('afterbegin', '<button class="ghost ng-back" data-go="kho">← Kho</button>');
   Array.prototype.forEach.call(document.querySelectorAll('nav button'), function (b) {
-    var on = b.dataset.go === (VIEW === 'nghx' || VIEW === 'ngdo' || VIEW === 'ngranh' ? 'home' : ['session', 'lib', 'math', 'listen', 'lx', 'lgen', 'speak', 'sx', 'nvm', 'em', 'emx'].indexOf(VIEW) >= 0 ? 'kho' : VIEW);
+    var on = b.dataset.go === (VIEW === 'nghx' || VIEW === 'ngdo' || VIEW === 'ngranh' || VIEW === 'tin' ? 'home' : ['session', 'lib', 'math', 'listen', 'lx', 'lgen', 'speak', 'sx', 'nvm', 'em', 'emx'].indexOf(VIEW) >= 0 ? 'kho' : VIEW);
     b.classList.toggle('on', on);
     if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
   });
@@ -1150,6 +1154,8 @@ function act(a, b) {
   if (a === 'ngdo') { lastAct = Date.now(); go('ngdo'); DO.mo(); RANH.napDe(NGS.dangDo ? NGS.dangDo.de : NG.deKeTiep(NGS)); return; }
   if (a === 'ngranh') { var br = baiHomNay(); if (!br || !br.m || VIEW !== 'home') return; go('ngranh'); RANH.mo(br.m); render(); return; }
   if (VIEW === 'ngranh' && a.indexOf('ra') === 0) { RANH.bam(a); return; }
+  if (a === 'tin') { go('tin'); TIN.mo(); return; }
+  if (VIEW === 'tin' && a.indexOf('ti') === 0) { TIN.bam(a, b); return; }
   if (a === 'nghoc') {
     var bh = baiHomNay(); if (!bh || !bh.m || VIEW !== 'home') return;
     lastAct = Date.now(); go('nghx'); BUOI.mo(bh.m.id); RANH.nap(bh.m.id); return;

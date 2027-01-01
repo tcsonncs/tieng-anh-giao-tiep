@@ -73,3 +73,8 @@ li.xong .ng-moc{background:var(--ok);color:var(--card)}
 li.nay .ng-moc{background:var(--pri);color:var(--pri-ink)}
 .ng-ten small{display:block;color:var(--mute);font-size:.94rem}
 li.xong .ng-ten small{color:var(--ok);font-weight:700}
+
+/* mục Tin */
+button.ng-dong.dang{background:var(--pri-soft)}
+button.ng-dong small{color:var(--mute)}
+main .card a{color:var(--soft-ink);text-underline-offset:3px}   /* link nguồn đọc được cả nền tối */

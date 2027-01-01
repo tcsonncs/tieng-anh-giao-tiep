@@ -1,0 +1,189 @@
+{
+ "id": "N004",
+ "loai": "tin",
+ "mang": "AI",
+ "tuan": 1,
+ "chang": 1,
+ "ten": "Mỹ siết bán chip AI cho Trung Quốc",
+ "boiCanh": "Tin cuối tháng 12 năm 2026.",
+ "tuMoi": [
+  {
+   "en": "chip",
+   "vi": "con chip"
+  },
+  {
+   "en": "rule",
+   "vi": "quy định"
+  },
+  {
+   "en": "law",
+   "vi": "luật"
+  },
+  {
+   "en": "company",
+   "vi": "công ty"
+  },
+  {
+   "en": "sign",
+   "vi": "ký"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Tin",
+   "en": "AI needs good computer chips.",
+   "vi": "AI cần chip máy tính tốt.",
+   "khoa": [
+    "computer",
+    "chips"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Tin",
+   "en": "American companies sell these chips.",
+   "vi": "Các công ty Mỹ bán loại chip này.",
+   "khoa": [
+    "companies",
+    "sell"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Tin",
+   "en": "The US Congress says yes to new rules.",
+   "vi": "Quốc hội Mỹ thông qua quy định mới.",
+   "khoa": [
+    "new",
+    "rules"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Tin",
+   "en": "The rules make it hard to sell to China.",
+   "vi": "Quy định làm cho việc bán sang Trung Quốc khó hơn.",
+   "khoa": [
+    "hard",
+    "China"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Tin",
+   "en": "Some chip machines are in the rules too.",
+   "vi": "Một số máy làm chip cũng nằm trong quy định.",
+   "khoa": [
+    "machines"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Tin",
+   "en": "Mr Trump does not like the rules.",
+   "vi": "Ông Trump không thích các quy định này.",
+   "khoa": [
+    "not",
+    "like"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Tin",
+   "en": "He will not sign them.",
+   "vi": "Ông ấy sẽ không ký.",
+   "khoa": [
+    "sign"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Tin",
+   "en": "But he will not stop them.",
+   "vi": "Nhưng ông ấy cũng không chặn.",
+   "khoa": [
+    "stop"
+   ],
+   "mp3": "c08.mp3"
+  },
+  {
+   "n": 9,
+   "vai": "Tin",
+   "en": "Maybe they will be law in January.",
+   "vi": "Có thể tháng Một chúng sẽ thành luật.",
+   "khoa": [
+    "law",
+    "January"
+   ],
+   "mp3": "c09.mp3"
+  },
+  {
+   "n": 10,
+   "vai": "Tin",
+   "en": "China is not happy about this.",
+   "vi": "Trung Quốc không vui về việc này.",
+   "khoa": [
+    "China",
+    "happy"
+   ],
+   "mp3": "c10.mp3"
+  }
+ ],
+ "bac": [
+  [
+   1,
+   3,
+   4
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   7,
+   10
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ ],
+ "yChinh": {
+  "hoi": "Quy định mới làm gì?",
+  "chon": [
+   "Tặng chip cho Trung Quốc",
+   "Làm cho việc bán chip sang Trung Quốc khó hơn",
+   "Cấm dùng AI ở trường"
+  ],
+  "dung": 1
+ },
+ "nguon": [
+  {
+   "ten": "NPR",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+   "ngay": "2026-12-21"
+  },
+  {
+   "ten": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+   "ngay": "2026-12-28"
+  }
+ ],
+ "duyet": "chua"
+}

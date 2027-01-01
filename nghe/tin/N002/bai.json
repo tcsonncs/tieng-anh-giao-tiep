@@ -1,0 +1,193 @@
+{
+ "id": "N002",
+ "loai": "tin",
+ "mang": "Kinh tế",
+ "tuan": 1,
+ "chang": 1,
+ "ten": "Kinh tế Việt Nam tăng nhanh",
+ "boiCanh": "Số liệu chín tháng đầu năm 2026.",
+ "tuMoi": [
+  {
+   "en": "economy",
+   "vi": "nền kinh tế"
+  },
+  {
+   "en": "grow",
+   "vi": "tăng trưởng"
+  },
+  {
+   "en": "percent",
+   "vi": "phần trăm"
+  },
+  {
+   "en": "industry",
+   "vi": "công nghiệp"
+  },
+  {
+   "en": "goal",
+   "vi": "mục tiêu"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Tin",
+   "en": "This is about money in Vietnam.",
+   "vi": "Đây là tin về tiền bạc ở Việt Nam.",
+   "khoa": [
+    "money"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Tin",
+   "en": "Vietnam's economy is growing fast.",
+   "vi": "Kinh tế Việt Nam đang tăng nhanh.",
+   "khoa": [
+    "economy",
+    "fast"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Tin",
+   "en": "It grew about 9 percent in nine months.",
+   "vi": "Nó tăng khoảng 9% trong chín tháng.",
+   "khoa": [
+    "percent",
+    "months"
+   ],
+   "mp3": "c03.mp3",
+   "doc": "It grew about nine percent in nine months."
+  },
+  {
+   "n": 4,
+   "vai": "Tin",
+   "en": "The months are January to September.",
+   "vi": "Đó là từ tháng Một đến tháng Chín.",
+   "khoa": [
+    "January",
+    "September"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Tin",
+   "en": "Then, in summer, it grew about 10 percent.",
+   "vi": "Riêng quý ba, nó tăng khoảng 10%.",
+   "khoa": [
+    "percent"
+   ],
+   "mp3": "c05.mp3",
+   "doc": "Then, in summer, it grew about ten percent."
+  },
+  {
+   "n": 6,
+   "vai": "Tin",
+   "en": "Industry grows the most.",
+   "vi": "Công nghiệp tăng nhiều nhất.",
+   "khoa": [
+    "Industry",
+    "most"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Tin",
+   "en": "Shops, hotels and other work also grow.",
+   "vi": "Cửa hàng, khách sạn và các dịch vụ khác cũng tăng.",
+   "khoa": [
+    "Shops",
+    "hotels"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Tin",
+   "en": "Vietnam sells many things to other countries.",
+   "vi": "Việt Nam bán nhiều hàng sang các nước khác.",
+   "khoa": [
+    "sells",
+    "countries"
+   ],
+   "mp3": "c08.mp3"
+  },
+  {
+   "n": 9,
+   "vai": "Tin",
+   "en": "The goal for the year is 10 percent.",
+   "vi": "Mục tiêu cả năm là 10%.",
+   "khoa": [
+    "goal",
+    "year"
+   ],
+   "mp3": "c09.mp3",
+   "doc": "The goal for the year is ten percent."
+  },
+  {
+   "n": 10,
+   "vai": "Tin",
+   "en": "We will know the year's number in January.",
+   "vi": "Tháng Một chúng ta sẽ biết con số cả năm.",
+   "khoa": [
+    "number",
+    "January"
+   ],
+   "mp3": "c10.mp3"
+  }
+ ],
+ "bac": [
+  [
+   2,
+   3,
+   9
+  ],
+  [
+   1,
+   2,
+   3,
+   5,
+   6,
+   9
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ ],
+ "yChinh": {
+  "hoi": "Kinh tế Việt Nam trong chín tháng thế nào?",
+  "chon": [
+   "Giảm nhẹ",
+   "Tăng khoảng 9%",
+   "Không đổi"
+  ],
+  "dung": 1
+ },
+ "nguon": [
+  {
+   "ten": "Vietnam News",
+   "url": "https://vietnamnews.vn/economy/1801156/nine-month-gdp-growth-hits-9-01-per-cent-closer-to-double-digit-target.html",
+   "ngay": "2026-10-03"
+  },
+  {
+   "ten": "VietnamPlus",
+   "url": "https://en.vietnamplus.vn/vietnams-gdp-estimated-to-grow-901-post353149.vnp",
+   "ngay": "2026-10-08"
+  }
+ ],
+ "duyet": "chua"
+}

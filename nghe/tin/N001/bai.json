@@ -1,0 +1,192 @@
+{
+ "id": "N001",
+ "loai": "tin",
+ "mang": "Chính trị",
+ "tuan": 1,
+ "chang": 1,
+ "ten": "Nga và Ukraine trao đổi tù binh",
+ "boiCanh": "Tin ngày 31 tháng 12 năm 2026.",
+ "tuMoi": [
+  {
+   "en": "war",
+   "vi": "chiến tranh"
+  },
+  {
+   "en": "prisoner",
+   "vi": "tù binh"
+  },
+  {
+   "en": "swap",
+   "vi": "trao đổi"
+  },
+  {
+   "en": "soldier",
+   "vi": "người lính"
+  },
+  {
+   "en": "fight",
+   "vi": "đánh nhau"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Tin",
+   "en": "Russia and Ukraine are at war.",
+   "vi": "Nga và Ukraine đang có chiến tranh.",
+   "khoa": [
+    "war"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Tin",
+   "en": "They swap prisoners before the new year.",
+   "vi": "Họ trao đổi tù binh trước năm mới.",
+   "khoa": [
+    "swap",
+    "prisoners"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Tin",
+   "en": "Many soldiers go home.",
+   "vi": "Nhiều người lính được về nhà.",
+   "khoa": [
+    "soldiers",
+    "home"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Tin",
+   "en": "A prisoner is a soldier from the other side.",
+   "vi": "Tù binh là người lính của phía bên kia.",
+   "khoa": [
+    "prisoner",
+    "side"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Tin",
+   "en": "On Wednesday, each side sends 350 people home.",
+   "vi": "Thứ Tư, mỗi bên cho 350 người về nhà.",
+   "khoa": [
+    "Wednesday",
+    "home"
+   ],
+   "mp3": "c05.mp3",
+   "doc": "On Wednesday, each side sends three hundred and fifty people home."
+  },
+  {
+   "n": 6,
+   "vai": "Tin",
+   "en": "On Thursday, they do the same again.",
+   "vi": "Thứ Năm, họ lại làm như vậy.",
+   "khoa": [
+    "Thursday",
+    "again"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Tin",
+   "en": "That is 700 people from each side.",
+   "vi": "Vậy là mỗi bên 700 người.",
+   "khoa": [
+    "each"
+   ],
+   "mp3": "c07.mp3",
+   "doc": "That is seven hundred people from each side."
+  },
+  {
+   "n": 8,
+   "vai": "Tin",
+   "en": "Both sides also stop fighting for two days.",
+   "vi": "Hai bên cũng ngừng bắn trong hai ngày.",
+   "khoa": [
+    "stop",
+    "fighting"
+   ],
+   "mp3": "c08.mp3"
+  },
+  {
+   "n": 9,
+   "vai": "Tin",
+   "en": "But each side says the other still fights.",
+   "vi": "Nhưng bên nào cũng nói bên kia vẫn đánh.",
+   "khoa": [
+    "still",
+    "fights"
+   ],
+   "mp3": "c09.mp3"
+  },
+  {
+   "n": 10,
+   "vai": "Tin",
+   "en": "America helps the two sides talk.",
+   "vi": "Mỹ giúp hai bên nói chuyện.",
+   "khoa": [
+    "helps",
+    "talk"
+   ],
+   "mp3": "c10.mp3"
+  }
+ ],
+ "bac": [
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   1,
+   2,
+   3,
+   5,
+   6,
+   8
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ ],
+ "yChinh": {
+  "hoi": "Tin này nói chính về điều gì?",
+  "chon": [
+   "Hai nước trao đổi tù binh",
+   "Hai nước ký hiệp ước hoà bình",
+   "Một trận đánh lớn"
+  ],
+  "dung": 0
+ },
+ "nguon": [
+  {
+   "ten": "France 24",
+   "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
+   "ngay": "2026-12-30"
+  },
+  {
+   "ten": "Euronews",
+   "url": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold",
+   "ngay": "2026-12-31"
+  }
+ ],
+ "duyet": "chua"
+}

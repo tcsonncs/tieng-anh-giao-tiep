@@ -1,0 +1,184 @@
+{
+ "id": "N005",
+ "loai": "tin",
+ "mang": "Dạy học Toán",
+ "tuan": 1,
+ "chang": 1,
+ "ten": "Giáo viên dùng AI, điểm Toán tăng",
+ "boiCanh": "Một nghiên cứu mới ở Mỹ, chưa qua bình duyệt.",
+ "tuMoi": [
+  {
+   "en": "tool",
+   "vi": "công cụ"
+  },
+  {
+   "en": "score",
+   "vi": "điểm số"
+  },
+  {
+   "en": "middle",
+   "vi": "ở giữa (middle school: cấp THCS)"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Tin",
+   "en": "This is a new study from America.",
+   "vi": "Đây là một nghiên cứu mới từ Mỹ.",
+   "khoa": [
+    "new",
+    "study"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Tin",
+   "en": "Some teachers use AI tools for their work.",
+   "vi": "Một số giáo viên dùng công cụ AI cho công việc.",
+   "khoa": [
+    "teachers",
+    "tools"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Tin",
+   "en": "In their schools, math scores went up.",
+   "vi": "Ở trường của họ, điểm Toán tăng lên.",
+   "khoa": [
+    "math",
+    "scores"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Tin",
+   "en": "Middle school students went up the most.",
+   "vi": "Học sinh cấp hai tăng nhiều nhất.",
+   "khoa": [
+    "Middle",
+    "most"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Tin",
+   "en": "Young children did not change much.",
+   "vi": "Trẻ nhỏ thay đổi không nhiều.",
+   "khoa": [
+    "Young",
+    "change"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Tin",
+   "en": "The study looked at more than 28,000 schools.",
+   "vi": "Nghiên cứu xem xét hơn 28.000 trường.",
+   "khoa": [
+    "schools"
+   ],
+   "mp3": "c06.mp3",
+   "doc": "The study looked at more than twenty-eight thousand schools."
+  },
+  {
+   "n": 7,
+   "vai": "Tin",
+   "en": "The AI tools are for teachers.",
+   "vi": "Công cụ AI này dành cho giáo viên.",
+   "khoa": [
+    "teachers"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Tin",
+   "en": "They cost under 4 dollars per student.",
+   "vi": "Giá dưới 4 đô la một học sinh.",
+   "khoa": [
+    "dollars",
+    "student"
+   ],
+   "mp3": "c08.mp3",
+   "doc": "They cost under four dollars per student."
+  },
+  {
+   "n": 9,
+   "vai": "Tin",
+   "en": "But the study is not checked by others.",
+   "vi": "Nhưng nghiên cứu chưa được người khác thẩm định.",
+   "khoa": [
+    "not",
+    "checked"
+   ],
+   "mp3": "c09.mp3"
+  },
+  {
+   "n": 10,
+   "vai": "Tin",
+   "en": "So let us wait and see.",
+   "vi": "Vậy chúng ta hãy chờ xem.",
+   "khoa": [
+    "wait",
+    "see"
+   ],
+   "mp3": "c10.mp3"
+  }
+ ],
+ "bac": [
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ ],
+ "yChinh": {
+  "hoi": "Điểm Toán của nhóm nào tăng nhiều nhất?",
+  "chon": [
+   "Sinh viên đại học",
+   "Trẻ nhỏ",
+   "Học sinh cấp hai"
+  ],
+  "dung": 2
+ },
+ "nguon": [
+  {
+   "ten": "NBER (chỉ đọc được bản tóm tắt qua kết quả tìm kiếm)",
+   "url": "https://www.nber.org/papers/w36146",
+   "ngay": "2026-12"
+  },
+  {
+   "ten": "Fortune",
+   "url": "https://fortune.com/2026/12/17/ai-tools-teachers-test-scores-middle-school-math-study/",
+   "ngay": "2026-12-17"
+  }
+ ],
+ "duyet": "chua"
+}

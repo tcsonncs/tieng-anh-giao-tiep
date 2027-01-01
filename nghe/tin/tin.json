@@ -1,0 +1,30 @@
+{
+ "ngay": "2027-01-01",
+ "bai": [
+  {
+   "id": "N001",
+   "mang": "Chính trị",
+   "ten": "Nga và Ukraine trao đổi tù binh"
+  },
+  {
+   "id": "N002",
+   "mang": "Kinh tế",
+   "ten": "Kinh tế Việt Nam tăng nhanh"
+  },
+  {
+   "id": "N003",
+   "mang": "Chứng khoán, crypto",
+   "ten": "Bitcoin giảm giá mạnh trong năm 2026"
+  },
+  {
+   "id": "N004",
+   "mang": "AI",
+   "ten": "Mỹ siết bán chip AI cho Trung Quốc"
+  },
+  {
+   "id": "N005",
+   "mang": "Dạy học Toán",
+   "ten": "Giáo viên dùng AI, điểm Toán tăng"
+  }
+ ]
+}
