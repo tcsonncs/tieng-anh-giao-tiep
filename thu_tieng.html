@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#B5522B">
+<meta name="robots" content="noindex">
+<title>Thử tiếng trên iPhone</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Thử tiếng">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--bg:#FBF5EC;--card:#FFFDF9;--ink:#3B2A20;--mute:#75604F;--line:#EADFD0;--pri:#B5522B;--pri-ink:#fff;--soft:#F6E3D6;--ok:#4B7446;--bad:#A8321F}
+@media (prefers-color-scheme:dark){:root{--bg:#1E1712;--card:#2A201A;--ink:#F5EBDF;--mute:#C2AD9A;--line:#43352B;--pri:#E8935F;--pri-ink:#2A1408;--soft:#3A2A20;--ok:#9CC58F;--bad:#FF9B8A}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:520px;margin:0 auto;padding:calc(16px + env(safe-area-inset-top)) 14px calc(32px + env(safe-area-inset-bottom))}
+h1{font-size:23px;margin:0 0 6px}
+h2{font-size:19px;margin:0 0 6px}
+.nhan{display:inline-block;background:var(--soft);border-radius:999px;padding:6px 14px;font-weight:700}
+.the{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:14px}
+ol{margin:6px 0 10px;padding-left:22px}
+li{margin:3px 0}
+button{display:block;width:100%;min-height:52px;margin-top:8px;border-radius:12px;border:2px solid var(--pri);background:var(--pri);color:var(--pri-ink);font:inherit;font-weight:700;cursor:pointer}
+button.phu{background:transparent;color:var(--ink);border-color:var(--line)}
+button:disabled{opacity:.5}
+.kq{display:flex;gap:6px;margin-top:10px}
+.kq button{margin:0;background:transparent;color:var(--ink);border-color:var(--line);min-height:48px;padding:4px}
+.kq button[aria-pressed="true"]{border-color:var(--ink);background:var(--soft)}
+audio{width:100%;margin-top:8px}
+#dangPhat{font-weight:700}
+.nho{color:var(--mute)}
+textarea{width:100%;min-height:150px;margin-top:8px;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px}
+</style>
+</head>
+<body>
+<main>
+<h1>Thử tiếng trên iPhone</h1>
+<p class="nhan" id="cheDo"></p>
+<p class="nho">Năm bước, khoảng 12 phút. Vặn to tiếng, tắt nút gạt im lặng. Tệp thử dài 10 phút, đầu mỗi phút có giọng đọc “Phút thứ…” để Thầy biết tiếng đang chạy tới đâu.</p>
+
+<div class="the">
+  <p id="dangPhat" role="status">Chưa phát</p>
+  <audio id="au" controls preload="metadata" playsinline></audio>
+  <p class="nho" id="lanKhoa" role="status"></p>
+</div>
+
+<section class="the" data-buoc="1">
+  <h2>Bước 1. Phát rồi khoá máy</h2>
+  <ol><li>Bấm nút Phát từ đầu.</li><li>Bấm nút nguồn để khoá màn hình.</li><li>Chờ 2 phút rồi mở lại.</li></ol>
+  <p><b>Đạt</b> nếu lúc khoá vẫn nghe, có “Phút thứ hai”.</p>
+  <button type="button" id="b1">▶ Phát từ đầu</button>
+</section>
+
+<section class="the" data-buoc="2">
+  <h2>Bước 2. Tạm dừng, phát tiếp từ màn khoá</h2>
+  <ol><li>Bấm Phát, rồi khoá máy.</li><li>Chạm sáng màn hình, bấm tạm dừng ngay trên màn khoá.</li><li>Chờ 1 phút, bấm phát tiếp trên màn khoá.</li></ol>
+  <p><b>Đạt</b> nếu tiếng chạy tiếp từ chỗ đã dừng.</p>
+  <button type="button" id="b2">▶ Phát</button>
+</section>
+
+<section class="the" data-buoc="3">
+  <h2>Bước 3. Tự lặp lại</h2>
+  <ol><li>Bấm nút dưới: tiếng nhảy đến 30 giây cuối và bật lặp.</li><li>Khoá máy ngay, chờ 1 phút.</li></ol>
+  <p><b>Đạt</b> nếu hết tệp thì tự nghe lại “Phút thứ một”.</p>
+  <button type="button" id="b3">▶ Phát 30 giây cuối, bật lặp</button>
+</section>
+
+<section class="the" data-buoc="4">
+  <h2>Bước 4. Phát từ bộ nhớ máy</h2>
+  <ol><li>Bấm Tải vào máy, chờ chữ “Đã tải”.</li><li>Bấm Phát bản đã tải, khoá máy, chờ 2 phút.</li></ol>
+  <p><b>Đạt</b> nếu vẫn nghe như bước 1.</p>
+  <button type="button" class="phu" id="b4tai">⬇ Tải vào máy (khoảng 2,4 MB)</button>
+  <button type="button" id="b4phat" disabled>▶ Phát bản đã tải</button>
+</section>
+
+<section class="the" data-buoc="5">
+  <h2>Bước 5. Thử ở Màn hình chính</h2>
+  <ol><li>Đang ở Safari: bấm nút Chia sẻ, chọn “Thêm vào MH chính”.</li><li>Mở biểu tượng “Thử tiếng” vừa thêm.</li><li>Làm lại bước 1 đến 4 trong đó.</li></ol>
+  <p><b>Đạt</b> nếu ở Màn hình chính chạy được như Safari.</p>
+</section>
+
+<div class="the">
+  <h2>Gửi kết quả</h2>
+  <p class="nho">Safari và Màn hình chính nhớ riêng. Thầy chép và gửi <b>cả hai</b> cho Claude.</p>
+  <button type="button" id="chep">Chép kết quả</button>
+  <textarea id="vanBan" readonly aria-label="Kết quả thử"></textarea>
+</div>
+</main>
+<script>
+(function () {
+  var TEP = 'thu_tieng/thu_10phut.mp3';
+  var au = document.getElementById('au');
+  var riêng = window.navigator.standalone === true || (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+  var CHE_DO = riêng ? 'Màn hình chính' : 'Safari hoặc trình duyệt';
+  var KHOA = 'tagt_thu_v1_' + (riêng ? 'mhc' : 'web');
+  var buocDang = 1, luuLai = { kq: {}, nhat: [] }, an = null, blobUrl = '';
+
+  try {
+    var cu = JSON.parse(localStorage.getItem(KHOA));
+    if (cu && typeof cu.kq === 'object' && Array.isArray(cu.nhat)) luuLai = cu;
+  } catch (e) {}
+  function ghiNho() { try { localStorage.setItem(KHOA, JSON.stringify(luuLai)); } catch (e) {} }
+  function id(x) { return document.getElementById(x); }
+  function dongHo(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+
+  function vanBan() {
+    var d = ['Thử tiếng, mở bằng: ' + CHE_DO, navigator.userAgent.replace(/^Mozilla\/5\.0 /, '').slice(0, 110)];
+    for (var i = 1; i <= 5; i++) d.push('Bước ' + i + ': ' + (luuLai.kq[i] || 'chưa ghi'));
+    d = d.concat(luuLai.nhat.slice(-8));
+    return d.join('\n');
+  }
+  function ve() {
+    id('vanBan').value = vanBan();
+    [].forEach.call(document.querySelectorAll('.kq button'), function (b) {
+      b.setAttribute('aria-pressed', luuLai.kq[b.getAttribute('data-b')] === b.getAttribute('data-v') ? 'true' : 'false');
+    });
+  }
+  [].forEach.call(document.querySelectorAll('section[data-buoc]'), function (s) {
+    var so = s.getAttribute('data-buoc'), hang = document.createElement('div');
+    hang.className = 'kq';
+    [['✓ Đạt', 'Đạt'], ['✗ Không', 'Không đạt'], ['? Chưa rõ', 'Chưa rõ']].forEach(function (x) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.textContent = x[0];
+      b.setAttribute('data-b', so); b.setAttribute('data-v', x[1]);
+      b.onclick = function () { luuLai.kq[so] = x[1]; ghiNho(); ve(); };
+      hang.appendChild(b);
+    });
+    s.appendChild(hang);
+  });
+
+  function trangThai() {
+    id('dangPhat').textContent = (au.paused ? 'Đang dừng ở ' : 'Đang phát ') + dongHo(au.currentTime) +
+      (au.loop ? ' · đang bật lặp' : '') + (blobUrl && au.src === blobUrl ? ' · bản đã tải' : '');
+  }
+  ['play', 'pause', 'timeupdate', 'seeked'].forEach(function (k) { au.addEventListener(k, trangThai); });
+  au.addEventListener('error', function () { id('dangPhat').textContent = 'Lỗi: không mở được tệp tiếng. Thầy kiểm tra mạng rồi tải lại trang.'; });
+
+  function phat(nguon, tu, lap) {
+    if (au.getAttribute('src') !== nguon) au.src = nguon;
+    au.loop = lap;
+    var p = au.play();
+    if (p && p.catch) p.catch(function () { id('dangPhat').textContent = 'Máy chưa cho phát. Thầy bấm nút phát trên thanh tiếng.'; });
+    if (tu !== null) {
+      if (au.readyState >= 1) au.currentTime = tu;
+      else au.addEventListener('loadedmetadata', function () { au.currentTime = tu; }, { once: true });
+    }
+    if ('mediaSession' in navigator && window.MediaMetadata) {
+      navigator.mediaSession.metadata = new MediaMetadata({ title: 'Thử tiếng 10 phút', artist: 'Tiếng Anh' });
+      navigator.mediaSession.setActionHandler('play', function () { au.play(); });
+      navigator.mediaSession.setActionHandler('pause', function () { au.pause(); });
+    }
+  }
+  id('b1').onclick = function () { buocDang = 1; phat(TEP, 0, false); };
+  id('b2').onclick = function () { buocDang = 2; phat(TEP, null, false); };
+  id('b3').onclick = function () { buocDang = 3; phat(TEP, 570, true); };
+  id('b4tai').onclick = function () {
+    var nut = this;
+    nut.disabled = true; nut.textContent = 'Đang tải…';
+    fetch(TEP).then(function (r) { if (!r.ok) throw new Error(r.status); return r.blob(); }).then(function (b) {
+      blobUrl = URL.createObjectURL(b.type ? b : new Blob([b], { type: 'audio/mpeg' }));
+      nut.textContent = '✓ Đã tải ' + (b.size / 1048576).toFixed(1).replace('.', ',') + ' MB';
+      id('b4phat').disabled = false;
+    }).catch(function () { nut.disabled = false; nut.textContent = '⬇ Tải chưa được, bấm lại'; });
+  };
+  id('b4phat').onclick = function () { buocDang = 4; phat(blobUrl, 0, false); };
+
+  // đo khách quan: lúc khoá máy tiếng chạy thêm được bao nhiêu giây
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) {
+      an = au.paused ? null : { luc: Date.now(), cho: au.currentTime, buoc: buocDang };
+      return;
+    }
+    if (!an) return;
+    var khoa = (Date.now() - an.luc) / 1000, chay = au.currentTime - an.cho;
+    if (au.loop && au.duration && chay < 0) chay += au.duration;
+    an = null;
+    if (khoa < 5) return;
+    var dong = 'Bước ' + buocDang + ': khoá ' + Math.round(khoa) + ' giây, tiếng chạy thêm ' + Math.max(0, Math.round(chay)) + ' giây' + (au.paused ? ', lúc mở lại đang dừng' : '');
+    id('lanKhoa').textContent = 'Lần khoá vừa rồi – ' + dong;
+    luuLai.nhat.push(dong); luuLai.nhat = luuLai.nhat.slice(-20); ghiNho(); ve(); trangThai();
+  });
+
+  id('chep').onclick = function () {
+    var nut = this, o = id('vanBan');
+    function xong(ok) { nut.textContent = ok ? '✓ Đã chép, Thầy dán vào tin nhắn' : 'Chưa chép được: Thầy giữ ngón tay vào ô dưới để chép'; }
+    function cach2() { o.focus(); o.select(); try { xong(document.execCommand('copy')); } catch (e) { xong(false); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(o.value).then(function () { xong(true); }, cach2);
+    else cach2();
+  };
+
+  id('cheDo').textContent = 'Đang mở bằng: ' + CHE_DO;
+  au.src = TEP;
+  ve();
+})();
+</script>
+</body>
+</html>
