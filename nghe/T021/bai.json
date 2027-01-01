@@ -1,0 +1,184 @@
+{
+ "id": "T021",
+ "loai": "phim",
+ "tuan": 4,
+ "chang": 1,
+ "ten": "Bài báo cáo của Anna",
+ "boiCanh": "Sáng hôm sau tại hội thảo, Anna chuẩn bị lên trình bày bài báo cáo.",
+ "tuMoi": [
+  {
+   "en": "slide",
+   "vi": "trang trình chiếu"
+  },
+  {
+   "en": "nervous",
+   "vi": "hồi hộp, lo lắng"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Anna",
+   "en": "Minh, I feel very nervous today!",
+   "vi": "Thầy Minh, hôm nay tôi thấy hồi hộp lắm!",
+   "khoa": [
+    "nervous"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Minh",
+   "en": "Your slides are great. Check the schedule.",
+   "vi": "Các trang trình chiếu của cô rất tốt. Xem lịch đi.",
+   "khoa": [
+    "slides",
+    "schedule"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Anna",
+   "en": "Ten minutes! Oh no, the computer stopped!",
+   "vi": "Còn mười phút! Ôi không, máy tính đứng rồi!",
+   "khoa": [
+    "computer",
+    "stopped"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Minh",
+   "en": "It is fine! You can use the board.",
+   "vi": "Không sao đâu! Cô dùng bảng được mà.",
+   "khoa": [
+    "use",
+    "board"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Anna",
+   "en": "But I need bright colors for math.",
+   "vi": "Nhưng tôi cần màu sắc rực rỡ cho bài Toán.",
+   "khoa": [
+    "bright",
+    "colors"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Minh",
+   "en": "I have a heavy surprise in my bag!",
+   "vi": "Tôi có một bất ngờ nặng trịch trong túi đây!",
+   "khoa": [
+    "heavy",
+    "surprise"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Anna",
+   "en": "The bright chalk from the strange suitcase!",
+   "vi": "Phấn màu từ chiếc va li lạ đây mà!",
+   "khoa": [
+    "chalk",
+    "suitcase"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Minh",
+   "en": "Look! Your old professor is smiling now.",
+   "vi": "Nhìn kìa! Giáo sư cũ của cô đang mỉm cười kìa.",
+   "khoa": [
+    "professor",
+    "smiling"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "chon",
+   "cau": 1,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "nervous",
+   "nhieu": [
+    "never"
+   ]
+  },
+  {
+   "kieu": "chon",
+   "cau": 2,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "slides",
+   "nhieu": [
+    "sides"
+   ]
+  },
+  {
+   "kieu": "dem",
+   "cau": 4,
+   "dapAn": 8
+  },
+  {
+   "kieu": "dien",
+   "cau": 5,
+   "che": "bright",
+   "nhieu": [
+    "white",
+    "light"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Anna huỷ bài báo cáo của mình",
+   "Thầy Minh lên báo cáo thay cho Anna",
+   "Anna gặp sự cố nhỏ trước giờ báo cáo và cần giúp đỡ"
+  ],
+  "dung": 2
+ },
+ "yChinh": {
+  "hoi": "Thầy Minh giúp Anna xử lý sự cố máy tính thế nào?",
+  "chon": [
+   "Mượn máy tính của Ben",
+   "Đưa phấn màu từ chiếc va li lạ để Anna viết bảng",
+   "Đổi giờ báo cáo sang ngày hôm sau"
+  ],
+  "dung": 1
+ },
+ "luot2": {
+  "kieu": "doantiep",
+  "hoi": "Anna cần màu sắc cho bài Toán, thầy Minh sẽ gợi ý ngầm điều gì?",
+  "dungSau": 5,
+  "chon": [
+   "Thầy có một bất ngờ nặng trịch trong túi",
+   "Thầy sẽ đi mua bút mới ngoài chợ",
+   "Cô nên nói không cần hình vẽ"
+  ],
+  "dung": 0,
+  "giaiThich": "Ở câu 6, thầy Minh nói vòng: \"I have a heavy surprise in my bag!\" — chính là các hộp phấn màu từ chiếc va li lạ."
+ },
+ "chot": [
+  1,
+  6
+ ],
+ "kho": [
+  1,
+  3,
+  6
+ ],
+ "vaiThay": "Minh",
+ "cauTreo": "Chủ nhân thật sự của chiếc va li phấn màu sẽ nói gì sau buổi báo cáo?",
+ "nguon": [],
+ "duyet": "chua"
+}

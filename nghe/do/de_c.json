@@ -1,0 +1,560 @@
+{
+ "id": "C",
+ "phienBan": 1,
+ "toc": "-10%",
+ "giong": {
+  "A": "en-US-AndrewNeural",
+  "B": "en-US-JennyNeural"
+ },
+ "cau": [
+  {
+   "n": 1,
+   "lop": "am",
+   "kieu": "chon",
+   "en": "Can you fill it, please?",
+   "mp3": "c01.mp3",
+   "vai": "A",
+   "hoi": "Thầy nghe thấy từ nào?",
+   "chon": [
+    "fill",
+    "feel",
+    "fall"
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "fill",
+     "vi": "đổ đầy, điền"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "lop": "am",
+   "kieu": "chon",
+   "en": "The price is too high.",
+   "mp3": "c02.mp3",
+   "vai": "B",
+   "hoi": "Thầy nghe thấy từ nào?",
+   "chon": [
+    "prize",
+    "rice",
+    "price"
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "price",
+     "vi": "giá tiền"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "lop": "am",
+   "kieu": "dem",
+   "en": "Would you like a glass of water?",
+   "mp3": "c03.mp3",
+   "vai": "A",
+   "hoi": "Câu vừa nghe có mấy từ?",
+   "chon": [
+    "8",
+    "7",
+    "6"
+   ],
+   "dung": 1,
+   "tu": [],
+   "nghia": "Bạn dùng một cốc nước nhé?"
+  },
+  {
+   "n": 4,
+   "lop": "am",
+   "kieu": "dem",
+   "en": "Wait for me here.",
+   "mp3": "c04.mp3",
+   "vai": "B",
+   "hoi": "Câu vừa nghe có mấy từ?",
+   "chon": [
+    "3",
+    "4",
+    "5"
+   ],
+   "dung": 1,
+   "tu": [],
+   "nghia": "Đợi tôi ở đây nhé."
+  },
+  {
+   "n": 5,
+   "lop": "am",
+   "kieu": "dien",
+   "en": "Our class starts at eight.",
+   "mp3": "c05.mp3",
+   "vai": "A",
+   "hoi": "Our class starts at _____.",
+   "chon": [
+    "late",
+    "eight",
+    "age"
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "eight",
+     "vi": "số tám"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "lop": "am",
+   "kieu": "dien",
+   "en": "Please send me the file.",
+   "mp3": "c06.mp3",
+   "vai": "B",
+   "hoi": "Please send me the _____.",
+   "chon": [
+    "five",
+    "file",
+    "fine"
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "file",
+     "vi": "tệp, hồ sơ"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "lop": "tu",
+   "kieu": "so",
+   "en": "eighteen",
+   "mp3": "c07.mp3",
+   "vai": "A",
+   "hoi": "Số nào?",
+   "chon": [
+    "18",
+    "80",
+    "8"
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "eighteen",
+     "vi": "số 18"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "lop": "tu",
+   "kieu": "so",
+   "en": "forty",
+   "mp3": "c08.mp3",
+   "vai": "B",
+   "hoi": "Số nào?",
+   "chon": [
+    "14",
+    "4",
+    "40"
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "forty",
+     "vi": "số 40"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "lop": "tu",
+   "kieu": "so",
+   "en": "twelve",
+   "mp3": "c09.mp3",
+   "vai": "A",
+   "hoi": "Số nào?",
+   "chon": [
+    "20",
+    "2",
+    "12"
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "twelve",
+     "vi": "số 12"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "lop": "tu",
+   "kieu": "nghia",
+   "en": "teacher",
+   "mp3": "c10.mp3",
+   "vai": "B",
+   "hoi": "Từ này nghĩa là gì?",
+   "chon": [
+    "bác sĩ",
+    "giáo viên",
+    "học sinh"
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "teacher",
+     "vi": "giáo viên"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "lop": "tu",
+   "kieu": "nghia",
+   "en": "line",
+   "mp3": "c11.mp3",
+   "vai": "A",
+   "hoi": "Từ này nghĩa là gì?",
+   "chon": [
+    "đường thẳng",
+    "điểm",
+    "góc"
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "line",
+     "vi": "đường thẳng"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "lop": "tu",
+   "kieu": "nghia",
+   "en": "window",
+   "mp3": "c12.mp3",
+   "vai": "B",
+   "hoi": "Từ này nghĩa là gì?",
+   "chon": [
+    "bức tường",
+    "cửa sổ",
+    "cửa ra vào"
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "window",
+     "vi": "cửa sổ"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "lop": "cau",
+   "kieu": "nghia",
+   "en": "Write the answer.",
+   "mp3": "c13.mp3",
+   "vai": "A",
+   "hoi": "Câu này nghĩa là gì?",
+   "chon": [
+    "Đọc câu hỏi.",
+    "Viết câu trả lời.",
+    "Kiểm tra câu trả lời."
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "answer",
+     "vi": "câu trả lời"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "lop": "cau",
+   "kieu": "nghia",
+   "en": "Work in groups.",
+   "mp3": "c14.mp3",
+   "vai": "B",
+   "hoi": "Câu này nghĩa là gì?",
+   "chon": [
+    "Làm việc một mình.",
+    "Làm việc theo cặp.",
+    "Làm việc theo nhóm."
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "group",
+     "vi": "nhóm"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "lop": "cau",
+   "kieu": "nghia",
+   "en": "Raise your hand, please.",
+   "mp3": "c15.mp3",
+   "vai": "A",
+   "hoi": "Câu này nghĩa là gì?",
+   "chon": [
+    "Mời giơ tay.",
+    "Mời rửa tay.",
+    "Mời bỏ tay xuống."
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "raise",
+     "vi": "giơ lên"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "lop": "cau",
+   "kieu": "dap",
+   "en": "What's your name?",
+   "mp3": "c16.mp3",
+   "vai": "B",
+   "hoi": "Chọn câu đáp hợp nhất.",
+   "chon": [
+    "Tôi ở Huế.",
+    "Tên tôi là Nam.",
+    "Hôm nay là thứ Hai."
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "name",
+     "vi": "tên"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "lop": "cau",
+   "kieu": "dap",
+   "en": "What do you do?",
+   "mp3": "c17.mp3",
+   "vai": "A",
+   "hoi": "Chọn câu đáp hợp nhất.",
+   "chon": [
+    "Tôi là bác sĩ.",
+    "Tôi đang uống trà.",
+    "Tôi khỏe."
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "what do you do",
+     "vi": "bạn làm nghề gì"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "lop": "cau",
+   "kieu": "dap",
+   "en": "Do you like tea?",
+   "mp3": "c18.mp3",
+   "vai": "B",
+   "hoi": "Chọn câu đáp hợp nhất.",
+   "chon": [
+    "Có, tôi có hai người con.",
+    "Không, tôi không biết lái xe.",
+    "Có, tôi uống mỗi sáng."
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "like",
+     "vi": "thích"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "lop": "y",
+   "kieu": "y",
+   "doan": "D1",
+   "hoi": "Vì sao báo cáo chưa xong?",
+   "chon": [
+    "Còn thiếu số liệu",
+    "Máy tính bị hỏng",
+    "Người nữ bị ốm"
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "numbers",
+     "vi": "số liệu, con số"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "lop": "y",
+   "kieu": "y",
+   "doan": "D1",
+   "hoi": "Tom hôm nay thế nào?",
+   "chon": [
+    "Đi công tác",
+    "Bận họp",
+    "Bị ốm"
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "sick",
+     "vi": "ốm"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "lop": "y",
+   "kieu": "y",
+   "doan": "D1",
+   "hoi": "Khi nào báo cáo xong?",
+   "chon": [
+    "Hôm nay",
+    "Thứ Ba",
+    "Thứ Năm"
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "Thursday",
+     "vi": "thứ Năm"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "lop": "y",
+   "kieu": "y",
+   "doan": "D2",
+   "hoi": "Thứ Bảy thời tiết thế nào?",
+   "chon": [
+    "Mưa cả ngày",
+    "Nắng đẹp",
+    "Gió lạnh"
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "rain",
+     "vi": "mưa"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "lop": "y",
+   "kieu": "y",
+   "doan": "D2",
+   "hoi": "Thứ Bảy cả nhà làm gì?",
+   "chon": [
+    "Ở trong nhà nấu ăn",
+    "Ra sông câu cá",
+    "Đi chợ"
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "cook",
+     "vi": "nấu ăn"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "lop": "y",
+   "kieu": "y",
+   "doan": "D2",
+   "hoi": "Chủ nhật bọn trẻ chơi ở đâu?",
+   "chon": [
+    "Ở sân trường",
+    "Trong vườn",
+    "Bên bờ sông"
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "river",
+     "vi": "dòng sông"
+    }
+   ]
+  }
+ ],
+ "doan": [
+  {
+   "id": "D1",
+   "mp3": "d1.mp3",
+   "loi": [
+    {
+     "vai": "A",
+     "en": "Did you finish the report?",
+     "vi": "Cô viết xong báo cáo chưa?"
+    },
+    {
+     "vai": "B",
+     "en": "Not yet. I need the numbers from Tom.",
+     "vi": "Chưa. Tôi cần số liệu từ Tom."
+    },
+    {
+     "vai": "A",
+     "en": "Tom is sick today.",
+     "vi": "Hôm nay Tom bị ốm."
+    },
+    {
+     "vai": "B",
+     "en": "Then I will finish it on Thursday.",
+     "vi": "Vậy thứ Năm tôi sẽ viết xong."
+    },
+    {
+     "vai": "A",
+     "en": "Good. Please send it to me first.",
+     "vi": "Tốt. Gửi cho tôi trước nhé."
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "mp3": "d2.mp3",
+   "loi": [
+    {
+     "vai": "B",
+     "en": "Last weekend we visited my village.",
+     "vi": "Cuối tuần trước chúng tôi về làng."
+    },
+    {
+     "vai": "B",
+     "en": "It rained all Saturday.",
+     "vi": "Trời mưa suốt thứ Bảy."
+    },
+    {
+     "vai": "B",
+     "en": "We stayed inside and cooked.",
+     "vi": "Chúng tôi ở trong nhà và nấu ăn."
+    },
+    {
+     "vai": "B",
+     "en": "On Sunday the sun came out.",
+     "vi": "Chủ nhật trời hửng nắng."
+    },
+    {
+     "vai": "B",
+     "en": "The children played by the river.",
+     "vi": "Bọn trẻ chơi bên bờ sông."
+    }
+   ]
+  }
+ ],
+ "duyet": "chua"
+}

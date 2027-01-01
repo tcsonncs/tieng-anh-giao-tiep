@@ -1,0 +1,194 @@
+{
+ "id": "T004",
+ "loai": "phim",
+ "tuan": 1,
+ "chang": 1,
+ "ten": "Bữa trưa của ai",
+ "boiCanh": "Thầy Minh và Anna thấy một hộp cơm lạ trong phòng 207.",
+ "tuMoi": [
+  {
+   "en": "ant",
+   "vi": "con kiến"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Anna",
+   "en": "Look, a lunch box! Is it yours?",
+   "vi": "Nhìn này, một hộp cơm! Của thầy à?",
+   "khoa": [
+    "lunch box"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Minh",
+   "en": "No. My lunch is in my bag.",
+   "vi": "Không. Cơm trưa của tôi ở trong túi.",
+   "khoa": [
+    "bag"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Anna",
+   "en": "It's not Linh's. She doesn't eat eggs.",
+   "vi": "Không phải của cô Linh. Cô ấy không ăn trứng.",
+   "khoa": [
+    "Linh",
+    "eggs"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Minh",
+   "en": "It's not yours. You have a sandwich.",
+   "vi": "Không phải của cô. Cô có bánh mì kẹp rồi.",
+   "khoa": [
+    "sandwich"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Anna",
+   "en": "Oh no! There are ants near it.",
+   "vi": "Ôi không! Có kiến gần hộp cơm.",
+   "khoa": [
+    "ants"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Minh",
+   "en": "And there is sugar on the box.",
+   "vi": "Và trên hộp có đường.",
+   "khoa": [
+    "sugar"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Anna",
+   "en": "Who likes eggs and sugar?",
+   "vi": "Ai thích ăn trứng và đường nhỉ?",
+   "khoa": [
+    "eggs",
+    "sugar"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Minh",
+   "en": "Ben! But why is chalk here, too?",
+   "vi": "Ben! Nhưng sao ở đây cũng có phấn?",
+   "khoa": [
+    "Ben",
+    "chalk"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "chon",
+   "cau": 2,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "bag",
+   "nhieu": [
+    "bed"
+   ]
+  },
+  {
+   "kieu": "chon",
+   "cau": 5,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "ants",
+   "nhieu": [
+    "eggs"
+   ]
+  },
+  {
+   "kieu": "dem",
+   "cau": 7,
+   "dapAn": 5
+  },
+  {
+   "kieu": "dien",
+   "cau": 6,
+   "che": "sugar",
+   "nhieu": [
+    "salt",
+    "water"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Hai người tìm được một hộp phấn mới",
+   "Hai người thấy một hộp cơm không rõ của ai",
+   "Anna nấu trứng cho cả khoa"
+  ],
+  "dung": 1
+ },
+ "yChinh": {
+  "hoi": "Hai người đang làm gì?",
+  "chon": [
+   "Tìm chủ của hộp cơm",
+   "Tìm chìa khoá phòng 207",
+   "Chọn món cho bữa tối"
+  ],
+  "dung": 0
+ },
+ "luot2": {
+  "kieu": "giuloai",
+  "hoi": "Hộp cơm là của ai?",
+  "the": [
+   {
+    "chu": "thầy Minh",
+    "tranh": ""
+   },
+   {
+    "chu": "cô Linh",
+    "tranh": ""
+   },
+   {
+    "chu": "Anna",
+    "tranh": ""
+   },
+   {
+    "chu": "Ben",
+    "tranh": ""
+   }
+  ],
+  "dung": 3,
+  "cauChot": [
+   2,
+   3,
+   4,
+   8
+  ],
+  "giaiThich": "Cơm của thầy Minh ở trong túi; cô Linh không ăn trứng; Anna có bánh mì kẹp. Còn lại Ben."
+ },
+ "chot": [
+  3,
+  5
+ ],
+ "kho": [
+  3,
+  4,
+  5
+ ],
+ "vaiThay": "Minh",
+ "cauTreo": "Sao phấn lại ở cạnh hộp cơm?",
+ "nguon": [],
+ "duyet": "chua"
+}

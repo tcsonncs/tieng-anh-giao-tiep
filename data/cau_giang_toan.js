@@ -147,11 +147,11 @@ window.APP_DATA.cau_giang_toan = [
  {
   "id": "GT14",
   "en": "*Convert* the *improper* *fraction* to a *mixed* *number*.",
-  "vi": "Đổi phân số lớn hơn 1 (phân số không đúng) thành hỗn số.",
+  "vi": "Đổi phân số lớn hơn 1 (tử số lớn hơn mẫu số) thành hỗn số.",
   "nhom": "Giảng Toán",
   "muc": 1,
   "tinhhuong": "Phân số, hỗn số",
-  "loi": "improper: nhấn âm thứ hai im-PROP-er. [CẦN XÁC NHẬN] thuật ngữ 'phân số không đúng' theo SGK.",
+  "loi": "improper: nhấn âm thứ hai im-PROP-er.",
   "noiam": "",
   "duyet": "chua"
  },
@@ -173,7 +173,7 @@ window.APP_DATA.cau_giang_toan = [
   "nhom": "Giảng Toán",
   "muc": 2,
   "tinhhuong": "Xác suất đồng xu",
-  "loi": "probability: nhấn âm thứ ba prob-a-BIL-i-ty. [CẦN XÁC NHẬN] 'mặt ngửa' theo SGK.",
+  "loi": "probability: nhấn âm thứ ba prob-a-BIL-i-ty.",
   "noiam": "",
   "duyet": "chua"
  },

@@ -87,7 +87,7 @@ window.APP_DATA.toan = (window.APP_DATA.toan || []).concat([
   "vi": "số dư",
   "mang": "Số học",
   "ipa": "",
-  "doc": "17 : 5 đọc: seventeen divided by five is three, remainder two",
+  "doc": "17 ÷ 5 (tiếng Việt viết 17 : 5) đọc: seventeen divided by five is three, remainder two",
   "vd": "Seventeen divided by five is three, remainder two.",
   "duyet": "chua"
  },
@@ -117,7 +117,7 @@ window.APP_DATA.toan = (window.APP_DATA.toan || []).concat([
   "vi": "số thập phân",
   "mang": "Số học",
   "ipa": "",
-  "doc": "0,75 đọc: zero point seven five",
+  "doc": "0.75 (tiếng Việt viết 0,75) đọc: zero point seven five",
   "vd": "Zero point five is a decimal.",
   "duyet": "chua"
  },

@@ -1,0 +1,178 @@
+{
+ "id": "T007",
+ "loai": "phim",
+ "tuan": 1,
+ "chang": 1,
+ "ten": "Lộ diện",
+ "boiCanh": "Đúng giờ trưa, thầy Minh bắt gặp Ben trong phòng 207.",
+ "tuMoi": [
+  {
+   "en": "circle",
+   "vi": "hình tròn, vòng tròn"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Minh",
+   "en": "Ben! Why is the chalk missing at lunch?",
+   "vi": "Ben! Sao giờ trưa phấn lại mất?",
+   "khoa": [
+    "chalk",
+    "missing"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Ben",
+   "en": "Don't look at me. I only eat lunch here!",
+   "vi": "Đừng nhìn tôi. Tôi chỉ ăn trưa ở đây thôi!",
+   "khoa": [
+    "Don't",
+    "only"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Minh",
+   "en": "Then what is that circle around your box?",
+   "vi": "Thế vòng tròn quanh hộp cơm của anh là gì?",
+   "khoa": [
+    "circle",
+    "box"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Ben",
+   "en": "OK, OK. I draw it with chalk.",
+   "vi": "Được rồi. Tôi vẽ nó bằng phấn.",
+   "khoa": [
+    "draw",
+    "chalk"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Ben",
+   "en": "The ants don't cross a chalk line.",
+   "vi": "Kiến không bò qua vạch phấn.",
+   "khoa": [
+    "ants",
+    "line"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Minh",
+   "en": "And the triangle on the board?",
+   "vi": "Còn hình tam giác trên bảng?",
+   "khoa": [
+    "triangle"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Ben",
+   "en": "That's my sandwich. I can't draw!",
+   "vi": "Đó là bánh mì kẹp của tôi. Tôi vẽ dở lắm!",
+   "khoa": [
+    "sandwich",
+    "can't"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Minh",
+   "en": "Look! The ants love your sugar, too.",
+   "vi": "Nhìn kìa! Kiến cũng mê đường của anh.",
+   "khoa": [
+    "ants",
+    "sugar"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "chon",
+   "cau": 2,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "only",
+   "nhieu": [
+    "also"
+   ]
+  },
+  {
+   "kieu": "chon",
+   "cau": 3,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "around",
+   "nhieu": [
+    "under"
+   ]
+  },
+  {
+   "kieu": "dem",
+   "cau": 6,
+   "dapAn": 6
+  },
+  {
+   "kieu": "dien",
+   "cau": 7,
+   "che": "can't",
+   "nhieu": [
+    "can",
+    "don't"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Thầy Minh bị phát hiện lấy phấn",
+   "Chuyện mất phấn được làm rõ",
+   "Trường phát thêm phấn cho mọi phòng"
+  ],
+  "dung": 1
+ },
+ "yChinh": {
+  "hoi": "Vì sao Ben lấy phấn?",
+  "chon": [
+   "Để dạy Toán",
+   "Để cho cô Linh",
+   "Để vẽ vòng tròn chặn kiến"
+  ],
+  "dung": 2
+ },
+ "luot2": {
+  "kieu": "kelai",
+  "hoi": "Thầy kể lại lời giải bí ẩn trong một câu tiếng Việt.",
+  "mau": "Ben lấy phấn vẽ vòng tròn quanh hộp cơm để chặn kiến.",
+  "y": [
+   "Ben là người lấy phấn",
+   "Ben vẽ vòng tròn quanh hộp cơm để chặn kiến"
+  ],
+  "giaiThich": "Lời giải ở câu 4 và 5."
+ },
+ "chot": [
+  4,
+  5
+ ],
+ "kho": [
+  3,
+  5,
+  7
+ ],
+ "vaiThay": "Minh",
+ "cauTreo": "Chiếc ô đỏ ngoài hành lang là của ai?",
+ "nguon": [],
+ "duyet": "chua"
+}

@@ -81,7 +81,7 @@ window.APP_DATA.cau_khen_nhac = [
  {
   "id": "KN08",
   "en": "You *worked* *really* *hard* *today*.",
-  "vi": "Hôm nay em làm việc rất chăm chỉ.",
+  "vi": "Hôm nay em học rất chăm chỉ.",
   "nhom": "Khen – nhắc nhở",
   "muc": 1,
   "tinhhuong": "Khen sự chăm chỉ",
@@ -218,7 +218,7 @@ window.APP_DATA.cau_khen_nhac = [
   "muc": 2,
   "tinhhuong": "Quy định lớp học",
   "loi": "",
-  "noiam": "don't use: 'don-tyuse'",
+  "noiam": "don't use: 'don-chuse'",
   "duyet": "chua"
  },
  {

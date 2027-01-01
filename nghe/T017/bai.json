@@ -1,0 +1,184 @@
+{
+ "id": "T017",
+ "loai": "phim",
+ "tuan": 3,
+ "chang": 1,
+ "ten": "Lộ diện",
+ "boiCanh": "Thầy Minh vội về phòng 207. Vị khách bí ẩn đã ở đó cùng Anna.",
+ "tuMoi": [
+  {
+   "en": "professor",
+   "vi": "giáo sư"
+  },
+  {
+   "en": "surprise",
+   "vi": "điều bất ngờ"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Anna",
+   "en": "Minh! Look who is in Room 207!",
+   "doc": "Minh! Look who is in Room two oh seven!",
+   "vi": "Thầy Minh! Nhìn xem ai đang ở phòng 207 này!",
+   "khoa": [
+    "Room"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Minh",
+   "en": "An old man with a white beard!",
+   "vi": "Một cụ ông có bộ râu trắng!",
+   "khoa": [
+    "old",
+    "beard"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Anna",
+   "en": "He is my old math professor!",
+   "vi": "Thầy ấy là giáo sư Toán cũ của tôi!",
+   "khoa": [
+    "math",
+    "professor"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Minh",
+   "en": "So the secret email is from him?",
+   "vi": "Vậy bức email bí mật là của thầy ấy à?",
+   "khoa": [
+    "secret",
+    "email"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Anna",
+   "en": "Yes! He wanted to give me a surprise.",
+   "vi": "Vâng! Thầy ấy muốn tạo cho tôi một bất ngờ.",
+   "khoa": [
+    "surprise"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Minh",
+   "en": "He took a taxi right here. So sweet!",
+   "vi": "Thầy ấy bắt taxi thẳng tới đây luôn. Thật dễ thương!",
+   "khoa": [
+    "taxi",
+    "sweet"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Anna",
+   "en": "And Ben? Did you find the guest?",
+   "vi": "Còn Ben đâu? Hai người có tìm thấy khách nào không?",
+   "khoa": [
+    "Ben",
+    "guest"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Minh",
+   "en": "Well, Ben made a new friend by mistake!",
+   "vi": "À, Ben kết bạn mới do nhầm người rồi!",
+   "khoa": [
+    "friend",
+    "mistake"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "chon",
+   "cau": 3,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "professor",
+   "nhieu": [
+    "person"
+   ]
+  },
+  {
+   "kieu": "chon",
+   "cau": 5,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "surprise",
+   "nhieu": [
+    "price"
+   ]
+  },
+  {
+   "kieu": "dem",
+   "cau": 4,
+   "dapAn": 7
+  },
+  {
+   "kieu": "dien",
+   "cau": 6,
+   "che": "taxi",
+   "nhieu": [
+    "bus",
+    "train"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Anna quyết định về nước sớm",
+   "Vị khách không tới trường nữa",
+   "Vị khách bí ẩn thực sự lộ diện tại phòng 207"
+  ],
+  "dung": 2
+ },
+ "yChinh": {
+  "hoi": "Vị khách bí ẩn thực ra là ai?",
+  "chon": [
+   "Anh trai của Ben",
+   "Giáo sư Toán cũ của Anna",
+   "Hiệu trưởng trường khác"
+  ],
+  "dung": 1
+ },
+ "luot2": {
+  "kieu": "doantiep",
+  "hoi": "Anna hỏi chuyện ở sân bay, thầy Minh sẽ trả lời khéo thế nào?",
+  "dungSau": 7,
+  "chon": [
+   "Ben không đi sân bay cùng tôi",
+   "Ben quên mất đường về trường",
+   "Ben kết thêm bạn mới vì nhận nhầm người"
+  ],
+  "dung": 2,
+  "giaiThich": "Ở câu 8, thầy Minh nói vòng hài hước: \"Well, Ben made a new friend by mistake!\" để kể chuyện Ben đón nhầm người."
+ },
+ "chot": [
+  3,
+  5
+ ],
+ "kho": [
+  3,
+  5,
+  8
+ ],
+ "vaiThay": "Minh",
+ "cauTreo": "Tuần sau cả nhóm đi dự hội thảo, chuyện gì sẽ xảy ra ở sân bay?",
+ "nguon": [],
+ "duyet": "chua"
+}

@@ -185,7 +185,7 @@ window.APP_DATA.cau_quan_lop = [
   "muc": 1,
   "tinhhuong": "Xếp hàng",
   "loi": "",
-  "noiam": "line up at: 'line-nu-pat'",
+  "noiam": "line up at: 'lai-nu-pat'",
   "duyet": "chua"
  },
  {

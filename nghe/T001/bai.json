@@ -1,0 +1,200 @@
+{
+ "id": "T001",
+ "loai": "phim",
+ "tuan": 1,
+ "chang": 1,
+ "ten": "Ngày đầu của Anna",
+ "boiCanh": "Anna mới đến trường. Thầy Minh ra đón.",
+ "tuMoi": [
+  {
+   "en": "chalk",
+   "vi": "phấn viết bảng"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Minh",
+   "en": "Hello! Are you Anna?",
+   "vi": "Xin chào! Cô là Anna phải không?",
+   "khoa": [
+    "Anna"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Anna",
+   "en": "Yes, I am. Nice to meet you!",
+   "vi": "Vâng. Rất vui được gặp thầy!",
+   "khoa": [
+    "meet"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Minh",
+   "en": "Nice to meet you, too.",
+   "vi": "Tôi cũng rất vui được gặp cô.",
+   "khoa": [
+    "meet",
+    "too"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Minh",
+   "en": "I'm Minh. I teach math.",
+   "vi": "Tôi là Minh. Tôi dạy Toán.",
+   "khoa": [
+    "teach",
+    "math"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Anna",
+   "en": "Me too! Where is my classroom?",
+   "vi": "Tôi cũng vậy! Phòng học của tôi ở đâu?",
+   "khoa": [
+    "classroom"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Minh",
+   "en": "It's Room 207. Come with me.",
+   "doc": "It's Room two oh seven. Come with me.",
+   "vi": "Phòng 207. Đi với tôi nhé.",
+   "khoa": [
+    "Room",
+    "Come"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Anna",
+   "en": "It's a nice room. But where is the chalk?",
+   "vi": "Phòng đẹp quá. Nhưng phấn đâu rồi?",
+   "khoa": [
+    "room",
+    "chalk"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Minh",
+   "en": "The chalk? It was here yesterday!",
+   "vi": "Phấn à? Hôm qua còn ở đây mà!",
+   "khoa": [
+    "chalk",
+    "yesterday"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "chon",
+   "cau": 2,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "meet",
+   "nhieu": [
+    "eat"
+   ]
+  },
+  {
+   "kieu": "dem",
+   "cau": 3,
+   "dapAn": 5
+  },
+  {
+   "kieu": "chon",
+   "cau": 5,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "classroom",
+   "nhieu": [
+    "bathroom"
+   ]
+  },
+  {
+   "kieu": "dien",
+   "cau": 8,
+   "che": "yesterday",
+   "nhieu": [
+    "today",
+    "Saturday"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Anna đi tìm phòng học của mình",
+   "Thầy Minh ra về ngay",
+   "Anna mời thầy Minh đi ăn trưa"
+  ],
+  "dung": 0
+ },
+ "yChinh": {
+  "hoi": "Vì sao thầy Minh ngạc nhiên?",
+  "chon": [
+   "Anna đến muộn",
+   "Phấn không còn ở đó",
+   "Phòng học bị khoá"
+  ],
+  "dung": 1
+ },
+ "luot2": {
+  "kieu": "giuloai",
+  "hoi": "Trong phòng 207 đang thiếu gì?",
+  "the": [
+   {
+    "chu": "phấn",
+    "tranh": ""
+   },
+   {
+    "chu": "bàn",
+    "tranh": ""
+   },
+   {
+    "chu": "sách",
+    "tranh": ""
+   },
+   {
+    "chu": "bảng",
+    "tranh": ""
+   }
+  ],
+  "dung": 0,
+  "cauChot": [
+   7,
+   8
+  ],
+  "giaiThich": "Anna hỏi \"where is the chalk?\", thầy Minh đáp phấn hôm qua còn ở đây."
+ },
+ "chot": [
+  5,
+  8
+ ],
+ "kho": [
+  5,
+  7,
+  8
+ ],
+ "vaiThay": "Minh",
+ "cauTreo": "Ai đã lấy phấn?",
+ "nguon": [],
+ "duyet": "chua",
+ "anh": [
+  "p1.webp",
+  "p2.webp",
+  "p3.webp"
+ ]
+}

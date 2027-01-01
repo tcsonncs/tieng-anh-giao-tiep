@@ -1,0 +1,181 @@
+{
+ "phienBan": 1,
+ "bai": [
+  {
+   "id": "T001",
+   "loai": "phim",
+   "ten": "Ngày đầu của Anna",
+   "tuan": 1,
+   "chang": 1,
+   "tranh": true
+  },
+  {
+   "id": "T002",
+   "loai": "phim",
+   "ten": "Ben gọi món",
+   "tuan": 1,
+   "chang": 1,
+   "tranh": true
+  },
+  {
+   "id": "T003",
+   "loai": "phim",
+   "ten": "Phấn đi đâu?",
+   "tuan": 1,
+   "chang": 1,
+   "tranh": true
+  },
+  {
+   "id": "T004",
+   "loai": "phim",
+   "ten": "Bữa trưa của ai",
+   "tuan": 1,
+   "chang": 1,
+   "tranh": false
+  },
+  {
+   "id": "T005",
+   "loai": "phim",
+   "ten": "Quyển sổ của Linh",
+   "tuan": 1,
+   "chang": 1,
+   "tranh": false
+  },
+  {
+   "id": "T006",
+   "loai": "phim",
+   "ten": "Hình tam giác trên bảng",
+   "tuan": 1,
+   "chang": 1,
+   "tranh": false
+  },
+  {
+   "id": "T007",
+   "loai": "phim",
+   "ten": "Lộ diện",
+   "tuan": 1,
+   "chang": 1,
+   "tranh": false
+  },
+  {
+   "id": "T008",
+   "loai": "phim",
+   "ten": "Trời mưa",
+   "tuan": 2,
+   "chang": 1,
+   "tranh": false
+  },
+  {
+   "id": "T009",
+   "loai": "phim",
+   "ten": "Đi chợ",
+   "tuan": 2,
+   "chang": 1,
+   "tranh": false
+  },
+  {
+   "id": "T010",
+   "loai": "phim",
+   "ten": "Hỏi đường",
+   "tuan": 2,
+   "chang": 1,
+   "tranh": false
+  },
+  {
+   "id": "T011",
+   "loai": "phim",
+   "ten": "Bữa tối cuối tuần",
+   "tuan": 2,
+   "chang": 1,
+   "tranh": false
+  },
+  {
+   "id": "T012",
+   "loai": "phim",
+   "ten": "Lộ diện",
+   "tuan": 2,
+   "chang": 1,
+   "tranh": false
+  },
+  {
+   "id": "T013",
+   "loai": "phim",
+   "ten": "Bức thư",
+   "tuan": 3,
+   "chang": 1,
+   "tranh": false
+  },
+  {
+   "id": "T014",
+   "loai": "phim",
+   "ten": "Hẹn họp",
+   "tuan": 3,
+   "chang": 1,
+   "tranh": false
+  },
+  {
+   "id": "T015",
+   "loai": "phim",
+   "ten": "Đón ở sân bay",
+   "tuan": 3,
+   "chang": 1,
+   "tranh": false
+  },
+  {
+   "id": "T016",
+   "loai": "phim",
+   "ten": "Nhầm người",
+   "tuan": 3,
+   "chang": 1,
+   "tranh": false
+  },
+  {
+   "id": "T017",
+   "loai": "phim",
+   "ten": "Lộ diện",
+   "tuan": 3,
+   "chang": 1,
+   "tranh": false
+  },
+  {
+   "id": "T018",
+   "loai": "phim",
+   "ten": "Ở quầy làm thủ tục",
+   "tuan": 4,
+   "chang": 1,
+   "tranh": false
+  },
+  {
+   "id": "T019",
+   "loai": "phim",
+   "ten": "Khách sạn",
+   "tuan": 4,
+   "chang": 1,
+   "tranh": false
+  },
+  {
+   "id": "T020",
+   "loai": "phim",
+   "ten": "Va li toàn phấn màu",
+   "tuan": 4,
+   "chang": 1,
+   "tranh": false
+  },
+  {
+   "id": "T021",
+   "loai": "phim",
+   "ten": "Bài báo cáo của Anna",
+   "tuan": 4,
+   "chang": 1,
+   "tranh": false
+  },
+  {
+   "id": "T022",
+   "loai": "phim",
+   "ten": "Lộ diện và về nhà",
+   "tuan": 4,
+   "chang": 1,
+   "tranh": false
+  }
+ ]
+}

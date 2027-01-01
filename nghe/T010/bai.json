@@ -1,0 +1,188 @@
+{
+ "id": "T010",
+ "loai": "phim",
+ "tuan": 2,
+ "chang": 1,
+ "ten": "Hỏi đường",
+ "boiCanh": "Thầy Minh và Anna đi tìm tiệm bán ô gần cầu cũ để hỏi thăm.",
+ "tuMoi": [
+  {
+   "en": "sign",
+   "vi": "biển báo, tấm biển"
+  },
+  {
+   "en": "bridge",
+   "vi": "cây cầu"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Anna",
+   "en": "Where is the umbrella shop, Minh?",
+   "vi": "Tiệm bán ô ở đâu thế thầy Minh?",
+   "khoa": [
+    "shop"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Minh",
+   "en": "Look at the map. See this circle?",
+   "vi": "Nhìn bản đồ này. Cô thấy vòng tròn này không?",
+   "khoa": [
+    "map",
+    "circle"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Anna",
+   "en": "Yes. And there is a triangle sign.",
+   "vi": "Thấy rồi. Và có một biển báo hình tam giác.",
+   "khoa": [
+    "triangle",
+    "sign"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Minh",
+   "en": "Cross the bridge, not the park.",
+   "vi": "Đi qua cây cầu, không phải công viên.",
+   "khoa": [
+    "bridge",
+    "park"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Anna",
+   "en": "Is it open on Saturday?",
+   "vi": "Thứ Bảy tiệm có mở cửa không?",
+   "khoa": [
+    "open",
+    "Saturday"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Minh",
+   "en": "Yes. It is only closed on Sunday.",
+   "vi": "Có. Tiệm chỉ đóng cửa Chủ nhật thôi.",
+   "khoa": [
+    "closed",
+    "Sunday"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Anna",
+   "en": "Wait. Why is this bridge so wet?",
+   "vi": "Khoan. Sao cây cầu này ướt thế?",
+   "khoa": [
+    "bridge",
+    "wet"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Minh",
+   "en": "Oh! This is not the right bridge!",
+   "vi": "Ôi! Không phải cây cầu này!",
+   "khoa": [
+    "not",
+    "right bridge"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "chon",
+   "cau": 3,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "sign",
+   "nhieu": [
+    "side"
+   ]
+  },
+  {
+   "kieu": "chon",
+   "cau": 4,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "bridge",
+   "nhieu": [
+    "bread"
+   ]
+  },
+  {
+   "kieu": "dem",
+   "cau": 5,
+   "dapAn": 5
+  },
+  {
+   "kieu": "dien",
+   "cau": 6,
+   "che": "Sunday",
+   "nhieu": [
+    "Monday",
+    "Friday"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Hai người đi xe buýt về trường",
+   "Anna mua một tấm bản đồ mới",
+   "Hai người xem bản đồ để tìm đường đến tiệm ô"
+  ],
+  "dung": 2
+ },
+ "yChinh": {
+  "hoi": "Chuyện chính của tập này là gì?",
+  "chon": [
+   "Thầy Minh và Anna tìm đường tới tiệm ô và thầy dẫn nhầm cầu",
+   "Tiệm ô đóng cửa cả tuần",
+   "Hai người bị lạc trong công viên"
+  ],
+  "dung": 0
+ },
+ "luot2": {
+  "kieu": "xeptranh",
+  "hoi": "Chuyện diễn ra theo thứ tự nào?",
+  "tranh": [
+   {
+    "chu": "Thầy Minh chỉ vòng tròn trên bản đồ"
+   },
+   {
+    "chu": "Anna hỏi thứ Bảy tiệm có mở cửa không"
+   },
+   {
+    "chu": "Thầy Minh nhận ra hai người đi nhầm cầu"
+   }
+  ],
+  "giaiThich": "Thầy Minh chỉ bản đồ (câu 2), Anna hỏi giờ mở cửa thứ Bảy (câu 5), rồi thầy nhận ra đi nhầm cầu (câu 8)."
+ },
+ "chot": [
+  4,
+  6
+ ],
+ "kho": [
+  3,
+  4,
+  6
+ ],
+ "vaiThay": "Minh",
+ "cauTreo": "Không tìm được tiệm ô, bữa tối cuối tuần có manh mối mới nào không?",
+ "nguon": [],
+ "duyet": "chua"
+}

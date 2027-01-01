@@ -108,13 +108,13 @@ window.APP_DATA.toan = [
   "mang": "Hình học",
   "ipa": "/ˈpærəlel/",
   "doc": "",
-  "vd": "Lines that never meet are parallel.",
+  "vd": "Two lines in the same plane that never meet are parallel.",
   "duyet": "chua"
  },
  {
   "id": "T12",
   "en": "angle bisector",
-  "vi": "tia phân giác (của góc); đường phân giác (của tam giác) [CẦN XÁC NHẬN theo SGK]",
+  "vi": "tia phân giác (của góc); đường phân giác (của tam giác)",
   "mang": "Hình học",
   "ipa": "/ˈbaɪsektər/",
   "doc": "",

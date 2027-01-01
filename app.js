@@ -1,4 +1,4 @@
-/* Tiếng Anh giao tiếp trường học — giai đoạn 1 (lõi). Không thư viện ngoài, dữ liệu lưu trong máy. */
+/* Tiếng Anh giao tiếp trường học. Không thư viện ngoài, dữ liệu lưu trong máy. */
 (function () {
 'use strict';
 
@@ -23,7 +23,7 @@ var ID_RE = /^[A-Za-z0-9_-]{1,40}$/;
 function defaults() {
   return { cards: {}, days: {}, streak: { last: '', count: 0 }, mathSeen: {}, custom: [],
     l: { dict: 0, lia: 0, dlg: {} }, ls: null, sp: null, n: { rx: 0, rxOk: 0, sh: 0, shOk: 0, gc: 0, gcOk: 0, dl: 0, dlOk: 0, nv: 0, nvOk: 0, em: 0 },
-    set: { hideKnown: true, unrev: true, newPerDay: 5, theme: 'dark', voice: '', rec: true, asr: true } };
+    set: { hideKnown: true, unrev: true, newPerDay: 5, theme: 'light', voice: '', rec: true, asr: true, kem: true } };
 }
 function isObj(x) { return !!x && typeof x === 'object' && !Array.isArray(x); }
 function num(x, d) { x = Number(x); return isFinite(x) ? x : d; }
@@ -78,7 +78,7 @@ function normalize(o) {
   var st = isObj(o.set) ? o.set : {};
   s.set = { hideKnown: st.hideKnown !== false, unrev: st.unrev !== false,
     newPerDay: [3, 5, 8].indexOf(Number(st.newPerDay)) >= 0 ? Number(st.newPerDay) : 5,
-    theme: st.theme === 'dark' ? 'dark' : 'light', voice: String(st.voice || ''), rec: st.rec !== false, asr: st.asr !== false };
+    theme: st.kem && st.theme === 'dark' ? 'dark' : 'light', voice: String(st.voice || ''), rec: st.rec !== false, asr: st.asr !== false, kem: true };   // lần đầu mở bản mới: chuyển sang nền kem một lần
   return s;
 }
 function load() {
@@ -238,6 +238,12 @@ function renderSession(v) {
 }
 function yesterdayKey() { var y = new Date(); y.setDate(y.getDate() - 1); return ymd(y); }
 function shownStreak() { return (S.streak.last === ymd() || S.streak.last === yesterdayKey()) ? S.streak.count : 0; }
+function tinhNgay() {          // một ngày có học: dùng chung cho thẻ câu và buổi nghe
+  var tk = ymd();
+  if (S.streak.last !== tk) { S.streak.count = S.streak.last === yesterdayKey() ? S.streak.count + 1 : 1; S.streak.last = tk; }
+  S.days[tk] = true; save();
+  return S.streak.count;
+}
 function finishSession(v) {
   if (!SES.did) {      // không luyện bước nào (bỏ qua hết hoặc chưa có nội dung): không tính chuỗi ngày
     v.innerHTML = '<h1>Chưa luyện bước nào</h1><div class="card"><p>Thầy chưa làm bước nào, hoặc chưa có nội dung phù hợp. Nếu chưa duyệt nội dung, bật “Hiện cả nội dung chưa duyệt” trong Cài đặt.</p></div>' +
@@ -247,8 +253,7 @@ function finishSession(v) {
   var tk = ymd();
   if (!SES.fin) {
     SES.fin = true;
-    if (S.streak.last !== tk) { S.streak.count = S.streak.last === yesterdayKey() ? S.streak.count + 1 : 1; S.streak.last = tk; }
-    S.days[tk] = true; save();
+    tinhNgay();
   }
   v.innerHTML = CONFETTI() + '<div class="winhead">' + MS('cheer', 120) + '<h1>Xong buổi luyện hôm nay!</h1><p>Giỏi lắm Thầy ơi, mình lại tiến thêm một bước.</p></div><div class="card"><p>Chuỗi ngày: <b>' + S.streak.count + '</b></p>' +
     '<p>Thẻ đã ôn: <b>' + SES.stat.rev + '</b> · Thẻ mới: <b>' + SES.stat.nw + '</b></p>' +
@@ -319,31 +324,112 @@ function renderLib(v) {
     '<h2>Thêm câu của Thầy</h2><div class="card"><input type="text" id="ae" placeholder="Câu tiếng Anh" style="margin-bottom:8px"><input type="text" id="av" placeholder="Nghĩa tiếng Việt" style="margin-bottom:8px"><button class="pri" data-act="addc">Thêm câu</button></div>';
 }
 
-// ---------- màn hình chính ----------
-function renderHome(v) {
-  var n = counts(), tk = ymd(), done = !!S.days[tk];
-  function tile(cls, act, ic, label, sub) { return '<button class="tile ' + cls + '" data-act="' + act + '"><span class="tbg">' + IC(ic) + '</span><span class="tic">' + IC(ic) + '</span><span class="tt">' + label + '</span>' + (sub ? '<small>' + sub + '</small>' : '') + '</button>'; }
-  var lsub = (function () { var it = S.ls && lsItems(); return it && S.ls.r.length > 0 && S.ls.r.length < lsTotal(it) ? 'có bài đang dở' : 'Giọng Mỹ, nối âm'; })();
-  v.innerHTML = '<div class="brand"><img src="icon-192.png" alt="" width="40" height="40"><div class="bn">Tiếng Anh trường học</div>' +
-    '<span class="chip" title="Chuỗi ngày luyện liên tiếp">' + IC('flame') + '<b>' + shownStreak() + '</b></span>' +
-    '<button class="ghost iconbtn" data-act="theme" aria-label="' + (S.set.theme === 'dark' ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối') + '">' + IC(S.set.theme === 'dark' ? 'sun' : 'moon') + '</button></div>' +
-    '<section class="mbanner">' + STARS() + '<div class="orbwrap">' + MS(done ? 'cheer' : 'happy', 150) + '</div>' +
-    '<h2 class="hl">' + (done ? 'Giỏi lắm!' : 'Chào Thầy!') + '<br><em>' + (done ? 'Luyện thêm cho chắc nhé' : 'Luyện 10 phút nhé') + '</em></h2>' +
-    '<p class="hsub">' + (done ? 'Hôm nay Thầy đã luyện xong. Không áp lực, cứ thêm một chút nếu còn hứng.' : 'Mỗi ngày một chút. Không áp lực, cứ thử xem nhé.') + '</p>' +
-    '<button class="start3d" data-act="start">' + (done ? 'Luyện thêm' : 'Bắt đầu thôi') + '</button></section>' +
-    '<div class="daily card">' + RING(done ? 1 : 0, done ? '1/1' : '0/1') + '<div><b>Mục tiêu hôm nay</b><span>Ôn thẻ → ' + S.set.newPerDay + ' thẻ mới → bài nghe nhanh → 1 từ Toán</span></div></div>' +
-    '<h2 class="sec">Luyện kỹ năng</h2><div class="tiles">' +
-    tile('t1', 'lmenu', 'headphones', 'Luyện nghe', lsub) +
-    tile('t2', 'smenu', 'mic', 'Luyện nói', 'Phản xạ, nói đuổi') +
-    (window.NV ? tile('t3', 'nvmenu', 'roles', 'Nhập vai', S.sp && S.sp.m === 'nv' && resumeItems() ? 'có tình huống đang dở' : '12 tình huống') : '') +
-    (window.EM ? tile('t4', 'emmenu', 'mail', 'Email mẫu', '12 mẫu, bấm sao chép') : '') + '</div>' +
-    '<div class="stats"><div class="stat"><i>' + IC('flame') + '</i><b>' + shownStreak() + '</b><span>chuỗi ngày</span></div><div class="stat"><i>' + IC('check') + '</i><b>' + n.known + '</b><span>câu đã thuộc</span></div><div class="stat"><i>' + IC('cards') + '</i><b>' + n.due + '</b><span>thẻ đến hạn</span></div></div>' +
-    '<p>Thẻ chưa học: ' + n.fresh + ' / ' + n.total + '. Mỗi buổi: ôn thẻ đến hạn → ' + S.set.newPerDay + ' thẻ mới → 1 bài nghe nhanh → 1 từ Toán mới.</p>' +
-    (S.set.unrev ? '<div class="warn">Bản thử: đang hiện cả nội dung <b>chưa được Thầy duyệt</b> (có nhãn “Chưa duyệt”). Tắt trong Cài đặt khi đã duyệt xong.</div>' : '') +
-    (saveFail ? '<div class="warn">Không lưu được tiến độ vào máy (có thể đang ở chế độ riêng tư hoặc bộ nhớ đầy). Tắt app là mất; hãy dùng Cài đặt → Xuất sao lưu.</div>' : '') +
+// ---------- phần nghe (nghe.js): trạng thái riêng ở khoá tagt_nghe_v1 ----------
+var KHO_NGHE = { getItem: function (k) { return localStorage.getItem(k); }, setItem: function (k, v) { localStorage.setItem(k, v); } };
+var NGS = window.NG.nap(KHO_NGHE);
+var ML = null, mlLoi = false;     // mục lục bài nghe (nghe/muc_luc.json)
+var TEN_TUAN = { 1: 'Viên phấn biến mất', 2: 'Chiếc ô đỏ', 3: 'Vị khách bí ẩn', 4: 'Chiếc va li lạ' };
+function napMucLuc() {
+  var loi = function () { mlLoi = true; if (VIEW === 'home' || VIEW === 'ngmap') render(); };
+  if (!window.fetch) { loi(); return; }
+  fetch('nghe/muc_luc.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (j) { if (!NG.danhSach(j).length) throw new Error('rong'); ML = j; if (VIEW === 'home' || VIEW === 'ngmap') render(); }).catch(loi);
+}
+function tenBai(m) {          // "Tập 3" (đánh số riêng phim) hoặc "Tin"
+  if (m.loai === 'tin') return 'Tin';
+  return 'Tập ' + (NG.danhSach(ML).filter(function (x) { return x.loai === 'phim'; }).map(function (x) { return x.id; }).indexOf(m.id) + 1);
+}
+function baiHomNay() {
+  if (!ML) return null;
+  var c = NG.chonBai(NGS, ML);
+  return c && { kieu: c.kieu, m: NG.danhSach(ML).filter(function (m) { return m.id === c.id; })[0] };
+}
+function canhBao() {
+  return (saveFail ? '<div class="warn">Không lưu được tiến độ vào máy (có thể đang ở chế độ riêng tư hoặc bộ nhớ đầy). Tắt app là mất; hãy dùng Cài đặt → Xuất sao lưu.</div>' : '') +
     (canSpeak ? '' : '<div class="warn">Trình duyệt này không đọc được tiếng Anh. Hãy mở bằng Safari trên iPhone.</div>');
 }
 
+window.BUOI.khoiTao({
+  st: function () { return NGS; }, luu: function () { NG.luu(KHO_NGHE, NGS); }, ve: function () { if (VIEW === 'nghx') render(); },
+  hom: function () { return dayNum(); }, ngay: function () { return ymd(); }, xongNgay: tinhNgay, cai: function () { return S.set; }
+});
+
+window.DO.khoiTao({
+  st: function () { return NGS; }, luu: function () { NG.luu(KHO_NGHE, NGS); }, ve: function () { if (VIEW === 'ngdo') render(); }, ngay: function () { return ymd(); }
+});
+window.RANH.khoiTao({
+  st: function () { return NGS; }, luu: function () { NG.luu(KHO_NGHE, NGS); }, ve: function () { if (VIEW === 'ngranh') render(); }, ngay: function () { return ymd(); }, xongNgay: tinhNgay,
+  ds: function () { return ML ? NG.danhSach(ML).map(function (m) { return m.id; }) : []; }
+});
+// Nút vào bài đo: chưa đo, đang dở, đến hạn (4 tuần) hoặc xem lại kết quả.
+function nutBaiDo() {
+  var ds = NGS['do'], cuoi = ds[ds.length - 1], con = NG.conNgayDo(NGS, ymd()), ten, phu;
+  if (NGS.dangDo) { ten = 'Bài đo đang làm dở'; phu = 'Đã trả lời ' + Object.keys(NGS.dangDo.tl).length + '/24 câu, bấm để làm tiếp'; }
+  else if (!cuoi) { ten = 'Đo trình độ đầu khoá'; phu = '24 câu, khoảng 8 phút, để biết Thầy vướng ở đâu'; }
+  else if (!con) { ten = 'Đến lúc đo lại'; phu = 'Đã đủ 4 tuần kể từ lần đo trước'; }
+  else { ten = 'Kết quả đo'; phu = 'Bắt âm ' + cuoi.am + ' · Từ ' + cuoi.tu + ' · Câu ' + cuoi.cau + ' · Nối ý ' + cuoi.y + ' (trên 6)'; }
+  return '<button class="ng-link" data-act="ngdo"><b>' + ten + '</b><span>' + phu + '</span></button>';
+}
+
+// ---------- màn Hôm nay ----------
+function renderHome(v) {
+  var t = baiHomNay(), phut = NG.tongPhut(NGS);
+  var h = '<div class="ng-top"><p>Chuỗi <b>' + shownStreak() + '</b> ngày · <b>' + phut + '</b> phút đã nghe</p>' +
+    '<button class="ghost iconbtn" data-act="theme" aria-label="' + (S.set.theme === 'dark' ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối') + '">' + IC(S.set.theme === 'dark' ? 'sun' : 'moon') + '</button></div>';
+  if (!t) h += '<h1 class="ng-hello">Chào Thầy!</h1><div class="card"><p>' + (mlLoi ? 'Chưa tải được danh sách bài nghe. Khi có mạng, Thầy đóng app rồi mở lại.' : 'Đang tải danh sách bài nghe…') + '</p></div>';
+  else {
+    var ten = tenBai(t.m), noi = ten.charAt(0).toLowerCase() + ten.slice(1);
+    h += '<h1 class="ng-hello">Chào Thầy, hôm nay ' + (t.kieu === 'on' ? 'ôn lại ' : t.kieu === 'tiep' ? 'nghe tiếp ' : 'nghe ') + esc(noi).replace(/ (\d+)$/, '&nbsp;$1') + '</h1>' +
+      '<div class="ng-cover"' + (t.m.tranh ? ' style="background-image:linear-gradient(transparent 40%,rgba(0,0,0,.65)),url(nghe/' + encodeURIComponent(t.m.id) + '/p1.webp)"' : '') + '><b>' + esc(ten) + ' · ' + esc(t.m.ten) + '</b><span>Room 207</span></div>' +
+      '<button class="pri big" data-act="nghoc">' + (t.kieu === 'tiep' ? 'Học tiếp · bước ' + (NGS.dang.buoc + 1) + '/7' : 'Học hôm nay · 10 phút') + '</button>' +
+      '<button class="soft" data-act="ngranh">Nghe rảnh tay · 10 phút</button>';
+    var tuan = t.m.tuan, trong = NG.danhSach(ML).filter(function (m) { return m.tuan === tuan; });
+    var roi = trong.filter(function (m) { return NGS.xong[m.id]; }).length;
+    h += '<button class="ng-link" data-go="ngmap"><b>Hành trình</b><span>Tuần ' + esc(tuan) + (TEN_TUAN[tuan] ? ': ' + TEN_TUAN[tuan] : '') + ' · đã học ' + roi + '/' + trong.length + '</span>' +
+      '<span class="ng-bar" aria-hidden="true"><i style="width:' + Math.round(roi / Math.max(1, trong.length) * 100) + '%"></i></span></button>';
+  }
+  h += nutBaiDo() + '<button class="ng-link" data-go="kho"><b>Kho luyện thêm</b><span>Thẻ câu, luyện nói, nhập vai, email, từ điển Toán</span></button>';
+  v.innerHTML = h + canhBao();
+}
+
+// ---------- Hành trình: bản đồ phim, mỗi tuần một bí ẩn ----------
+function renderNgmap(v) {
+  var h = '<h1>Hành trình</h1>' + nutBaiDo();
+  if (!ML) h += '<div class="card"><p>' + (mlLoi ? 'Chưa tải được danh sách bài nghe. Khi có mạng, Thầy mở lại app.' : 'Đang tải…') + '</p></div>';
+  else {
+    var t = baiHomNay(), ds = NG.danhSach(ML), tuans = [];
+    ds.forEach(function (m) { if (tuans.indexOf(m.tuan) < 0) tuans.push(m.tuan); });
+    tuans.forEach(function (tuan) {
+      var trong = ds.filter(function (m) { return m.tuan === tuan; });
+      var roi = trong.filter(function (m) { return NGS.xong[m.id]; }).length;
+      h += '<h2>Tuần ' + esc(tuan) + (TEN_TUAN[tuan] ? ': ' + TEN_TUAN[tuan] : '') + '</h2><ol class="ng-map">';
+      trong.forEach(function (m) {
+        var xong = NGS.xong[m.id], nay = t && t.m.id === m.id;
+        var moc = m.tranh ? '<img class="ng-moc" src="nghe/' + encodeURIComponent(m.id) + '/p1.webp" alt="">' : '<span class="ng-moc" aria-hidden="true">' + (xong ? '✓' : nay ? '▶' : '·') + '</span>';
+        var trong_ = moc + '<span class="ng-ten"><b>' + esc(tenBai(m)) + '</b> ' + esc(m.ten) + '<small>' + (xong ? '✓ đã học · đúng ' + Math.round(xong.diem * 100) + '%' : nay ? 'Hôm nay, chạm để vào học' : 'chưa học') + '</small></span>';
+        h += '<li class="' + (xong ? 'xong' : '') + (nay ? ' nay' : '') + '">' + (nay ? '<button data-go="home">' + trong_ + '</button>' : '<div>' + trong_ + '</div>') + '</li>';
+      });
+      h += '</ol><p class="ng-note">' + (roi === trong.length ? '★ Thầy đã giải xong bí ẩn tuần này.' : 'Còn ' + (trong.length - roi) + ' tập nữa là giải được bí ẩn.') + '</p>';
+    });
+  }
+  v.innerHTML = h;
+}
+
+// ---------- Kho: mọi phần luyện đã có ----------
+function renderKho(v) {
+  var n = counts();
+  function muc(attr, ic, ten, phu) { return '<button class="ng-link" ' + attr + '><b>' + IC(ic) + ' ' + ten + '</b><span>' + phu + '</span></button>'; }
+  var lsub = (function () { var it = S.ls && lsItems(); return it && S.ls.r.length > 0 && S.ls.r.length < lsTotal(it) ? 'Có bài đang dở' : 'Nghe chép, nối âm, hội thoại ngắn'; })();
+  v.innerHTML = '<h1>Kho</h1>' +
+    muc('data-act="start"', 'spark', 'Luyện thẻ hôm nay', 'Ôn thẻ đến hạn → ' + S.set.newPerDay + ' thẻ mới → nghe nhanh → 1 từ Toán') +
+    muc('data-go="lib"', 'cards', 'Thẻ câu', 'Đã thuộc ' + n.known + ' · đến hạn ' + n.due + ' · chưa học ' + n.fresh + '/' + n.total) +
+    muc('data-act="lmenu"', 'headphones', 'Luyện nghe cũ', lsub) +
+    muc('data-act="smenu"', 'mic', 'Luyện nói', 'Phản xạ, nói đuổi, ghép câu, đọc đoạn') +
+    (window.NV ? muc('data-act="nvmenu"', 'roles', 'Nhập vai', S.sp && S.sp.m === 'nv' && resumeItems() ? 'Có tình huống đang dở' : '12 tình huống') : '') +
+    (window.EM ? muc('data-act="emmenu"', 'mail', 'Email mẫu', '12 mẫu, bấm sao chép') : '') +
+    muc('data-go="math"', 'math', 'Từ điển Toán', 'Thuật ngữ và cách đọc công thức') +
+    (S.set.unrev ? '<div class="warn">Bản thử: đang hiện cả nội dung <b>chưa được Thầy duyệt</b> (có nhãn “Chưa duyệt”). Tắt trong Cài đặt khi đã duyệt xong.</div>' : '') + canhBao();
+}
 // ---------- cài đặt, sao lưu ----------
 function renderSettings(v) {
   var vs = voices.map(function (x) { return '<option value="' + esc(x.voiceURI) + '"' + (S.set.voice === x.voiceURI ? ' selected' : '') + '>' + esc(x.name + ' (' + x.lang + ')') + '</option>'; }).join('');
@@ -353,13 +439,16 @@ function renderSettings(v) {
     '<label class="set">Thẻ mới mỗi buổi<select data-set="newPerDay" style="width:90px">' + [3, 5, 8].map(function (n) { return '<option' + (S.set.newPerDay === n ? ' selected' : '') + '>' + n + '</option>'; }).join('') + '</select></label>' +
     '<label class="set">Giao diện<select data-set="theme" style="width:140px">' + [['light', 'Sáng'], ['dark', 'Tối']].map(function (o) { return '<option value="' + o[0] + '"' + (S.set.theme === o[0] ? ' selected' : '') + '>' + o[1] + '</option>'; }).join('') + '</select></label>' +
     '<label class="set">Giọng đọc<select data-set="voice" style="width:200px"><option value="">Tự chọn giọng Mỹ</option>' + vs + '</select></label>' +
+    '<h2>Buổi nghe 10 phút</h2>' +
+    '<label class="set">Tốc độ giọng phim<select data-nghe="tocDo" style="width:110px">' + [0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1].map(function (n) { return '<option value="' + n + '"' + (NGS.tocDo === n ? ' selected' : '') + '>' + String(n).replace('.', ',') + '×</option>'; }).join('') + '</select></label>' +
+    '<label class="set">Gợi ý trước khi trả lời<select data-nghe="gocY" style="width:140px"><option value="1"' + (NGS.gocY !== 0 ? ' selected' : '') + '>Đủ 4 nấc</option><option value="0"' + (NGS.gocY === 0 ? ' selected' : '') + '>Chỉ 2 nấc</option></select></label>' +
     '<h2>Luyện nói</h2>' +
     '<label class="set">Ghi âm giọng Thầy (lưu trong máy ' + (window.NOI ? NOI.days : 7) + ' ngày)<input type="checkbox" data-set="rec"' + (S.set.rec ? ' checked' : '') + '></label>' +
     '<label class="set">Hiện chữ máy nghe được (trình duyệt có thể gửi âm thanh cho Apple/Google để nhận dạng)<input type="checkbox" data-set="asr"' + (S.set.asr ? ' checked' : '') + '></label>' +
     '<button data-act="rclear" style="margin-top:8px">Xoá hết ghi âm trong máy</button>' +
     '<h2>Sao lưu</h2><div class="row"><button data-act="export">Xuất sao lưu</button><button data-act="import">Nhập sao lưu</button></div>' +
     '<input type="file" id="imp" accept="application/json" class="hide">' +
-    '<p class="th" style="margin-top:8px">File sao lưu chỉ có tiến độ và câu Thầy thêm, không có dữ liệu ai khác.</p>' +
+    '<p class="th" style="margin-top:8px">File sao lưu chỉ có tiến độ (cả phần nghe) và câu Thầy thêm, không có dữ liệu ai khác.</p>' +
     '<h2>Xoá tiến độ</h2><button data-act="reset" style="color:var(--bad)">Xoá toàn bộ tiến độ trong máy</button>';
 }
 function applyTheme() { document.documentElement.setAttribute('data-theme', S.set.theme === 'dark' ? 'dark' : 'light'); }
@@ -996,7 +1085,7 @@ function emCopy() {
 var VIEW = 'home';
 function go(name) {
   if (name !== 'emx') { EMS.id = null; EMS.vals = {}; EMS.warned = false; }   // chữ Thầy gõ trong email mẫu không được giữ lại khi rời màn
-  spLeave(); VIEW = name; if (canSpeak) { try { speechSynthesis.cancel(); } catch (e) { /* bỏ qua */ } }
+  spLeave(); BUOI.roi(); DO.roi(); RANH.roi(); VIEW = name; if (canSpeak) { try { speechSynthesis.cancel(); } catch (e) { /* bỏ qua */ } }
   render();
   window.scrollTo(0, 0);
 }
@@ -1004,6 +1093,11 @@ function render() {
   var v = $('#view');
   if (VIEW === 'home') renderHome(v);
   else if (VIEW === 'session') renderSession(v);
+  else if (VIEW === 'kho') renderKho(v);
+  else if (VIEW === 'ngmap') renderNgmap(v);
+  else if (VIEW === 'nghx') BUOI.ve(v);
+  else if (VIEW === 'ngdo') DO.ve(v);
+  else if (VIEW === 'ngranh') RANH.ve(v);
   else if (VIEW === 'lib') renderLib(v);
   else if (VIEW === 'math') renderMath(v);
   else if (VIEW === 'listen') renderListen(v);
@@ -1023,8 +1117,9 @@ function render() {
       v.insertBefore(ph, h1); ph.appendChild(h1); ph.insertAdjacentHTML('beforeend', MS(mood, 56));
     }
   }
+  if (['listen', 'speak', 'nvm', 'em'].indexOf(VIEW) >= 0 || (VIEW === 'lib' && !LIB.open) || (VIEW === 'math' && !MATH.open)) v.insertAdjacentHTML('afterbegin', '<button class="ghost ng-back" data-go="kho">← Kho</button>');
   Array.prototype.forEach.call(document.querySelectorAll('nav button'), function (b) {
-    var on = b.dataset.go === (['session', 'listen', 'lx', 'lgen', 'speak', 'sx', 'nvm', 'em', 'emx'].indexOf(VIEW) >= 0 ? 'home' : VIEW);
+    var on = b.dataset.go === (VIEW === 'nghx' || VIEW === 'ngdo' || VIEW === 'ngranh' ? 'home' : ['session', 'lib', 'math', 'listen', 'lx', 'lgen', 'speak', 'sx', 'nvm', 'em', 'emx'].indexOf(VIEW) >= 0 ? 'kho' : VIEW);
     b.classList.toggle('on', on);
     if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
   });
@@ -1042,6 +1137,23 @@ function dlBackup(blob, fn) {
 }
 function act(a, b) {
   var s;
+  if (a.indexOf('nb') === 0) {       // nút trong buổi học: chặn chạm đúp (nút nghe chặn riêng từng nút)
+    var nghe = a === 'nbphat' || a === 'nbca' || a === 'nbon', khoa = a + '|' + (b.dataset.k || '') + (b.dataset.cham || ''), gio = Date.now();
+    if (nghe) { if (lastSnd[khoa] && gio - lastSnd[khoa] < 400) return; lastSnd = {}; lastSnd[khoa] = gio; }
+    else { if (gio - lastAct < (a === 'nbtoc' || a === 'nbloai' || a === 'nby2' || a === 'nbxt' ? 250 : 500)) return; lastAct = gio; }
+    stopVoice(); BUOI.bam(a, b); return;
+  }
+  if (a.indexOf('bd') === 0) {       // nút trong bài đo: chặn chạm đúp
+    var gd = Date.now(); if (a !== 'bdnghe') { if (gd - lastAct < 500) return; lastAct = gd; }
+    stopVoice(); DO.bam(a, b); return;
+  }
+  if (a === 'ngdo') { lastAct = Date.now(); go('ngdo'); DO.mo(); RANH.napDe(NGS.dangDo ? NGS.dangDo.de : NG.deKeTiep(NGS)); return; }
+  if (a === 'ngranh') { var br = baiHomNay(); if (!br || !br.m || VIEW !== 'home') return; go('ngranh'); RANH.mo(br.m); render(); return; }
+  if (VIEW === 'ngranh' && a.indexOf('ra') === 0) { RANH.bam(a); return; }
+  if (a === 'nghoc') {
+    var bh = baiHomNay(); if (!bh || !bh.m || VIEW !== 'home') return;
+    lastAct = Date.now(); go('nghx'); BUOI.mo(bh.m.id); RANH.nap(bh.m.id); return;
+  }
   if (['rate', 'listen', 'termdone', 'dcheck', 'lrate', 'dpick', 'lnext', 'ldict', 'llia', 'ldlg', 'lshow2', 'lresume', 'sbegin', 'sstop', 'srate', 'sstart', 'dstep', 'nvnext', 'emcopy'].indexOf(a) >= 0) {   // chặn chạm đúp chấm nhầm thẻ kế tiếp
     var now = Date.now(); if (now - lastAct < 500) return; lastAct = now;
   } else if (['say', 'sayd', 'smodel', 'smine', 'dmodel', 'dsent', 'ghint', 'nvhear', 'emsay'].indexOf(a) >= 0) {   // nút nghe: chặn chạm đúp riêng từng nút, không cản nút khác
@@ -1173,7 +1285,7 @@ function act(a, b) {
       }
       break;
     case 'export': {
-      var blob = new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' });
+      var blob = new Blob([JSON.stringify(NG.ghepSaoLuu(S, NGS), null, 1)], { type: 'application/json' });
       var fn = 'TiengAnh_SaoLuu_' + ymd() + '.json';
       // iPhone: dùng bảng Chia sẻ (Lưu vào Tệp, AirDrop…) nếu có; không được thì tải xuống như thường
       try {
@@ -1187,7 +1299,7 @@ function act(a, b) {
     }
     case 'import': $('#imp').click(); break;
     case 'reset':
-      if (confirm('Xoá toàn bộ tiến độ và câu Thầy đã thêm trong máy này? Nên xuất sao lưu trước.')) { if (window.NOI && NOI.canStore) NOI.clear().catch(function () { /* bỏ qua */ }); S = defaults(); save(); applyTheme(); render(); }
+      if (confirm('Xoá toàn bộ tiến độ và câu Thầy đã thêm trong máy này? Nên xuất sao lưu trước.')) { if (window.NOI && NOI.canStore) NOI.clear().catch(function () { /* bỏ qua */ }); S = defaults(); save(); NGS = NG.macDinh(); NG.luu(KHO_NGHE, NGS); applyTheme(); render(); }
       break;
   }
 }
@@ -1207,11 +1319,13 @@ document.addEventListener('change', function (e) {
       try { o = JSON.parse(r.result); } catch (er) { o = null; }
       if (!isObj(o) || !isObj(o.cards) || !isObj(o.set)) { alert('File này không phải file sao lưu của app.'); return; }
       if (!confirm('Thay toàn bộ tiến độ hiện tại bằng file sao lưu này?')) return;
-      S = normalize(o); save(); applyTheme(); render(); alert('Đã nhập sao lưu.');
+      S = normalize(o); save(); NGS = NG.tuSaoLuu(o, NGS); NG.luu(KHO_NGHE, NGS); applyTheme(); render(); alert('Đã nhập sao lưu.');
     };
     r.onerror = function () { alert('Không đọc được file.'); };
     r.readAsText(f);
     t.value = '';       // cho phép chọn lại đúng file đó
+  } else if (t.dataset.nghe === 'tocDo' || t.dataset.nghe === 'gocY') {
+    NGS[t.dataset.nghe] = Number(t.value); NGS = NG.lamSach(NGS); NG.luu(KHO_NGHE, NGS);
   } else if (t.dataset.set) {
     var k = t.dataset.set, val = t.type === 'checkbox' ? t.checked : (k === 'newPerDay' ? parseInt(t.value, 10) : t.value);
     if (k === 'unrev' && val === false && (S.sp || S.ls) && !confirm('Tắt hiện nội dung chưa duyệt có thể làm bài nói/nghe đang dở không tiếp được (vì mọi nội dung mới đều chưa duyệt). Vẫn tắt?')) { t.checked = true; return; }
@@ -1233,6 +1347,7 @@ document.addEventListener('input', function (e) {
 
 applyTheme();
 render();
+napMucLuc();
 if (window.NOI && NOI.canStore) NOI.sweep().catch(function () { /* bỏ qua */ });   // xoá ghi âm quá 7 ngày ngay khi mở app
 document.addEventListener('visibilitychange', function () { if (document.hidden && SP && SP.ph === 'talk') spStop(); });
 })();

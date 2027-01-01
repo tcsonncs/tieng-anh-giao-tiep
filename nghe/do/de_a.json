@@ -1,0 +1,560 @@
+{
+ "id": "A",
+ "phienBan": 1,
+ "toc": "-10%",
+ "giong": {
+  "A": "en-US-AndrewNeural",
+  "B": "en-US-JennyNeural"
+ },
+ "cau": [
+  {
+   "n": 1,
+   "lop": "am",
+   "kieu": "chon",
+   "en": "Please leave it here.",
+   "mp3": "c01.mp3",
+   "vai": "A",
+   "hoi": "Thầy nghe thấy từ nào?",
+   "chon": [
+    "live",
+    "leave",
+    "leaf"
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "leave",
+     "vi": "để lại, rời đi"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "lop": "am",
+   "kieu": "chon",
+   "en": "I walk every morning.",
+   "mp3": "c02.mp3",
+   "vai": "B",
+   "hoi": "Thầy nghe thấy từ nào?",
+   "chon": [
+    "walk",
+    "woke",
+    "work"
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "walk",
+     "vi": "đi bộ"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "lop": "am",
+   "kieu": "dem",
+   "en": "Can I have a cup of tea?",
+   "mp3": "c03.mp3",
+   "vai": "A",
+   "hoi": "Câu vừa nghe có mấy từ?",
+   "chon": [
+    "7",
+    "8",
+    "6"
+   ],
+   "dung": 0,
+   "tu": [],
+   "nghia": "Cho tôi xin một tách trà được không?"
+  },
+  {
+   "n": 4,
+   "lop": "am",
+   "kieu": "dem",
+   "en": "What are you doing?",
+   "mp3": "c04.mp3",
+   "vai": "B",
+   "hoi": "Câu vừa nghe có mấy từ?",
+   "chon": [
+    "5",
+    "3",
+    "4"
+   ],
+   "dung": 2,
+   "tu": [],
+   "nghia": "Bạn đang làm gì thế?"
+  },
+  {
+   "n": 5,
+   "lop": "am",
+   "kieu": "dien",
+   "en": "We have a meeting on Tuesday.",
+   "mp3": "c05.mp3",
+   "vai": "A",
+   "hoi": "We have a meeting on _____.",
+   "chon": [
+    "Thursday",
+    "Tuesday",
+    "today"
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "Tuesday",
+     "vi": "thứ Ba"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "lop": "am",
+   "kieu": "dien",
+   "en": "Put it on the table.",
+   "mp3": "c06.mp3",
+   "vai": "B",
+   "hoi": "Put it on the _____.",
+   "chon": [
+    "cable",
+    "table",
+    "label"
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "table",
+     "vi": "cái bàn"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "lop": "tu",
+   "kieu": "so",
+   "en": "thirteen",
+   "mp3": "c07.mp3",
+   "vai": "A",
+   "hoi": "Số nào?",
+   "chon": [
+    "3",
+    "13",
+    "30"
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "thirteen",
+     "vi": "số 13"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "lop": "tu",
+   "kieu": "so",
+   "en": "fifty",
+   "mp3": "c08.mp3",
+   "vai": "B",
+   "hoi": "Số nào?",
+   "chon": [
+    "15",
+    "5",
+    "50"
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "fifty",
+     "vi": "số 50"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "lop": "tu",
+   "kieu": "so",
+   "en": "seven",
+   "mp3": "c09.mp3",
+   "vai": "A",
+   "hoi": "Số nào?",
+   "chon": [
+    "7",
+    "11",
+    "6"
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "seven",
+     "vi": "số 7"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "lop": "tu",
+   "kieu": "nghia",
+   "en": "triangle",
+   "mp3": "c10.mp3",
+   "vai": "B",
+   "hoi": "Từ này nghĩa là gì?",
+   "chon": [
+    "hình vuông",
+    "hình tròn",
+    "hình tam giác"
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "triangle",
+     "vi": "hình tam giác"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "lop": "tu",
+   "kieu": "nghia",
+   "en": "Monday",
+   "mp3": "c11.mp3",
+   "vai": "A",
+   "hoi": "Từ này nghĩa là gì?",
+   "chon": [
+    "thứ Hai",
+    "thứ Sáu",
+    "Chủ nhật"
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "Monday",
+     "vi": "thứ Hai"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "lop": "tu",
+   "kieu": "nghia",
+   "en": "book",
+   "mp3": "c12.mp3",
+   "vai": "B",
+   "hoi": "Từ này nghĩa là gì?",
+   "chon": [
+    "cái bảng",
+    "quyển sách",
+    "cái bàn"
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "book",
+     "vi": "quyển sách"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "lop": "cau",
+   "kieu": "nghia",
+   "en": "Open your books.",
+   "mp3": "c13.mp3",
+   "vai": "A",
+   "hoi": "Câu này nghĩa là gì?",
+   "chon": [
+    "Lật sang trang sau.",
+    "Mở sách ra.",
+    "Gấp sách lại."
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "open",
+     "vi": "mở"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "lop": "cau",
+   "kieu": "nghia",
+   "en": "Sit down, please.",
+   "mp3": "c14.mp3",
+   "vai": "B",
+   "hoi": "Câu này nghĩa là gì?",
+   "chon": [
+    "Mời đứng lên.",
+    "Mời lên bảng.",
+    "Mời ngồi xuống."
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "sit down",
+     "vi": "ngồi xuống"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "lop": "cau",
+   "kieu": "nghia",
+   "en": "Listen carefully.",
+   "mp3": "c15.mp3",
+   "vai": "A",
+   "hoi": "Câu này nghĩa là gì?",
+   "chon": [
+    "Nghe cho kỹ.",
+    "Viết cho cẩn thận.",
+    "Đọc cho to."
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "carefully",
+     "vi": "cẩn thận, kỹ"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "lop": "cau",
+   "kieu": "dap",
+   "en": "How are you?",
+   "mp3": "c16.mp3",
+   "vai": "B",
+   "hoi": "Chọn câu đáp hợp nhất.",
+   "chon": [
+    "Bây giờ là 9 giờ, cảm ơn.",
+    "Tên tôi là Nam, cảm ơn.",
+    "Tôi khỏe, cảm ơn."
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "how are you",
+     "vi": "bạn khỏe không"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "lop": "cau",
+   "kieu": "dap",
+   "en": "What time is it?",
+   "mp3": "c17.mp3",
+   "vai": "A",
+   "hoi": "Chọn câu đáp hợp nhất.",
+   "chon": [
+    "Bây giờ là 9 giờ.",
+    "Tôi có 9 quyển sách.",
+    "Hôm nay là ngày 9."
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "time",
+     "vi": "giờ, thời gian"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "lop": "cau",
+   "kieu": "dap",
+   "en": "Where do you work?",
+   "mp3": "c18.mp3",
+   "vai": "B",
+   "hoi": "Chọn câu đáp hợp nhất.",
+   "chon": [
+    "Tôi đến từ Nhật Bản.",
+    "Tôi làm việc lúc 7 giờ.",
+    "Tôi làm ở bệnh viện."
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "where",
+     "vi": "ở đâu"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "lop": "y",
+   "kieu": "y",
+   "doan": "D1",
+   "hoi": "Vì sao chiều thứ Sáu không gặp được?",
+   "chon": [
+    "Quán cà phê đóng cửa",
+    "Người nữ có tiết dạy hoặc học",
+    "Người nam đi vắng"
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "class",
+     "vi": "tiết học, lớp"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "lop": "y",
+   "kieu": "y",
+   "doan": "D1",
+   "hoi": "Hai người hẹn gặp lúc nào?",
+   "chon": [
+    "Sáng thứ Bảy",
+    "Chiều thứ Sáu",
+    "Chiều thứ Bảy"
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "morning",
+     "vi": "buổi sáng"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "lop": "y",
+   "kieu": "y",
+   "doan": "D1",
+   "hoi": "Hai người hẹn gặp ở đâu?",
+   "chon": [
+    "Quán cà phê gần thư viện",
+    "Trong thư viện",
+    "Trong lớp học"
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "near",
+     "vi": "gần"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "lop": "y",
+   "kieu": "y",
+   "doan": "D2",
+   "hoi": "Bình thường người nói đi làm bằng gì?",
+   "chon": [
+    "Taxi",
+    "Xe đạp",
+    "Xe buýt"
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "bus",
+     "vi": "xe buýt"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "lop": "y",
+   "kieu": "y",
+   "doan": "D2",
+   "hoi": "Vì sao hôm nay người nói đi taxi?",
+   "chon": [
+    "Người nói dậy muộn",
+    "Xe buýt đến muộn",
+    "Trời mưa to"
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "late",
+     "vi": "muộn"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "lop": "y",
+   "kieu": "y",
+   "doan": "D2",
+   "hoi": "Ngày mai người nói định làm gì?",
+   "chon": [
+    "Nghỉ ở nhà",
+    "Đi taxi tiếp",
+    "Đi khỏi nhà sớm hơn"
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "earlier",
+     "vi": "sớm hơn"
+    }
+   ]
+  }
+ ],
+ "doan": [
+  {
+   "id": "D1",
+   "mp3": "d1.mp3",
+   "loi": [
+    {
+     "vai": "A",
+     "en": "Are you free on Friday afternoon?",
+     "vi": "Chiều thứ Sáu cô rảnh không?"
+    },
+    {
+     "vai": "B",
+     "en": "No, I have a class until five.",
+     "vi": "Không, tôi có tiết đến năm giờ."
+    },
+    {
+     "vai": "A",
+     "en": "How about Saturday morning?",
+     "vi": "Thế sáng thứ Bảy thì sao?"
+    },
+    {
+     "vai": "B",
+     "en": "Saturday is fine. Where do we meet?",
+     "vi": "Thứ Bảy được. Mình gặp ở đâu?"
+    },
+    {
+     "vai": "A",
+     "en": "At the coffee shop near the library.",
+     "vi": "Ở quán cà phê gần thư viện."
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "mp3": "d2.mp3",
+   "loi": [
+    {
+     "vai": "B",
+     "en": "I usually go to work by bus.",
+     "vi": "Tôi thường đi làm bằng xe buýt."
+    },
+    {
+     "vai": "B",
+     "en": "Today the bus was very late.",
+     "vi": "Hôm nay xe buýt đến rất muộn."
+    },
+    {
+     "vai": "B",
+     "en": "So I took a taxi.",
+     "vi": "Nên tôi đi taxi."
+    },
+    {
+     "vai": "B",
+     "en": "The taxi was fast but expensive.",
+     "vi": "Taxi nhanh nhưng đắt."
+    },
+    {
+     "vai": "B",
+     "en": "Tomorrow I will leave home earlier.",
+     "vi": "Ngày mai tôi sẽ đi sớm hơn."
+    }
+   ]
+  }
+ ],
+ "duyet": "chua"
+}

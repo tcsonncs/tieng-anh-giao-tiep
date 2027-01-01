@@ -1,0 +1,186 @@
+{
+ "id": "T014",
+ "loai": "phim",
+ "tuan": 3,
+ "chang": 1,
+ "ten": "Hẹn họp",
+ "boiCanh": "Thầy Minh và Anna xem lịch để chuẩn bị buổi họp đón vị khách bí ẩn.",
+ "tuMoi": [
+  {
+   "en": "schedule",
+   "vi": "lịch trình, thời khoá biểu"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Anna",
+   "en": "Minh, when is the meeting on our schedule?",
+   "vi": "Thầy Minh, cuộc họp trên lịch của mình là khi nào?",
+   "khoa": [
+    "meeting",
+    "schedule"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Minh",
+   "en": "Tuesday at 9. No, wait. Friday at 10!",
+   "doc": "Tuesday at nine. No, wait. Friday at ten!",
+   "vi": "Thứ Ba lúc 9 giờ. À không, khoan. Thứ Sáu lúc 10 giờ!",
+   "khoa": [
+    "wait",
+    "Friday"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Anna",
+   "en": "Friday at 10? I am free then.",
+   "doc": "Friday at ten? I am free then.",
+   "vi": "Thứ Sáu lúc 10 giờ à? Lúc đó tôi rảnh.",
+   "khoa": [
+    "free"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Minh",
+   "en": "The email says the guest is a secret.",
+   "vi": "Email nói vị khách là một bí mật.",
+   "khoa": [
+    "email",
+    "secret"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Anna",
+   "en": "Let's buy fresh cake and sweet tea.",
+   "vi": "Mình mua bánh tươi và trà ngọt đi.",
+   "khoa": [
+    "fresh",
+    "sweet"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Minh",
+   "en": "Great! Put a circle on Friday.",
+   "vi": "Tuyệt! Khoanh tròn ngày thứ Sáu lại nhé.",
+   "khoa": [
+    "circle",
+    "Friday"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Anna",
+   "en": "Is Ben coming to the hall meeting?",
+   "vi": "Ben có đến buổi họp ở sảnh không?",
+   "khoa": [
+    "Ben",
+    "hall"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Minh",
+   "en": "Yes. He brings coffee, not chalk!",
+   "vi": "Có. Anh ấy mang cà phê, không mang phấn đâu!",
+   "khoa": [
+    "coffee",
+    "chalk"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "chon",
+   "cau": 1,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "schedule",
+   "nhieu": [
+    "school"
+   ]
+  },
+  {
+   "kieu": "chon",
+   "cau": 3,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "free",
+   "nhieu": [
+    "three"
+   ]
+  },
+  {
+   "kieu": "dem",
+   "cau": 6,
+   "dapAn": 6
+  },
+  {
+   "kieu": "dien",
+   "cau": 2,
+   "che": "Friday",
+   "nhieu": [
+    "Monday",
+    "Sunday"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Anna xin nghỉ dạy vào thứ Sáu",
+   "Thầy Minh huỷ cuộc họp của khoa",
+   "Thầy Minh và Anna xem lịch để hẹn giờ đón khách"
+  ],
+  "dung": 2
+ },
+ "yChinh": {
+  "hoi": "Cuộc họp đón vị khách diễn ra khi nào?",
+  "chon": [
+   "Thứ Ba lúc 9 giờ",
+   "Thứ Sáu lúc 10 giờ",
+   "Chủ nhật lúc 10 giờ"
+  ],
+  "dung": 1
+ },
+ "luot2": {
+  "kieu": "xeptranh",
+  "hoi": "Chuyện diễn ra theo thứ tự nào?",
+  "tranh": [
+   {
+    "chu": "Thầy Minh đổi giờ hẹn từ thứ Ba sang thứ Sáu lúc 10 giờ"
+   },
+   {
+    "chu": "Anna đề nghị mua bánh tươi và trà ngọt"
+   },
+   {
+    "chu": "Thầy Minh đùa rằng Ben sẽ mang cà phê chứ không mang phấn"
+   }
+  ],
+  "giaiThich": "Thầy Minh chỉnh lại giờ họp sang thứ Sáu 10 giờ (câu 2), Anna bàn mua bánh và trà (câu 5), rồi hai người đùa về Ben (câu 7–8)."
+ },
+ "chot": [
+  1,
+  2
+ ],
+ "kho": [
+  1,
+  2,
+  4
+ ],
+ "vaiThay": "Minh",
+ "cauTreo": "Ai sẽ ra sân bay đón vị khách bí ẩn vào sáng thứ Sáu?",
+ "nguon": [],
+ "duyet": "chua"
+}

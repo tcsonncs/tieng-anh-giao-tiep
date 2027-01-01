@@ -147,7 +147,7 @@ window.APP_DATA.cau_chao_lop = [
  {
   "id": "CL14",
   "en": "Please *sit* with your *partner*.",
-  "vi": "Các em ngồi cùng bạn cùng cặp của mình.",
+  "vi": "Các em ngồi cùng bạn cặp của mình.",
   "nhom": "Chào lớp – mở đầu và kết thúc tiết",
   "muc": 1,
   "tinhhuong": "Chia cặp",

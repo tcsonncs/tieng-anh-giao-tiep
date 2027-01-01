@@ -1,0 +1,184 @@
+{
+ "id": "T013",
+ "loai": "phim",
+ "tuan": 3,
+ "chang": 1,
+ "ten": "Bức thư",
+ "boiCanh": "Sáng thứ Hai ở khoa, thầy Minh đọc một email lạ không ghi tên người gửi.",
+ "tuMoi": [
+  {
+   "en": "email",
+   "vi": "thư điện tử"
+  },
+  {
+   "en": "secret",
+   "vi": "bí mật"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Minh",
+   "en": "Linh, look at this strange email.",
+   "vi": "Cô Linh, xem bức thư điện tử lạ này đi.",
+   "khoa": [
+    "strange",
+    "email"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Linh",
+   "en": "Who is it from? Is there a name?",
+   "vi": "Thư của ai thế? Có ghi tên không?",
+   "khoa": [
+    "Who",
+    "name"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Minh",
+   "en": "No name. It says a guest is coming.",
+   "vi": "Không có tên. Thư báo có một vị khách sắp đến.",
+   "khoa": [
+    "guest",
+    "coming"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Linh",
+   "en": "Why is the name a secret?",
+   "vi": "Sao tên người đó lại giữ bí mật nhỉ?",
+   "khoa": [
+    "secret"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Minh",
+   "en": "Look! A small circle sign down here.",
+   "vi": "Nhìn này! Có một dấu vòng tròn nhỏ ở dưới đây.",
+   "khoa": [
+    "circle",
+    "sign"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Linh",
+   "en": "It also says: Meet me in Room 207.",
+   "doc": "It also says: Meet me in Room two oh seven.",
+   "vi": "Thư còn viết: Gặp tôi ở phòng 207.",
+   "khoa": [
+    "Room"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Minh",
+   "en": "This person knows our hall very well.",
+   "vi": "Người này biết rất rõ khu nhà trường mình.",
+   "khoa": [
+    "knows",
+    "hall"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Linh",
+   "en": "Well, it's not Ben. No word about coffee!",
+   "vi": "À, không phải Ben rồi. Chẳng nhắc gì đến cà phê!",
+   "khoa": [
+    "not Ben",
+    "coffee"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "chon",
+   "cau": 1,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "email",
+   "nhieu": [
+    "meal"
+   ]
+  },
+  {
+   "kieu": "chon",
+   "cau": 4,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "secret",
+   "nhieu": [
+    "second"
+   ]
+  },
+  {
+   "kieu": "dem",
+   "cau": 3,
+   "dapAn": 8
+  },
+  {
+   "kieu": "dien",
+   "cau": 7,
+   "che": "hall",
+   "nhieu": [
+    "wall",
+    "ball"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Thư báo thầy Minh được nghỉ dạy",
+   "Thư báo sắp có một vị khách đến",
+   "Thư mời cả khoa đi chợ"
+  ],
+  "dung": 1
+ },
+ "yChinh": {
+  "hoi": "Bức email có điều gì lạ?",
+  "chon": [
+   "Báo có khách đến phòng 207 nhưng không ghi tên",
+   "Gửi nhầm sang khoa khác",
+   "Không có nội dung gì cả"
+  ],
+  "dung": 0
+ },
+ "luot2": {
+  "kieu": "doantiep",
+  "hoi": "Nghe xong câu 6, thầy Minh nhận xét ngầm điều gì về người gửi?",
+  "dungSau": 6,
+  "chon": [
+   "Người gửi chưa từng tới trường",
+   "Người gửi bị gửi nhầm địa chỉ",
+   "Người gửi biết rất rõ khu nhà và phòng 207"
+  ],
+  "dung": 2,
+  "giaiThich": "Ở câu 7, thầy Minh nói: \"This person knows our hall very well.\" Ngụ ý đây là người rất quen trường mình."
+ },
+ "chot": [
+  3,
+  6
+ ],
+ "kho": [
+  1,
+  4,
+  7
+ ],
+ "vaiThay": "Minh",
+ "cauTreo": "Vị khách bí ẩn hẹn họp vào ngày nào, lúc mấy giờ?",
+ "nguon": [],
+ "duyet": "chua"
+}

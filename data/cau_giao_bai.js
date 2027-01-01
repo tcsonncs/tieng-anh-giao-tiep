@@ -251,7 +251,7 @@ window.APP_DATA.cau_giao_bai = [
   "muc": 2,
   "tinhhuong": "Giải thích mất điểm",
   "loi": "points: âm cuối /ts/.",
-  "noiam": "lost points: 'lost-points'",
+  "noiam": "lost points: 'los-points'",
   "duyet": "ok"
  },
  {

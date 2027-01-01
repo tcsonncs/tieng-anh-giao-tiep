@@ -1,0 +1,183 @@
+{
+ "id": "T009",
+ "loai": "phim",
+ "tuan": 2,
+ "chang": 1,
+ "ten": "Đi chợ",
+ "boiCanh": "Anna và Ben đi chợ mua trái cây. Anna mang theo chiếc ô đỏ.",
+ "tuMoi": [
+  {
+   "en": "fresh",
+   "vi": "tươi"
+  },
+  {
+   "en": "basket",
+   "vi": "cái giỏ"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Anna",
+   "en": "This market has very fresh fruit!",
+   "vi": "Chợ này có trái cây tươi lắm!",
+   "khoa": [
+    "market",
+    "fresh"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Ben",
+   "en": "Put apples in the basket. No, wait.",
+   "vi": "Cho táo vào giỏ đi. À không, khoan đã.",
+   "khoa": [
+    "basket",
+    "wait"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Anna",
+   "en": "Do you want oranges or bananas?",
+   "vi": "Anh muốn cam hay chuối?",
+   "khoa": [
+    "oranges",
+    "bananas"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Ben",
+   "en": "Oranges! No, bananas are cheap today.",
+   "vi": "Cam! Không, hôm nay chuối rẻ lắm.",
+   "khoa": [
+    "bananas",
+    "cheap"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Anna",
+   "en": "OK. Let me write it in my notebook.",
+   "vi": "Được rồi. Để tôi ghi vào sổ tay.",
+   "khoa": [
+    "notebook"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Ben",
+   "en": "Nice red umbrella! It is wet now.",
+   "vi": "Chiếc ô đỏ đẹp đấy! Giờ nó ướt rồi.",
+   "khoa": [
+    "red",
+    "wet"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Anna",
+   "en": "Is it yours? I found it yesterday.",
+   "vi": "Của anh à? Hôm qua tôi nhặt được.",
+   "khoa": [
+    "yours",
+    "yesterday"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Ben",
+   "en": "No! My umbrella is blue. Where is it?",
+   "vi": "Không! Ô của tôi màu xanh dương. Nó đâu rồi nhỉ?",
+   "khoa": [
+    "blue"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "chon",
+   "cau": 1,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "fresh",
+   "nhieu": [
+    "fish"
+   ]
+  },
+  {
+   "kieu": "chon",
+   "cau": 4,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "cheap",
+   "nhieu": [
+    "cheese"
+   ]
+  },
+  {
+   "kieu": "dem",
+   "cau": 3,
+   "dapAn": 6
+  },
+  {
+   "kieu": "dien",
+   "cau": 2,
+   "che": "basket",
+   "nhieu": [
+    "bag",
+    "box"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Anna và Ben đi ăn tối ở nhà hàng",
+   "Ben đổi ý liên tục khi chọn trái cây",
+   "Ben đi mua một chiếc ô mới"
+  ],
+  "dung": 1
+ },
+ "yChinh": {
+  "hoi": "Chuyện chính của tập này là gì?",
+  "chon": [
+   "Anna làm mất quyển sổ tay ở chợ",
+   "Ben mua rất nhiều táo đỏ",
+   "Ben đổi ý khi mua trái cây và nói ô của mình màu xanh dương"
+  ],
+  "dung": 2
+ },
+ "luot2": {
+  "kieu": "doantiep",
+  "hoi": "Ben sẽ chọn loại quả nào?",
+  "dungSau": 3,
+  "chon": [
+   "Táo vì táo rất tươi",
+   "Cam rồi đổi sang chuối vì chuối rẻ",
+   "Không mua quả nào cả"
+  ],
+  "dung": 1,
+  "giaiThich": "Ở câu 4, Ben nói \"Oranges! No, bananas are cheap today.\" (đổi ý từ cam sang chuối)."
+ },
+ "chot": [
+  4,
+  8
+ ],
+ "kho": [
+  2,
+  4,
+  8
+ ],
+ "vaiThay": "Ben",
+ "cauTreo": "Nếu ô của Ben màu xanh dương, vậy chiếc ô đỏ là của ai?",
+ "nguon": [],
+ "duyet": "chua"
+}

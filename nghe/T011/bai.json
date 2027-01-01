@@ -1,0 +1,180 @@
+{
+ "id": "T011",
+ "loai": "phim",
+ "tuan": 2,
+ "chang": 1,
+ "ten": "Bữa tối cuối tuần",
+ "boiCanh": "Cuối tuần, nhóm đồng nghiệp hẹn ăn tối ở nhà thầy Minh. Cô Linh mang giỏ trái cây đến trước.",
+ "tuMoi": [
+  {
+   "en": "guest",
+   "vi": "vị khách"
+  },
+  {
+   "en": "sweet",
+   "vi": "ngọt"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Linh",
+   "en": "Hello, Minh! Here is a fruit basket.",
+   "vi": "Chào thầy Minh! Giỏ trái cây đây ạ.",
+   "khoa": [
+    "fruit",
+    "basket"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Minh",
+   "en": "Come in! The fruit looks very fresh.",
+   "vi": "Mời cô vào! Trái cây trông tươi quá.",
+   "khoa": [
+    "fresh"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Linh",
+   "en": "Yes, very sweet. Where is our guest?",
+   "vi": "Vâng, ngọt lắm. Vị khách của chúng ta đâu rồi?",
+   "khoa": [
+    "sweet",
+    "guest"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Minh",
+   "en": "Ben is late again. He loves coffee.",
+   "vi": "Ben lại đến muộn. Anh ấy mê cà phê lắm.",
+   "khoa": [
+    "late",
+    "coffee"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Linh",
+   "en": "Look at my notebook. I asked Anna.",
+   "vi": "Xem sổ tay của tôi này. Tôi có hỏi Anna.",
+   "khoa": [
+    "notebook",
+    "Anna"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Minh",
+   "en": "What did Anna say about the umbrella?",
+   "vi": "Anna nói gì về chiếc ô thế?",
+   "khoa": [
+    "umbrella"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Linh",
+   "en": "Anna said Ben lost his blue umbrella.",
+   "vi": "Anna bảo Ben làm mất chiếc ô màu xanh dương.",
+   "khoa": [
+    "lost",
+    "blue"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Minh",
+   "en": "Oh! Let's show Ben the red umbrella!",
+   "vi": "Ồ! Đưa chiếc ô đỏ cho Ben xem nào!",
+   "khoa": [
+    "red umbrella"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "chon",
+   "cau": 3,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "sweet",
+   "nhieu": [
+    "seat"
+   ]
+  },
+  {
+   "kieu": "chon",
+   "cau": 3,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "guest",
+   "nhieu": [
+    "best"
+   ]
+  },
+  {
+   "kieu": "dem",
+   "cau": 2,
+   "dapAn": 7
+  },
+  {
+   "kieu": "dien",
+   "cau": 7,
+   "che": "blue",
+   "nhieu": [
+    "green",
+    "red"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Cô Linh mang trái cây đến bữa tối và có manh mối mới",
+   "Thầy Minh đi du lịch cuối tuần",
+   "Ben nấu bữa tối cho cả khoa"
+  ],
+  "dung": 0
+ },
+ "yChinh": {
+  "hoi": "Cô Linh cho thầy Minh biết điều gì?",
+  "chon": [
+   "Anna không ăn được trái cây ngọt",
+   "Ben đã làm mất chiếc ô màu xanh dương",
+   "Cô Linh làm mất quyển sổ tay"
+  ],
+  "dung": 1
+ },
+ "luot2": {
+  "kieu": "kelai",
+  "hoi": "Thầy kể lại manh mối mới trong một câu tiếng Việt.",
+  "mau": "Cô Linh ghi trong sổ tay lời Anna kể rằng Ben đã làm mất chiếc ô màu xanh dương.",
+  "y": [
+   "Cô Linh ghi lời Anna trong sổ tay",
+   "Ben đã làm mất chiếc ô màu xanh dương"
+  ],
+  "giaiThich": "Ý chốt ở câu 5 và câu 7 (bẫy ai nói: cô Linh kể lại điều Anna nói về Ben)."
+ },
+ "chot": [
+  3,
+  7
+ ],
+ "kho": [
+  3,
+  5,
+  7
+ ],
+ "vaiThay": "Minh",
+ "cauTreo": "Ben sẽ nói gì khi nhìn thấy chiếc ô đỏ?",
+ "nguon": [],
+ "duyet": "chua"
+}

@@ -1,0 +1,183 @@
+{
+ "id": "T022",
+ "loai": "phim",
+ "tuan": 4,
+ "chang": 1,
+ "ten": "Lộ diện và về nhà",
+ "boiCanh": "Sau buổi báo cáo thành công, cả nhóm tìm ra chủ chiếc va li trước giờ bay về.",
+ "tuMoi": [
+  {
+   "en": "owner",
+   "vi": "chủ nhân"
+  },
+  {
+   "en": "trip",
+   "vi": "chuyến đi"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Minh",
+   "en": "We found the owner of that heavy suitcase!",
+   "vi": "Chúng tôi tìm ra chủ chiếc va li nặng đó rồi!",
+   "khoa": [
+    "owner",
+    "suitcase"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Ben",
+   "en": "Who is it? Did he take mine?",
+   "vi": "Là ai thế? Ông ấy có cầm va li của tôi không?",
+   "khoa": [
+    "Who",
+    "mine"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Minh",
+   "en": "Anna's professor! He loves bright chalk!",
+   "vi": "Giáo sư của Anna! Thầy ấy rất thích phấn màu!",
+   "khoa": [
+    "professor",
+    "bright"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Ben",
+   "en": "Oh! He made a mistake at the counter!",
+   "vi": "Ồ! Thầy ấy cầm nhầm ở quầy làm thủ tục!",
+   "khoa": [
+    "mistake",
+    "counter"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Minh",
+   "en": "He is waiting in the hotel lobby.",
+   "vi": "Thầy ấy đang chờ ở sảnh khách sạn kìa.",
+   "khoa": [
+    "lobby"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Ben",
+   "en": "Great! Lock the chalk. Give me my coffee!",
+   "vi": "Tuyệt! Khoá phấn lại. Trả cà phê cho tôi!",
+   "khoa": [
+    "Lock",
+    "coffee"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Minh",
+   "en": "Anna is not nervous now. Great trip!",
+   "vi": "Anna hết hồi hộp rồi. Chuyến đi thật tuyệt!",
+   "khoa": [
+    "not nervous",
+    "trip"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Ben",
+   "en": "Come on! Our flight is at Gate 8!",
+   "doc": "Come on! Our flight is at Gate eight!",
+   "vi": "Đi thôi! Chuyến bay của mình ở cổng số 8!",
+   "khoa": [
+    "flight",
+    "Gate"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "chon",
+   "cau": 1,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "owner",
+   "nhieu": [
+    "over"
+   ]
+  },
+  {
+   "kieu": "chon",
+   "cau": 7,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "trip",
+   "nhieu": [
+    "tree"
+   ]
+  },
+  {
+   "kieu": "dem",
+   "cau": 5,
+   "dapAn": 7
+  },
+  {
+   "kieu": "dien",
+   "cau": 8,
+   "che": "flight",
+   "nhieu": [
+    "night",
+    "light"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Chủ nhân chiếc va li phấn màu lộ diện và cả nhóm lên đường về nhà",
+   "Ben quyết định ở lại khách sạn thêm một tuần",
+   "Cả nhóm bị mất toàn bộ hành lý"
+  ],
+  "dung": 0
+ },
+ "yChinh": {
+  "hoi": "Chiếc va li toàn phấn màu thực ra là của ai?",
+  "chon": [
+   "Của nhân viên khách sạn",
+   "Của thầy Minh",
+   "Của vị giáo sư cũ của Anna"
+  ],
+  "dung": 2
+ },
+ "luot2": {
+  "kieu": "kelai",
+  "hoi": "Thầy kể lại cái kết của chuyến đi hội thảo trong một câu tiếng Việt.",
+  "mau": "Giáo sư của Anna chính là chủ chiếc va li phấn màu; hai bên đổi lại va li ở sảnh rồi ra sân bay về nhà.",
+  "y": [
+   "Chiếc va li phấn màu là của giáo sư của Anna",
+   "Ben nhận lại va li và cả nhóm ra sân bay về nhà"
+  ],
+  "giaiThich": "Lời giải ở câu 3, 4 và 8."
+ },
+ "chot": [
+  1,
+  7
+ ],
+ "kho": [
+  1,
+  4,
+  7
+ ],
+ "vaiThay": "Minh",
+ "cauTreo": "Trở về phòng 207, nhóm thầy Minh sẽ gặp bí ẩn mới nào ở chặng 2?",
+ "nguon": [],
+ "duyet": "chua"
+}

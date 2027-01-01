@@ -16,7 +16,7 @@ window.APP_DATA.tinhhuong = [
     { w: 'A', en: 'Thank you. May I go to the toilet, please?', vi: 'Em cảm ơn. Cho em ra ngoài đi vệ sinh được không ạ?' },
     { w: 'T', chon: [
       { en: 'Yes, you may. Please come back quickly.', vi: 'Được, em đi đi. Nhớ quay lại nhanh nhé.', gc: 'Ngắn gọn.' },
-      { en: 'Okay, but please be back in five minutes.', vi: 'Được, nhưng em nhớ quay lại sau năm phút.', gc: 'Nêu rõ thời gian.' } ] },
+      { en: 'Okay, but please be back in five minutes.', vi: 'Được, nhưng em nhớ quay lại trong vòng năm phút.', gc: 'Nêu rõ thời gian.' } ] },
     { w: 'A', en: 'Yes, teacher. Are we starting a new lesson today?', vi: 'Vâng ạ. Hôm nay mình học bài mới phải không ạ?' },
     { w: 'T', chon: [
       { en: 'Yes. Today we are going to learn about rational numbers.', vi: 'Đúng vậy. Hôm nay chúng ta học về số hữu tỉ.', gc: 'Thông báo bài mới.' },
@@ -188,7 +188,7 @@ window.APP_DATA.tinhhuong = [
  { id: 'NV10', nhom: 'Đồng nghiệp', ten: 'Chỉ đường và lịch dạy cho đồng nghiệp', muc: 1, duyet: 'chua',
    boicanh: 'Một giảng viên nước ngoài hỏi phòng học, giờ dạy và thiết bị. Nội dung chỉ là ví dụ luyện nói.', nguoi: 'Giảng viên nước ngoài',
    luot: [
-    { w: 'A', en: 'Excuse me, do you know where room two hundred and three is?', vi: 'Xin lỗi, anh/chị có biết phòng hai trăm lẻ ba ở đâu không?' },
+    { w: 'A', en: 'Excuse me, do you know where room two oh three is?', vi: 'Xin lỗi, anh/chị có biết phòng hai trăm lẻ ba ở đâu không?' },
     { w: 'T', chon: [
       { en: "Yes, it's on the second floor, next to the library.", vi: 'Có, ở tầng hai, cạnh thư viện.', gc: 'Chỉ đường (ví dụ).' },
       { en: "Sorry, I'm not sure. Let me check the schedule.", vi: 'Xin lỗi, tôi không chắc. Để tôi xem lại lịch.', gc: 'Khi chưa biết.' } ] },

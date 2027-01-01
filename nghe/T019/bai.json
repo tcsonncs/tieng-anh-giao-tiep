@@ -1,0 +1,182 @@
+{
+ "id": "T019",
+ "loai": "phim",
+ "tuan": 4,
+ "chang": 1,
+ "ten": "Khách sạn",
+ "boiCanh": "Tới nơi hội thảo, thầy Minh và Ben nhận phòng khách sạn.",
+ "tuMoi": [
+  {
+   "en": "lobby",
+   "vi": "sảnh khách sạn"
+  },
+  {
+   "en": "heavy",
+   "vi": "nặng"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Minh",
+   "en": "What a nice hotel lobby!",
+   "vi": "Sảnh khách sạn đẹp quá!",
+   "khoa": [
+    "hotel",
+    "lobby"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Ben",
+   "en": "Yes. Our room is 305. Help me!",
+   "doc": "Yes. Our room is three oh five. Help me!",
+   "vi": "Đúng đấy. Phòng mình là 305. Giúp tôi với!",
+   "khoa": [
+    "room",
+    "Help"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Minh",
+   "en": "Why is your suitcase so heavy?",
+   "vi": "Sao va li của anh nặng thế?",
+   "khoa": [
+    "suitcase",
+    "heavy"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Ben",
+   "en": "I don't know! It was not heavy before.",
+   "vi": "Tôi không biết! Trước đó nó đâu có nặng thế.",
+   "khoa": [
+    "not heavy"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Minh",
+   "en": "Check the handle. Is there a tag?",
+   "vi": "Xem tay cầm đi. Có thẻ tên không?",
+   "khoa": [
+    "handle",
+    "tag"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Ben",
+   "en": "No tag! A mistake at the counter!",
+   "vi": "Không có thẻ! Ôi không, nhầm ở quầy rồi!",
+   "khoa": [
+    "counter",
+    "mistake"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Minh",
+   "en": "That is not your suitcase, Ben.",
+   "vi": "Đó không phải va li của anh đâu, Ben.",
+   "khoa": [
+    "not your"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Ben",
+   "en": "Where are my shirts and my coffee?",
+   "vi": "Áo sơ mi và cà phê của tôi đâu rồi?",
+   "khoa": [
+    "shirts",
+    "coffee"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "chon",
+   "cau": 1,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "lobby",
+   "nhieu": [
+    "hobby"
+   ]
+  },
+  {
+   "kieu": "chon",
+   "cau": 3,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "heavy",
+   "nhieu": [
+    "happy"
+   ]
+  },
+  {
+   "kieu": "dem",
+   "cau": 7,
+   "dapAn": 6
+  },
+  {
+   "kieu": "dien",
+   "cau": 6,
+   "che": "mistake",
+   "nhieu": [
+    "ticket",
+    "letter"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Khách sạn hết phòng cho cả nhóm",
+   "Ben làm mất chìa khoá phòng 305",
+   "Ben kéo chiếc va li rất nặng và nghi mình cầm nhầm"
+  ],
+  "dung": 2
+ },
+ "yChinh": {
+  "hoi": "Chuyện chính của tập này là gì?",
+  "chon": [
+   "Va li của Ben bỗng rất nặng vì đã cầm nhầm ở sân bay",
+   "Ben quên mua cà phê ở sảnh khách sạn",
+   "Thầy Minh đổi sang phòng 305"
+  ],
+  "dung": 0
+ },
+ "luot2": {
+  "kieu": "kelai",
+  "hoi": "Thầy kể lại rắc rối ở khách sạn trong một câu tiếng Việt.",
+  "mau": "Ở sảnh khách sạn, Ben thấy chiếc va li nặng bất thường nên nhận ra mình đã cầm nhầm.",
+  "y": [
+   "Chiếc va li nặng bất thường, không như trước đó",
+   "Ben nhận ra mình đã cầm nhầm va li ở quầy"
+  ],
+  "giaiThich": "Ý chốt ở câu 3, 4 và 6 (bẫy phủ định: not heavy before, not your suitcase)."
+ },
+ "chot": [
+  3,
+  6
+ ],
+ "kho": [
+  3,
+  4,
+  6
+ ],
+ "vaiThay": "Minh",
+ "cauTreo": "Bên trong chiếc va li nặng trịch kia đựng thứ gì?",
+ "nguon": [],
+ "duyet": "chua"
+}

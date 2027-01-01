@@ -1,0 +1,200 @@
+{
+ "id": "T020",
+ "loai": "phim",
+ "tuan": 4,
+ "chang": 1,
+ "ten": "Va li toàn phấn màu",
+ "boiCanh": "Ở sảnh khách sạn, thầy Minh và Anna mở chiếc va li nặng ra xem.",
+ "tuMoi": [
+  {
+   "en": "bright",
+   "vi": "tươi sáng, rực rỡ"
+  },
+  {
+   "en": "lock",
+   "vi": "ổ khoá, khoá lại"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Anna",
+   "en": "The lock is open. Look for a name.",
+   "vi": "Ổ khoá đang mở. Tìm tên chủ va li đi.",
+   "khoa": [
+    "lock",
+    "name"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Minh",
+   "en": "Oh! What a big surprise!",
+   "vi": "Ôi! Thật là một bất ngờ lớn!",
+   "khoa": [
+    "surprise"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Anna",
+   "en": "No clothes! Only boxes of bright chalk!",
+   "vi": "Không có quần áo! Chỉ toàn hộp phấn màu rực rỡ!",
+   "khoa": [
+    "bright",
+    "chalk"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Minh",
+   "en": "Red, blue, green, yellow! So heavy!",
+   "vi": "Đỏ, xanh dương, xanh lá, vàng! Nặng quá!",
+   "khoa": [
+    "heavy"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Anna",
+   "en": "This suitcase is not Ben's.",
+   "vi": "Va li này không phải của Ben.",
+   "khoa": [
+    "suitcase",
+    "not"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Minh",
+   "en": "Linh said Ben only brings coffee!",
+   "vi": "Cô Linh bảo Ben chỉ mang theo cà phê!",
+   "khoa": [
+    "Linh",
+    "coffee"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Anna",
+   "en": "Who brings a suitcase of chalk to a lobby?",
+   "vi": "Ai lại mang cả một va li phấn tới sảnh khách sạn nhỉ?",
+   "khoa": [
+    "suitcase",
+    "lobby"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Minh",
+   "en": "Maybe the Room 207 ants came too!",
+   "doc": "Maybe the Room two oh seven ants came too!",
+   "vi": "Có khi đàn kiến phòng 207 cũng đi theo rồi!",
+   "khoa": [
+    "ants"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "chon",
+   "cau": 1,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "lock",
+   "nhieu": [
+    "clock"
+   ]
+  },
+  {
+   "kieu": "chon",
+   "cau": 3,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "bright",
+   "nhieu": [
+    "right"
+   ]
+  },
+  {
+   "kieu": "dem",
+   "cau": 2,
+   "dapAn": 5
+  },
+  {
+   "kieu": "dien",
+   "cau": 3,
+   "che": "chalk",
+   "nhieu": [
+    "cake",
+    "milk"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Hai người mở va li ra và thấy thứ rất bất ngờ",
+   "Va li bị khoá chặt không mở được",
+   "Ben tìm lại được áo sơ mi của mình"
+  ],
+  "dung": 0
+ },
+ "yChinh": {
+  "hoi": "Bên trong chiếc va li lạ có gì?",
+  "chon": [
+   "Toàn sách Toán và sổ tay",
+   "Toàn hộp phấn màu rực rỡ",
+   "Toàn gói cà phê và đường"
+  ],
+  "dung": 1
+ },
+ "luot2": {
+  "kieu": "giuloai",
+  "hoi": "Trong va li nặng chỉ có thứ gì?",
+  "the": [
+   {
+    "chu": "quần áo và giày",
+    "tranh": ""
+   },
+   {
+    "chu": "năm gói cà phê của Ben",
+    "tranh": ""
+   },
+   {
+    "chu": "sách Toán của cô Linh",
+    "tranh": ""
+   },
+   {
+    "chu": "rất nhiều hộp phấn màu rực rỡ",
+    "tranh": ""
+   }
+  ],
+  "dung": 3,
+  "cauChot": [
+   3,
+   4,
+   6
+  ],
+  "giaiThich": "Câu 3 nói không có quần áo, chỉ toàn hộp phấn màu rực rỡ; câu 6 loại cà phê của Ben theo lời cô Linh."
+ },
+ "chot": [
+  3,
+  6
+ ],
+ "kho": [
+  1,
+  3,
+  7
+ ],
+ "vaiThay": "Minh",
+ "cauTreo": "Ai là chủ nhân của chiếc va li toàn phấn màu này?",
+ "nguon": [],
+ "duyet": "chua"
+}

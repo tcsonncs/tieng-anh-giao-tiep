@@ -1,0 +1,181 @@
+{
+ "id": "T006",
+ "loai": "phim",
+ "tuan": 1,
+ "chang": 1,
+ "ten": "Hình tam giác trên bảng",
+ "boiCanh": "Trên bảng phòng 207 có một hình vẽ bằng phấn.",
+ "tuMoi": [
+  {
+   "en": "triangle",
+   "vi": "hình tam giác"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Anna",
+   "en": "Minh, look at the board. A triangle!",
+   "vi": "Thầy Minh, nhìn lên bảng này. Một hình tam giác!",
+   "khoa": [
+    "board",
+    "triangle"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Minh",
+   "en": "I can see it. It's not my triangle.",
+   "vi": "Tôi thấy rồi. Không phải tam giác của tôi.",
+   "khoa": [
+    "not my"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Anna",
+   "en": "There is a number under it. Twelve!",
+   "vi": "Dưới hình có một con số. Mười hai!",
+   "khoa": [
+    "under",
+    "Twelve"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Minh",
+   "en": "Twelve o'clock again. Who was here then?",
+   "vi": "Lại mười hai giờ. Lúc đó ai ở đây?",
+   "khoa": [
+    "Twelve",
+    "Who"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Anna",
+   "en": "Not me. And Linh was in class.",
+   "vi": "Không phải tôi. Còn cô Linh thì đang trên lớp.",
+   "khoa": [
+    "Not me",
+    "class"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Minh",
+   "en": "Three sides, three people. You, me, and...",
+   "vi": "Ba cạnh, ba người. Cô, tôi, và...",
+   "khoa": [
+    "Three sides"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Anna",
+   "en": "Ben's cup is here. The chalk is missing!",
+   "vi": "Cốc của Ben ở đây. Phấn thì mất!",
+   "khoa": [
+    "cup",
+    "missing"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Minh",
+   "en": "Come on. Let's find Ben at lunch.",
+   "vi": "Đi nào. Giờ trưa ta đi tìm Ben.",
+   "khoa": [
+    "find Ben"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "chon",
+   "cau": 1,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "board",
+   "nhieu": [
+    "bird"
+   ]
+  },
+  {
+   "kieu": "chon",
+   "cau": 3,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "under",
+   "nhieu": [
+    "over"
+   ]
+  },
+  {
+   "kieu": "dem",
+   "cau": 5,
+   "dapAn": 7
+  },
+  {
+   "kieu": "dien",
+   "cau": 7,
+   "che": "cup",
+   "nhieu": [
+    "cap",
+    "car"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Có một hình vẽ lạ trên bảng",
+   "Anna không tìm thấy bảng",
+   "Thầy Minh cho lớp làm bài kiểm tra"
+  ],
+  "dung": 0
+ },
+ "yChinh": {
+  "hoi": "Chuyện chính của tập này là gì?",
+  "chon": [
+   "Một hình tam giác và số 12 chỉ về giờ ăn trưa",
+   "Anna học vẽ hình tam giác",
+   "Hai người sơn lại bảng"
+  ],
+  "dung": 0
+ },
+ "luot2": {
+  "kieu": "xeptranh",
+  "hoi": "Chuyện diễn ra theo thứ tự nào?",
+  "tranh": [
+   {
+    "chu": "Anna chỉ hình tam giác trên bảng"
+   },
+   {
+    "chu": "Thầy Minh đếm: ba cạnh, ba người"
+   },
+   {
+    "chu": "Anna thấy cốc của Ben, phấn đã mất"
+   }
+  ]
+ },
+ "chot": [
+  5,
+  7
+ ],
+ "kho": [
+  3,
+  5,
+  7
+ ],
+ "vaiThay": "Minh",
+ "cauTreo": "Ben vẽ gì lên bảng?",
+ "nguon": [],
+ "duyet": "chua"
+}

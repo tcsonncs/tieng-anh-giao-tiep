@@ -1,0 +1,188 @@
+{
+ "id": "T002",
+ "loai": "phim",
+ "tuan": 1,
+ "chang": 1,
+ "ten": "Ben gọi món",
+ "boiCanh": "Giờ nghỉ, Ben nhờ thầy Minh mua giúp cà phê.",
+ "tuMoi": [
+  {
+   "en": "sugar",
+   "vi": "đường (để ăn, uống)"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Ben",
+   "en": "Good morning, Minh! I want a coffee.",
+   "vi": "Chào buổi sáng, thầy Minh! Tôi muốn một ly cà phê.",
+   "khoa": [
+    "coffee"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Minh",
+   "en": "Hot coffee or cold coffee?",
+   "vi": "Cà phê nóng hay cà phê lạnh?",
+   "khoa": [
+    "Hot",
+    "cold"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Ben",
+   "en": "Hot, please. No, wait. Cold coffee!",
+   "vi": "Nóng nhé. À không, khoan. Cà phê lạnh!",
+   "khoa": [
+    "wait",
+    "Cold"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Minh",
+   "en": "Do you want sugar in it?",
+   "vi": "Anh có muốn cho đường không?",
+   "khoa": [
+    "sugar"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Ben",
+   "en": "Yes. Two sugars. No, no sugar today.",
+   "vi": "Có. Hai gói đường. Không, hôm nay không đường.",
+   "khoa": [
+    "no sugar"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Minh",
+   "en": "Ben, what is that on your hand?",
+   "vi": "Ben, cái gì trên tay anh thế?",
+   "khoa": [
+    "hand"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Ben",
+   "en": "This? It's not chalk! It's... sugar.",
+   "vi": "Cái này á? Không phải phấn đâu! Là... đường.",
+   "khoa": [
+    "not chalk",
+    "sugar"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Minh",
+   "en": "But you don't want sugar today!",
+   "vi": "Nhưng hôm nay anh đâu có muốn đường!",
+   "khoa": [
+    "don't",
+    "sugar"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "chon",
+   "cau": 1,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "coffee",
+   "nhieu": [
+    "copy"
+   ]
+  },
+  {
+   "kieu": "chon",
+   "cau": 3,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "wait",
+   "nhieu": [
+    "walk"
+   ]
+  },
+  {
+   "kieu": "dem",
+   "cau": 2,
+   "dapAn": 5
+  },
+  {
+   "kieu": "dien",
+   "cau": 6,
+   "che": "hand",
+   "nhieu": [
+    "head",
+    "bag"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Ben trả lại sách cho thư viện",
+   "Ben ngủ quên trong lớp",
+   "Ben gọi đồ uống rồi đổi ý"
+  ],
+  "dung": 2
+ },
+ "yChinh": {
+  "hoi": "Chuyện chính của tập này là gì?",
+  "chon": [
+   "Ben mời thầy Minh ăn trưa",
+   "Thầy Minh quên mang tiền",
+   "Ben đổi ý khi gọi cà phê và tay dính thứ màu trắng"
+  ],
+  "dung": 2
+ },
+ "luot2": {
+  "kieu": "xeptranh",
+  "hoi": "Chuyện diễn ra theo thứ tự nào?",
+  "tranh": [
+   {
+    "chu": "Ben phân vân chọn cà phê nóng hay lạnh",
+    "p": "p1.webp"
+   },
+   {
+    "chu": "Ben nói không cho đường",
+    "p": "p2.webp"
+   },
+   {
+    "chu": "Thầy Minh hỏi về thứ trên tay Ben",
+    "p": "p3.webp"
+   }
+  ]
+ },
+ "chot": [
+  3,
+  5
+ ],
+ "kho": [
+  3,
+  5,
+  7
+ ],
+ "vaiThay": "Minh",
+ "cauTreo": "Trên tay Ben là đường hay phấn?",
+ "nguon": [],
+ "duyet": "chua",
+ "anh": [
+  "p1.webp",
+  "p2.webp",
+  "p3.webp"
+ ]
+}

@@ -1,7 +1,7 @@
 // 12 mẫu email (giai đoạn 4, đợt B) — CHƯA DUYỆT: duyet='chua'. Soạn nháp 05/11/2026, chờ Thầy duyệt và soat-chung.
 // Mỗi mẫu: loai (4 loại), ten, boicanh, tieude/tieudevi, doan = [ {en, vi} ] (en/vi có thể có xuống dòng), cum = 3 cụm hay dùng.
 // Chỗ [nhãn] là ô Thầy điền trong app (nhãn viết tiếng Việt, không chứa dấu [ ]); cùng nhãn = cùng một ô. Chữ số viết bằng chữ cho máy đọc.
-// Không có tên người thật, số điện thoại, email thật. Tên tiếng Anh Khoa/Trường: Faculty of Primary Education, Nghệ An University (Thầy xác nhận 05/11).
+// Không có tên người thật, số điện thoại, email thật. Tên tiếng Anh Khoa/Trường: Faculty of Primary Education, Nghe An University (Thầy xác nhận 05/11).
 window.APP_DATA = window.APP_DATA || {};
 window.APP_DATA.email = [
  {
@@ -137,8 +137,8 @@ window.APP_DATA.email = [
   "tieudevi": "Xin hẹn gặp ngắn về [chủ đề trao đổi]",
   "doan": [
    {
-    "en": "Dear [danh xưng + họ, vd. Dr Smith],",
-    "vi": "Kính gửi [danh xưng + họ, vd. Dr Smith],"
+    "en": "Dear [danh xưng + họ, vd. Dr. Smith],",
+    "vi": "Kính gửi [danh xưng + họ, vd. Dr. Smith],"
    },
    {
     "en": "I hope this email finds you well. I am writing to ask if we could meet to talk about [chủ đề trao đổi].",
@@ -153,8 +153,8 @@ window.APP_DATA.email = [
     "vi": "Xin cảm ơn thầy/cô đã dành thời gian."
    },
    {
-    "en": "Best regards,\nTCSơn\nFaculty of Primary Education, Nghệ An University",
-    "vi": "Trân trọng,\nTCSơn\nKhoa Giáo dục Tiểu học, Trường Đại học Nghệ An"
+    "en": "Best regards,\nTCSơn\nFaculty of Primary Education, Nghe An University",
+    "vi": "Trân trọng,\nTCSơn\nKhoa Tiểu học, Trường Đại học Nghệ An"
    }
   ],
   "cum": [
@@ -182,8 +182,8 @@ window.APP_DATA.email = [
   "tieudevi": "Thư mời dự [tên sự kiện]",
   "doan": [
    {
-    "en": "Dear [danh xưng + họ, vd. Dr Smith],",
-    "vi": "Kính gửi [danh xưng + họ, vd. Dr Smith],"
+    "en": "Dear [danh xưng + họ, vd. Dr. Smith],",
+    "vi": "Kính gửi [danh xưng + họ, vd. Dr. Smith],"
    },
    {
     "en": "I would like to invite you to [tên sự kiện] at our faculty. It will take place on [ngày giờ] in room [phòng].",
@@ -198,8 +198,8 @@ window.APP_DATA.email = [
     "vi": "Xin thầy/cô cho tôi biết có thể tham dự không. Tôi sẵn lòng gửi thêm thông tin chi tiết."
    },
    {
-    "en": "Best regards,\nTCSơn\nFaculty of Primary Education, Nghệ An University",
-    "vi": "Trân trọng,\nTCSơn\nKhoa Giáo dục Tiểu học, Trường Đại học Nghệ An"
+    "en": "Best regards,\nTCSơn\nFaculty of Primary Education, Nghe An University",
+    "vi": "Trân trọng,\nTCSơn\nKhoa Tiểu học, Trường Đại học Nghệ An"
    }
   ],
   "cum": [
@@ -227,8 +227,8 @@ window.APP_DATA.email = [
   "tieudevi": "Cảm ơn về buổi làm việc của chúng ta",
   "doan": [
    {
-    "en": "Dear [danh xưng + họ, vd. Dr Smith],",
-    "vi": "Kính gửi [danh xưng + họ, vd. Dr Smith],"
+    "en": "Dear [danh xưng + họ, vd. Dr. Smith],",
+    "vi": "Kính gửi [danh xưng + họ, vd. Dr. Smith],"
    },
    {
     "en": "Thank you very much for meeting with me [thời điểm gặp, vd. yesterday]. I really appreciate your time and your helpful advice on [nội dung được góp ý].",
@@ -239,8 +239,8 @@ window.APP_DATA.email = [
     "vi": "Như đã thống nhất, tôi sẽ gửi thầy/cô [việc sẽ gửi] trước [hạn gửi]. Tôi mong được làm việc cùng thầy/cô."
    },
    {
-    "en": "Best regards,\nTCSơn\nFaculty of Primary Education, Nghệ An University",
-    "vi": "Trân trọng,\nTCSơn\nKhoa Giáo dục Tiểu học, Trường Đại học Nghệ An"
+    "en": "Best regards,\nTCSơn\nFaculty of Primary Education, Nghe An University",
+    "vi": "Trân trọng,\nTCSơn\nKhoa Tiểu học, Trường Đại học Nghệ An"
    }
   ],
   "cum": [
@@ -264,7 +264,7 @@ window.APP_DATA.email = [
   "ten": "Thông báo nghỉ dạy",
   "duyet": "chua",
   "boicanh": "Báo cả lớp nghỉ một buổi.",
-  "tieude": "Class cancelled on [ngày nghỉ]",
+  "tieude": "Class canceled on [ngày nghỉ]",
   "tieudevi": "Lớp nghỉ ngày [ngày nghỉ]",
   "doan": [
    {
@@ -272,7 +272,7 @@ window.APP_DATA.email = [
     "vi": "Chào các em,"
    },
    {
-    "en": "I am sorry to inform you that our [môn học] class on [ngày nghỉ] is cancelled because [lý do].",
+    "en": "I am sorry to inform you that our [môn học] class on [ngày nghỉ] is canceled because [lý do].",
     "vi": "Thầy rất tiếc báo là lớp [môn học] ngày [ngày nghỉ] nghỉ vì [lý do]."
    },
    {
@@ -294,7 +294,7 @@ window.APP_DATA.email = [
     "vi": "Thầy rất tiếc báo là…"
    },
    {
-    "en": "is cancelled because…",
+    "en": "is canceled because…",
     "vi": "nghỉ vì…"
    },
    {
@@ -403,7 +403,7 @@ window.APP_DATA.email = [
     "vi": "Chào em [tên sinh viên],"
    },
    {
-    "en": "Thank you for submitting your [tên bài]. Well done! Your work is clear and well organised.",
+    "en": "Thank you for submitting your [tên bài]. Well done! Your work is clear and well organized.",
     "vi": "Cảm ơn em đã nộp [tên bài]. Làm tốt lắm! Bài của em rõ ràng và có tổ chức tốt."
    },
    {
@@ -441,7 +441,7 @@ window.APP_DATA.email = [
   "duyet": "chua",
   "boicanh": "Nhận xét bài làm cần sửa, nêu hạn nộp lại.",
   "tieude": "Feedback on your [tên bài]: please revise",
-  "tieudevi": "Nhận xét về [tên bài] của em: em sửa lại",
+  "tieudevi": "Nhận xét về [tên bài] của em: cần sửa lại",
   "doan": [
    {
     "en": "Dear [tên sinh viên],",

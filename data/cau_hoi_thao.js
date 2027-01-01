@@ -135,7 +135,7 @@ window.APP_DATA.cau_hoi_thao = [
  },
  {
   "id": "HT13",
-  "en": "*The* *results* *suggest* that *group* *work* *helps* *students* *learn*.",
+  "en": "The *results* *suggest* that *group* *work* *helps* *students* *learn*.",
   "vi": "Kết quả gợi ý rằng làm việc nhóm giúp học sinh học tốt hơn.",
   "nhom": "Học thuật – hội thảo",
   "muc": 3,

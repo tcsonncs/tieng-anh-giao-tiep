@@ -1,0 +1,182 @@
+{
+ "id": "T015",
+ "loai": "phim",
+ "tuan": 3,
+ "chang": 1,
+ "ten": "Đón ở sân bay",
+ "boiCanh": "Vị khách báo sẽ bay đến sáng thứ Sáu. Thầy Minh và Ben ra sân bay đón.",
+ "tuMoi": [
+  {
+   "en": "gate",
+   "vi": "cổng ra vào"
+  },
+  {
+   "en": "flight",
+   "vi": "chuyến bay"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Minh",
+   "en": "Ben, check the schedule. Which gate?",
+   "vi": "Ben, xem lịch đi. Cổng nào thế?",
+   "khoa": [
+    "schedule",
+    "gate"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Ben",
+   "en": "Gate 4! Near the old airport bridge.",
+   "doc": "Gate four! Near the old airport bridge.",
+   "vi": "Cổng số 4! Gần cầu đi bộ cũ ở sân bay.",
+   "khoa": [
+    "Gate",
+    "bridge"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Minh",
+   "en": "Is the flight late today?",
+   "vi": "Hôm nay chuyến bay có bị trễ không?",
+   "khoa": [
+    "flight",
+    "late"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Ben",
+   "en": "No, not late. It is early!",
+   "vi": "Không, không trễ đâu. Nó đến sớm!",
+   "khoa": [
+    "not late",
+    "early"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Minh",
+   "en": "Hold the welcome sign up, Ben.",
+   "vi": "Giơ cao tấm biển đón khách lên nào, Ben.",
+   "khoa": [
+    "sign"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Ben",
+   "en": "Wait. The handle on my sign is gone!",
+   "vi": "Khoan. Cái tay cầm tấm biển của tôi mất rồi!",
+   "khoa": [
+    "handle",
+    "sign"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Minh",
+   "en": "Does the email say our guest's coat color?",
+   "vi": "Email có nói màu áo khoác của vị khách không?",
+   "khoa": [
+    "email",
+    "guest"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Ben",
+   "en": "Look! People from the flight! Is that him?",
+   "vi": "Nhìn kìa! Khách trên chuyến bay ra rồi! Ông ấy đấy à?",
+   "khoa": [
+    "flight"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "chon",
+   "cau": 1,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "gate",
+   "nhieu": [
+    "late"
+   ]
+  },
+  {
+   "kieu": "chon",
+   "cau": 3,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "flight",
+   "nhieu": [
+    "light"
+   ]
+  },
+  {
+   "kieu": "dem",
+   "cau": 3,
+   "dapAn": 5
+  },
+  {
+   "kieu": "dien",
+   "cau": 4,
+   "che": "early",
+   "nhieu": [
+    "ready",
+    "sorry"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Ben bị lỡ chuyến bay",
+   "Thầy Minh và Ben ra sân bay chờ đón vị khách",
+   "Cả khoa đi du lịch nước ngoài"
+  ],
+  "dung": 1
+ },
+ "yChinh": {
+  "hoi": "Chuyến bay của vị khách thế nào?",
+  "chon": [
+   "Bị trễ hai tiếng",
+   "Bị huỷ vì trời mưa",
+   "Đến sớm ở cổng số 4"
+  ],
+  "dung": 2
+ },
+ "luot2": {
+  "kieu": "kelai",
+  "hoi": "Thầy kể lại tình hình ở sân bay trong một câu tiếng Việt.",
+  "mau": "Thầy Minh và Ben đứng đón ở cổng số 4 vì chuyến bay đến sớm, không bị trễ.",
+  "y": [
+   "Đón khách ở cổng số 4",
+   "Chuyến bay đến sớm, không bị trễ"
+  ],
+  "giaiThich": "Ý chốt ở câu 2 và câu 4 (bẫy phủ định: not late, it is early)."
+ },
+ "chot": [
+  2,
+  4
+ ],
+ "kho": [
+  1,
+  4,
+  6
+ ],
+ "vaiThay": "Minh",
+ "cauTreo": "Người bước ra từ cổng số 4 có đúng là vị khách bí ẩn không?",
+ "nguon": [],
+ "duyet": "chua"
+}

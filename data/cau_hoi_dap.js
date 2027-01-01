@@ -196,7 +196,7 @@ window.APP_DATA.cau_hoi_dap = [
   "muc": 1,
   "tinhhuong": "Yêu cầu ví dụ",
   "loi": "example: nhấn âm thứ hai ex-AM-ple.",
-  "noiam": "give me an: 'gi-vmea-nan'",
+  "noiam": "give me an: 'giv-mi-yan'",
   "duyet": "ok"
  },
  {
@@ -251,7 +251,7 @@ window.APP_DATA.cau_hoi_dap = [
   "muc": 1,
   "tinhhuong": "Mời chia sẻ kết quả",
   "loi": "share: /ʃer/, âm /ʃ/.",
-  "noiam": "wants to: 'wan-tuh'",
+  "noiam": "wants to: 'wants-tuh' (giữ rõ âm /s/)",
   "duyet": "ok"
  },
  {
@@ -268,7 +268,7 @@ window.APP_DATA.cau_hoi_dap = [
  {
   "id": "HD25",
   "en": "Does that *make* *sense*?",
-  "vi": "Như vậy có hợp lý không?",
+  "vi": "Các em hiểu như vậy được chưa?",
   "nhom": "Hỏi đáp – gợi mở",
   "muc": 1,
   "tinhhuong": "Kiểm tra hiểu bài",

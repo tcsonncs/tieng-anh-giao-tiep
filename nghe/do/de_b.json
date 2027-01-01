@@ -1,0 +1,560 @@
+{
+ "id": "B",
+ "phienBan": 1,
+ "toc": "-10%",
+ "giong": {
+  "A": "en-US-AndrewNeural",
+  "B": "en-US-JennyNeural"
+ },
+ "cau": [
+  {
+   "n": 1,
+   "lop": "am",
+   "kieu": "chon",
+   "en": "Look at that sheep.",
+   "mp3": "c01.mp3",
+   "vai": "A",
+   "hoi": "Thầy nghe thấy từ nào?",
+   "chon": [
+    "sheep",
+    "shop",
+    "ship"
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "sheep",
+     "vi": "con cừu"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "lop": "am",
+   "kieu": "chon",
+   "en": "I can't come today.",
+   "mp3": "c02.mp3",
+   "vai": "B",
+   "hoi": "Thầy nghe thấy từ nào?",
+   "chon": [
+    "can",
+    "count",
+    "can't"
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "can't",
+     "vi": "không thể"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "lop": "am",
+   "kieu": "dem",
+   "en": "Can you give me a hand, please?",
+   "mp3": "c03.mp3",
+   "vai": "A",
+   "hoi": "Câu vừa nghe có mấy từ?",
+   "chon": [
+    "6",
+    "7",
+    "8"
+   ],
+   "dung": 1,
+   "tu": [],
+   "nghia": "Bạn giúp tôi một tay được không?"
+  },
+  {
+   "n": 4,
+   "lop": "am",
+   "kieu": "dem",
+   "en": "Turn off the light.",
+   "mp3": "c04.mp3",
+   "vai": "B",
+   "hoi": "Câu vừa nghe có mấy từ?",
+   "chon": [
+    "4",
+    "3",
+    "5"
+   ],
+   "dung": 0,
+   "tu": [],
+   "nghia": "Tắt đèn đi."
+  },
+  {
+   "n": 5,
+   "lop": "am",
+   "kieu": "dien",
+   "en": "The office is on the third floor.",
+   "mp3": "c05.mp3",
+   "vai": "A",
+   "hoi": "The office is on the _____ floor.",
+   "chon": [
+    "fourth",
+    "first",
+    "third"
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "third",
+     "vi": "thứ ba"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "lop": "am",
+   "kieu": "dien",
+   "en": "She bought some bread this morning.",
+   "mp3": "c06.mp3",
+   "vai": "B",
+   "hoi": "She bought some _____ this morning.",
+   "chon": [
+    "bed",
+    "bread",
+    "red"
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "bread",
+     "vi": "bánh mì"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "lop": "tu",
+   "kieu": "so",
+   "en": "fourteen",
+   "mp3": "c07.mp3",
+   "vai": "A",
+   "hoi": "Số nào?",
+   "chon": [
+    "4",
+    "14",
+    "40"
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "fourteen",
+     "vi": "số 14"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "lop": "tu",
+   "kieu": "so",
+   "en": "thirty",
+   "mp3": "c08.mp3",
+   "vai": "B",
+   "hoi": "Số nào?",
+   "chon": [
+    "30",
+    "13",
+    "3"
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "thirty",
+     "vi": "số 30"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "lop": "tu",
+   "kieu": "so",
+   "en": "nine",
+   "mp3": "c09.mp3",
+   "vai": "A",
+   "hoi": "Số nào?",
+   "chon": [
+    "19",
+    "9",
+    "5"
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "nine",
+     "vi": "số 9"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "lop": "tu",
+   "kieu": "nghia",
+   "en": "square",
+   "mp3": "c10.mp3",
+   "vai": "B",
+   "hoi": "Từ này nghĩa là gì?",
+   "chon": [
+    "hình vuông",
+    "hình tròn",
+    "hình tam giác"
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "square",
+     "vi": "hình vuông"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "lop": "tu",
+   "kieu": "nghia",
+   "en": "Friday",
+   "mp3": "c11.mp3",
+   "vai": "A",
+   "hoi": "Từ này nghĩa là gì?",
+   "chon": [
+    "thứ Sáu",
+    "thứ Hai",
+    "thứ Năm"
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "Friday",
+     "vi": "thứ Sáu"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "lop": "tu",
+   "kieu": "nghia",
+   "en": "pen",
+   "mp3": "c12.mp3",
+   "vai": "B",
+   "hoi": "Từ này nghĩa là gì?",
+   "chon": [
+    "quyển vở",
+    "cái bút",
+    "cái thước"
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "pen",
+     "vi": "cái bút"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "lop": "cau",
+   "kieu": "nghia",
+   "en": "Close your books.",
+   "mp3": "c13.mp3",
+   "vai": "A",
+   "hoi": "Câu này nghĩa là gì?",
+   "chon": [
+    "Mở sách ra.",
+    "Gấp sách lại.",
+    "Cất sách đi."
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "close",
+     "vi": "đóng, gấp lại"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "lop": "cau",
+   "kieu": "nghia",
+   "en": "Stand up, please.",
+   "mp3": "c14.mp3",
+   "vai": "B",
+   "hoi": "Câu này nghĩa là gì?",
+   "chon": [
+    "Mời ngồi xuống.",
+    "Mời ra ngoài.",
+    "Mời đứng lên."
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "stand up",
+     "vi": "đứng lên"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "lop": "cau",
+   "kieu": "nghia",
+   "en": "Repeat after me.",
+   "mp3": "c15.mp3",
+   "vai": "A",
+   "hoi": "Câu này nghĩa là gì?",
+   "chon": [
+    "Nhắc lại theo tôi.",
+    "Đọc thầm theo tôi.",
+    "Viết lại câu này."
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "repeat",
+     "vi": "nhắc lại"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "lop": "cau",
+   "kieu": "dap",
+   "en": "How's your day going?",
+   "mp3": "c16.mp3",
+   "vai": "B",
+   "hoi": "Chọn câu đáp hợp nhất.",
+   "chon": [
+    "Lúc 7 giờ, cảm ơn.",
+    "Thứ Ba, cảm ơn.",
+    "Rất tốt, cảm ơn."
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "going",
+     "vi": "đang diễn ra"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "lop": "cau",
+   "kieu": "dap",
+   "en": "Where are you from?",
+   "mp3": "c17.mp3",
+   "vai": "A",
+   "hoi": "Chọn câu đáp hợp nhất.",
+   "chon": [
+    "Tôi đang đi đến trường.",
+    "Tôi đến từ Nhật Bản.",
+    "Tôi làm ở bệnh viện."
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "from",
+     "vi": "từ (nơi nào)"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "lop": "cau",
+   "kieu": "dap",
+   "en": "What day is it today?",
+   "mp3": "c18.mp3",
+   "vai": "B",
+   "hoi": "Chọn câu đáp hợp nhất.",
+   "chon": [
+    "Hôm nay trời nóng.",
+    "Bây giờ là 5 giờ.",
+    "Hôm nay là thứ Năm."
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "day",
+     "vi": "ngày, thứ"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "lop": "y",
+   "kieu": "y",
+   "doan": "D1",
+   "hoi": "Người nam muốn làm gì?",
+   "chon": [
+    "Gửi một bức thư",
+    "Mượn một quyển sách",
+    "In một tệp"
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "print",
+     "vi": "in ấn"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "lop": "y",
+   "kieu": "y",
+   "doan": "D1",
+   "hoi": "Vì sao không làm được ở đây?",
+   "chon": [
+    "Máy in bị hỏng",
+    "Phòng sắp đóng cửa",
+    "Hết giấy"
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "broken",
+     "vi": "bị hỏng"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "lop": "y",
+   "kieu": "y",
+   "doan": "D1",
+   "hoi": "Người nam nên đi đâu?",
+   "chon": [
+    "Tầng ba, cạnh cầu thang",
+    "Tầng một, cạnh cửa ra vào",
+    "Tầng hai, cạnh thang máy"
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "second floor",
+     "vi": "tầng hai"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "lop": "y",
+   "kieu": "y",
+   "doan": "D2",
+   "hoi": "Người em làm việc ở đâu?",
+   "chon": [
+    "Một khách sạn nhỏ",
+    "Một trường học",
+    "Một bệnh viện lớn"
+   ],
+   "dung": 0,
+   "tu": [
+    {
+     "en": "hotel",
+     "vi": "khách sạn"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "lop": "y",
+   "kieu": "y",
+   "doan": "D2",
+   "hoi": "Em ấy thích điều gì ở công việc?",
+   "chon": [
+    "Công việc nhẹ nhàng",
+    "Mọi người ở đó",
+    "Giờ làm muộn"
+   ],
+   "dung": 1,
+   "tu": [
+    {
+     "en": "people",
+     "vi": "mọi người"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "lop": "y",
+   "kieu": "y",
+   "doan": "D2",
+   "hoi": "Năm sau em ấy muốn làm gì?",
+   "chon": [
+    "Đổi việc",
+    "Đi Nhật du lịch",
+    "Học tiếng Nhật"
+   ],
+   "dung": 2,
+   "tu": [
+    {
+     "en": "learn",
+     "vi": "học"
+    }
+   ]
+  }
+ ],
+ "doan": [
+  {
+   "id": "D1",
+   "mp3": "d1.mp3",
+   "loi": [
+    {
+     "vai": "B",
+     "en": "Can I help you?",
+     "vi": "Tôi giúp gì được cho thầy?"
+    },
+    {
+     "vai": "A",
+     "en": "Yes. I want to print this file.",
+     "vi": "Vâng. Tôi muốn in tệp này."
+    },
+    {
+     "vai": "B",
+     "en": "The printer here is broken today.",
+     "vi": "Máy in ở đây hôm nay bị hỏng."
+    },
+    {
+     "vai": "A",
+     "en": "Is there another one?",
+     "vi": "Có máy khác không?"
+    },
+    {
+     "vai": "B",
+     "en": "Yes, on the second floor, next to the elevator.",
+     "vi": "Có, ở tầng hai, cạnh thang máy."
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "mp3": "d2.mp3",
+   "loi": [
+    {
+     "vai": "A",
+     "en": "My younger sister has a new job.",
+     "vi": "Em gái tôi có việc làm mới."
+    },
+    {
+     "vai": "A",
+     "en": "She works in a small hotel.",
+     "vi": "Em ấy làm ở một khách sạn nhỏ."
+    },
+    {
+     "vai": "A",
+     "en": "She starts at six in the morning.",
+     "vi": "Em ấy bắt đầu lúc sáu giờ sáng."
+    },
+    {
+     "vai": "A",
+     "en": "It is hard, but she likes the people.",
+     "vi": "Việc vất vả, nhưng em ấy quý mọi người."
+    },
+    {
+     "vai": "A",
+     "en": "She wants to learn Japanese next year.",
+     "vi": "Em ấy muốn học tiếng Nhật vào năm sau."
+    }
+   ]
+  }
+ ],
+ "duyet": "chua"
+}

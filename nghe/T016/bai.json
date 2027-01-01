@@ -1,0 +1,201 @@
+{
+ "id": "T016",
+ "loai": "phim",
+ "tuan": 3,
+ "chang": 1,
+ "ten": "Nhầm người",
+ "boiCanh": "Ben chạy tới đón một người đàn ông cao có bộ râu ở cổng số 4.",
+ "tuMoi": [
+  {
+   "en": "beard",
+   "vi": "bộ râu"
+  },
+  {
+   "en": "mistake",
+   "vi": "sự nhầm lẫn"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Ben",
+   "en": "Welcome! Are you our secret guest?",
+   "vi": "Chào mừng! Ông là vị khách bí mật của chúng tôi phải không?",
+   "khoa": [
+    "secret",
+    "guest"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Minh",
+   "en": "Ben, stop! That man is too young!",
+   "vi": "Ben, dừng lại! Người đàn ông đó trẻ quá!",
+   "khoa": [
+    "stop",
+    "young"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Ben",
+   "en": "But he has a beard and a basket!",
+   "vi": "Nhưng ông ấy có bộ râu và cầm một cái giỏ!",
+   "khoa": [
+    "beard",
+    "basket"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Minh",
+   "en": "The email says our guest is not young.",
+   "vi": "Email nói khách của mình không còn trẻ đâu.",
+   "khoa": [
+    "email",
+    "not young"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Ben",
+   "en": "Oh no! He is smiling at my sign.",
+   "vi": "Ôi không! Ông ấy đang cười nhìn tấm biển của tôi kìa.",
+   "khoa": [
+    "smiling",
+    "sign"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Minh",
+   "en": "What a mistake! Check the flight email again.",
+   "vi": "Nhầm to rồi! Xem lại email về chuyến bay đi.",
+   "khoa": [
+    "mistake",
+    "flight"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Ben",
+   "en": "Wait. Nobody is at Gate 4 now!",
+   "doc": "Wait. Nobody is at Gate four now!",
+   "vi": "Khoan. Giờ không còn ai ở cổng số 4 nữa!",
+   "khoa": [
+    "Gate"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Minh",
+   "en": "Anna is calling! Go back over the bridge.",
+   "vi": "Anna gọi kìa! Quay về qua cây cầu ngay thôi.",
+   "khoa": [
+    "calling",
+    "bridge"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "chon",
+   "cau": 3,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "beard",
+   "nhieu": [
+    "bird"
+   ]
+  },
+  {
+   "kieu": "chon",
+   "cau": 6,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "mistake",
+   "nhieu": [
+    "take"
+   ]
+  },
+  {
+   "kieu": "dem",
+   "cau": 2,
+   "dapAn": 7
+  },
+  {
+   "kieu": "dien",
+   "cau": 4,
+   "che": "young",
+   "nhieu": [
+    "tall",
+    "cold"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Hai người đón đúng vị khách ngay lập tức",
+   "Ben đi nhầm cổng sân bay",
+   "Ben chạy ra đón nhầm một người lạ"
+  ],
+  "dung": 2
+ },
+ "yChinh": {
+  "hoi": "Vì sao thầy Minh biết Ben đón nhầm người?",
+  "chon": [
+   "Người đó quá trẻ so với mô tả trong email",
+   "Người đó không có râu",
+   "Người đó không nói được tiếng Anh"
+  ],
+  "dung": 0
+ },
+ "luot2": {
+  "kieu": "giuloai",
+  "hoi": "Điểm nào giúp loại người đàn ông Ben vừa đón?",
+  "the": [
+   {
+    "chu": "ông ấy có bộ râu",
+    "tranh": ""
+   },
+   {
+    "chu": "ông ấy cầm một cái giỏ",
+    "tranh": ""
+   },
+   {
+    "chu": "ông ấy quá trẻ, còn vị khách thì không còn trẻ",
+    "tranh": ""
+   },
+   {
+    "chu": "ông ấy không biết cười",
+    "tranh": ""
+   }
+  ],
+  "dung": 2,
+  "cauChot": [
+   2,
+   4
+  ],
+  "giaiThich": "Thầy Minh nói người này quá trẻ (câu 2), còn email cho biết khách không còn trẻ (câu 4)."
+ },
+ "chot": [
+  4,
+  6
+ ],
+ "kho": [
+  3,
+  4,
+  6
+ ],
+ "vaiThay": "Minh",
+ "cauTreo": "Vị khách bí ẩn đã đi đâu mà Anna phải gọi điện?",
+ "nguon": [],
+ "duyet": "chua"
+}

@@ -1,0 +1,183 @@
+{
+ "id": "T003",
+ "loai": "phim",
+ "tuan": 1,
+ "chang": 1,
+ "ten": "Phấn đi đâu?",
+ "boiCanh": "Buổi chiều, Anna lại vào phòng 207 và gọi thầy Minh.",
+ "tuMoi": [
+  {
+   "en": "missing",
+   "vi": "bị mất, không thấy đâu"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Anna",
+   "en": "Minh, the chalk is missing again!",
+   "vi": "Thầy Minh, phấn lại mất nữa rồi!",
+   "khoa": [
+    "chalk",
+    "missing"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Minh",
+   "en": "Again? It was a new box.",
+   "vi": "Lại nữa à? Hộp mới mà.",
+   "khoa": [
+    "new box"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Anna",
+   "en": "Now there are only two.",
+   "vi": "Bây giờ chỉ còn hai viên.",
+   "khoa": [
+    "only two"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Minh",
+   "en": "Was Ben here at lunch?",
+   "vi": "Giờ ăn trưa Ben có ở đây không?",
+   "khoa": [
+    "Ben",
+    "lunch"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Anna",
+   "en": "I don't know. He was here before lunch.",
+   "vi": "Tôi không biết. Anh ấy ở đây trước giờ ăn trưa.",
+   "khoa": [
+    "don't know",
+    "before"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Minh",
+   "en": "Is the chalk in your bag?",
+   "vi": "Phấn có ở trong túi cô không?",
+   "khoa": [
+    "bag"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Anna",
+   "en": "No! My bag is not a chalk box.",
+   "vi": "Không! Túi của tôi đâu phải hộp phấn.",
+   "khoa": [
+    "not",
+    "box"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Minh",
+   "en": "Look! There is white chalk on the door.",
+   "vi": "Nhìn kìa! Có vết phấn trắng trên cửa.",
+   "khoa": [
+    "white",
+    "door"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "dem",
+   "cau": 3,
+   "dapAn": 5
+  },
+  {
+   "kieu": "chon",
+   "cau": 5,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "before",
+   "nhieu": [
+    "after"
+   ]
+  },
+  {
+   "kieu": "chon",
+   "cau": 8,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "door",
+   "nhieu": [
+    "floor"
+   ]
+  },
+  {
+   "kieu": "dien",
+   "cau": 6,
+   "che": "bag",
+   "nhieu": [
+    "box",
+    "book"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Phấn lại bị thiếu",
+   "Anna bị ốm",
+   "Lớp được nghỉ học"
+  ],
+  "dung": 0
+ },
+ "yChinh": {
+  "hoi": "Chuyện chính của tập này là gì?",
+  "chon": [
+   "Thầy Minh đi mua phấn mới",
+   "Anna làm mất túi xách",
+   "Phấn ở phòng 207 lại bị mất"
+  ],
+  "dung": 2
+ },
+ "luot2": {
+  "kieu": "doantiep",
+  "hoi": "Anna sẽ trả lời thế nào?",
+  "dungSau": 4,
+  "chon": [
+   "Có, Ben ở đó đúng giờ ăn trưa",
+   "Cô không biết, chỉ thấy Ben trước giờ ăn trưa",
+   "Ben chưa từng đến phòng này"
+  ],
+  "dung": 1,
+  "giaiThich": "Anna nói \"I don't know. He was here before lunch.\""
+ },
+ "chot": [
+  5,
+  8
+ ],
+ "kho": [
+  3,
+  5,
+  8
+ ],
+ "vaiThay": "Minh",
+ "cauTreo": "Vết phấn trên cửa là của ai?",
+ "nguon": [],
+ "duyet": "chua",
+ "anh": [
+  "p1.webp",
+  "p2.webp",
+  "p3.webp"
+ ]
+}

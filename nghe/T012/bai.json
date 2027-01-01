@@ -1,0 +1,203 @@
+{
+ "id": "T012",
+ "loai": "phim",
+ "tuan": 2,
+ "chang": 1,
+ "ten": "Lộ diện",
+ "boiCanh": "Ben đến dự bữa tối trong bộ dạng ướt sũng và thấy chiếc ô đỏ.",
+ "tuMoi": [
+  {
+   "en": "handle",
+   "vi": "tay cầm"
+  },
+  {
+   "en": "tag",
+   "vi": "thẻ tên, nhãn"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Ben",
+   "en": "Sorry I am late! I am so wet!",
+   "vi": "Xin lỗi tôi đến muộn! Tôi ướt sũng rồi!",
+   "khoa": [
+    "late",
+    "wet"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Minh",
+   "en": "Ben, look at this red umbrella handle.",
+   "vi": "Ben, nhìn tay cầm chiếc ô đỏ này đi.",
+   "khoa": [
+    "red",
+    "handle"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Ben",
+   "en": "There is a tag with a triangle!",
+   "vi": "Có một cái thẻ vẽ hình tam giác!",
+   "khoa": [
+    "tag",
+    "triangle"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Minh",
+   "en": "And a circle! Is it yours?",
+   "vi": "Và một vòng tròn nữa! Của anh phải không?",
+   "khoa": [
+    "circle",
+    "yours"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Ben",
+   "en": "Oh! I lost my blue one near the bridge.",
+   "vi": "Ôi! Tôi làm mất chiếc màu xanh gần cây cầu.",
+   "khoa": [
+    "blue",
+    "bridge"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Ben",
+   "en": "So I bought a new red one.",
+   "vi": "Nên tôi đã mua một chiếc mới màu đỏ.",
+   "khoa": [
+    "new",
+    "red"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Minh",
+   "en": "Did you forget it in the hall?",
+   "vi": "Anh để quên nó ngoài hành lang à?",
+   "khoa": [
+    "forget",
+    "hall"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Ben",
+   "en": "Yes! Where's that fresh, sweet fruit basket?",
+   "vi": "Đúng rồi! Giỏ trái cây tươi ngọt đâu rồi?",
+   "khoa": [
+    "sweet",
+    "basket"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "chon",
+   "cau": 2,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "handle",
+   "nhieu": [
+    "hand"
+   ]
+  },
+  {
+   "kieu": "chon",
+   "cau": 3,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "tag",
+   "nhieu": [
+    "bag"
+   ]
+  },
+  {
+   "kieu": "dem",
+   "cau": 4,
+   "dapAn": 6
+  },
+  {
+   "kieu": "dien",
+   "cau": 7,
+   "che": "forget",
+   "nhieu": [
+    "find",
+    "buy"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Chủ nhân chiếc ô đỏ cuối cùng cũng lộ diện",
+   "Ben tặng thầy Minh một chiếc ô màu xanh",
+   "Bữa tối bị huỷ vì trời mưa"
+  ],
+  "dung": 0
+ },
+ "yChinh": {
+  "hoi": "Chuyện gì đã xảy ra với chiếc ô đỏ?",
+  "chon": [
+   "Anna mua chiếc ô đỏ ở chợ rồi tặng cho Ben",
+   "Ben mượn ô đỏ của cô Linh rồi làm mất gần cây cầu",
+   "Ben mua ô đỏ sau khi mất ô xanh, rồi để quên ngoài hành lang"
+  ],
+  "dung": 2
+ },
+ "luot2": {
+  "kieu": "giuloai",
+  "hoi": "Chiếc ô đỏ thực ra là của ai và vì sao nhận ra?",
+  "the": [
+   {
+    "chu": "của Anna, mua ở chợ",
+    "tranh": ""
+   },
+   {
+    "chu": "của Ben, nhận ra nhờ thẻ vẽ tam giác và vòng tròn trên tay cầm",
+    "tranh": ""
+   },
+   {
+    "chu": "của cô Linh, để quên gần cây cầu",
+    "tranh": ""
+   },
+   {
+    "chu": "của thầy Minh, màu xanh dương",
+    "tranh": ""
+   }
+  ],
+  "dung": 1,
+  "cauChot": [
+   2,
+   3,
+   4,
+   6
+  ],
+  "giaiThich": "Trên tay cầm ô có thẻ hình tam giác và vòng tròn (câu 2–4); Ben làm mất ô xanh, mua ô đỏ (câu 5–6) rồi để quên ở hành lang (câu 7–8)."
+ },
+ "chot": [
+  2,
+  6
+ ],
+ "kho": [
+  2,
+  5,
+  6
+ ],
+ "vaiThay": "Minh",
+ "cauTreo": "Sáng thứ Hai, một bức thư điện tử lạ gửi tới khoa là của ai?",
+ "nguon": [],
+ "duyet": "chua"
+}

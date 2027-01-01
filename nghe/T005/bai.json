@@ -1,0 +1,180 @@
+{
+ "id": "T005",
+ "loai": "phim",
+ "tuan": 1,
+ "chang": 1,
+ "ten": "Quyển sổ của Linh",
+ "boiCanh": "Cô Linh hay ghi chép. Thầy Minh hỏi cô về phấn.",
+ "tuMoi": [
+  {
+   "en": "notebook",
+   "vi": "quyển sổ tay"
+  }
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "vai": "Minh",
+   "en": "Linh, what is in your notebook?",
+   "vi": "Cô Linh, trong sổ của cô có gì thế?",
+   "khoa": [
+    "notebook"
+   ],
+   "mp3": "c01.mp3"
+  },
+  {
+   "n": 2,
+   "vai": "Linh",
+   "en": "I count the chalk every day.",
+   "vi": "Ngày nào tôi cũng đếm phấn.",
+   "khoa": [
+    "count",
+    "every day"
+   ],
+   "mp3": "c02.mp3"
+  },
+  {
+   "n": 3,
+   "vai": "Linh",
+   "en": "Monday, six. Tuesday, four. Today, two.",
+   "vi": "Thứ Hai, sáu viên. Thứ Ba, bốn viên. Hôm nay, hai viên.",
+   "khoa": [
+    "six",
+    "four",
+    "two"
+   ],
+   "mp3": "c03.mp3"
+  },
+  {
+   "n": 4,
+   "vai": "Minh",
+   "en": "When is it missing? At night?",
+   "vi": "Phấn mất lúc nào? Ban đêm à?",
+   "khoa": [
+    "When",
+    "night"
+   ],
+   "mp3": "c04.mp3"
+  },
+  {
+   "n": 5,
+   "vai": "Linh",
+   "en": "No, not at night. Always at twelve o'clock.",
+   "vi": "Không, không phải ban đêm. Lúc nào cũng là mười hai giờ.",
+   "khoa": [
+    "not at night",
+    "twelve"
+   ],
+   "mp3": "c05.mp3"
+  },
+  {
+   "n": 6,
+   "vai": "Minh",
+   "en": "Twelve is lunch time! Is it the ants?",
+   "vi": "Mười hai giờ là giờ ăn trưa! Hay tại kiến?",
+   "khoa": [
+    "lunch",
+    "ants"
+   ],
+   "mp3": "c06.mp3"
+  },
+  {
+   "n": 7,
+   "vai": "Linh",
+   "en": "Ants can eat sugar. They can't eat chalk.",
+   "vi": "Kiến ăn được đường. Chúng không ăn được phấn.",
+   "khoa": [
+    "can't",
+    "chalk"
+   ],
+   "mp3": "c07.mp3"
+  },
+  {
+   "n": 8,
+   "vai": "Minh",
+   "en": "Then who is in Room 207 at lunch?",
+   "doc": "Then who is in Room two oh seven at lunch?",
+   "vi": "Vậy giờ ăn trưa ai ở phòng 207?",
+   "khoa": [
+    "who",
+    "lunch"
+   ],
+   "mp3": "c08.mp3"
+  }
+ ],
+ "batAm": [
+  {
+   "kieu": "dem",
+   "cau": 2,
+   "dapAn": 6
+  },
+  {
+   "kieu": "chon",
+   "cau": 3,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "Tuesday",
+   "nhieu": [
+    "Thursday"
+   ]
+  },
+  {
+   "kieu": "chon",
+   "cau": 5,
+   "hoi": "Thầy nghe thấy từ nào?",
+   "dapAn": "twelve",
+   "nhieu": [
+    "twenty"
+   ]
+  },
+  {
+   "kieu": "dien",
+   "cau": 7,
+   "che": "can't",
+   "nhieu": [
+    "don't",
+    "won't"
+   ]
+  }
+ ],
+ "doan": {
+  "hoi": "Chuyện gì sắp xảy ra?",
+  "chon": [
+   "Cô Linh quên giờ ăn trưa",
+   "Cô Linh dạy thầy Minh nấu ăn",
+   "Quyển sổ cho biết phấn mất lúc nào"
+  ],
+  "dung": 2
+ },
+ "yChinh": {
+  "hoi": "Chuyện chính của tập này là gì?",
+  "chon": [
+   "Cô Linh làm mất quyển sổ",
+   "Sổ của cô Linh cho thấy phấn mất vào giờ trưa",
+   "Thầy Minh đổi giờ dạy"
+  ],
+  "dung": 1
+ },
+ "luot2": {
+  "kieu": "kelai",
+  "hoi": "Thầy kể lại tập này trong một câu tiếng Việt.",
+  "mau": "Sổ của cô Linh cho thấy phấn thường mất lúc mười hai giờ, đúng giờ ăn trưa.",
+  "y": [
+   "Cô Linh đếm phấn mỗi ngày",
+   "Phấn mất lúc mười hai giờ, không phải ban đêm"
+  ],
+  "giaiThich": "Ý chốt ở câu 5 và 6."
+ },
+ "chot": [
+  5,
+  6
+ ],
+ "kho": [
+  3,
+  5,
+  7
+ ],
+ "vaiThay": "Minh",
+ "cauTreo": "Giờ ăn trưa, ai ở phòng 207?",
+ "nguon": [],
+ "duyet": "chua"
+}

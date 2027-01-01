@@ -20,7 +20,7 @@ window.APP_DATA.cau_dong_nghiep = [
   "muc": 2,
   "tinhhuong": "Nêu chương trình họp",
   "loi": "items: âm cuối /z/.",
-  "noiam": "need to: 'nee-du'",
+  "noiam": "need to: 'nee-tu' (âm /d/ hòa vào /t/)",
   "duyet": "chua"
  },
  {

@@ -20,7 +20,7 @@ window.APP_DATA.doan = [
     { en: 'Yes, one quarter, or one over four.', vi: 'Đúng, một phần tư (viết là 1/4).' },
     { en: 'We write this number as a fraction.', vi: 'Ta viết số này dưới dạng phân số.' },
     { en: 'The top number is the numerator, and the bottom number is the denominator.', vi: 'Số ở trên là tử số, số ở dưới là mẫu số.' },
-    { en: 'The denominator tells us how many equal parts the whole is divided into.', vi: 'Mẫu số cho biết cái nguyên được chia thành bao nhiêu phần bằng nhau.' },
+    { en: 'The denominator tells us how many equal parts the whole is divided into.', vi: 'Mẫu số cho biết một đơn vị được chia thành bao nhiêu phần bằng nhau.' },
     { en: 'The numerator tells us how many of those parts we take.', vi: 'Tử số cho biết ta lấy bao nhiêu phần.' },
     { en: 'Now turn to your partner and explain this idea in your own words.', vi: 'Bây giờ các em quay sang bạn và giải thích ý này bằng lời của mình.' }
    ] },
@@ -51,7 +51,7 @@ window.APP_DATA.doan = [
    s: [
     { en: 'Good afternoon, everyone.', vi: 'Chào mọi người.' },
     { en: 'My name is [your name], and I am a lecturer in mathematics education.', vi: 'Tôi là [tên Thầy], giảng viên về giáo dục Toán.' },
-    { en: 'I work at the Faculty of Primary Education, Nghệ An University, in Vietnam.', vi: 'Tôi công tác tại Khoa Tiểu học, Trường Đại học Nghệ An, Việt Nam.' },
+    { en: 'I work at the Faculty of Primary Education, Nghe An University, in Vietnam.', vi: 'Tôi công tác tại Khoa Tiểu học, Trường Đại học Nghệ An, Việt Nam.' },
     { en: 'I teach mathematics and methods of teaching mathematics to future primary school teachers.', vi: 'Tôi dạy Toán và phương pháp dạy học Toán cho các giáo viên tiểu học tương lai.' },
     { en: 'My research is about [your research topic].', vi: 'Nghiên cứu của tôi về [chủ đề nghiên cứu của Thầy].' },
     { en: 'Today I would like to share some ideas about [your topic].', vi: 'Hôm nay tôi muốn chia sẻ vài ý về [chủ đề Thầy trình bày].' },
