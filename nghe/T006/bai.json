@@ -155,13 +155,16 @@
   "hoi": "Chuyện diễn ra theo thứ tự nào?",
   "tranh": [
    {
-    "chu": "Anna chỉ hình tam giác trên bảng"
+    "chu": "Anna chỉ hình tam giác trên bảng",
+    "p": "p1.webp"
    },
    {
-    "chu": "Thầy Minh đếm: ba cạnh, ba người"
+    "chu": "Thầy Minh đếm: ba cạnh, ba người",
+    "p": "p2.webp"
    },
    {
-    "chu": "Anna thấy cốc của Ben, phấn đã mất"
+    "chu": "Anna thấy cốc của Ben, phấn đã mất",
+    "p": "p3.webp"
    }
   ]
  },
@@ -177,5 +180,10 @@
  "vaiThay": "Minh",
  "cauTreo": "Ben vẽ gì lên bảng?",
  "nguon": [],
- "duyet": "chua"
+ "duyet": "chua",
+ "anh": [
+  "p1.webp",
+  "p2.webp",
+  "p3.webp"
+ ]
 }

@@ -162,13 +162,16 @@
   "hoi": "Chuyện diễn ra theo thứ tự nào?",
   "tranh": [
    {
-    "chu": "Anna thấy hai chiếc va li đen tay cầm đỏ giống hệt nhau"
+    "chu": "Anna thấy hai chiếc va li đen tay cầm đỏ giống hệt nhau",
+    "p": "p1.webp"
    },
    {
-    "chu": "Anna sửa lại cổng bay từ cổng 10 sang cổng 12"
+    "chu": "Anna sửa lại cổng bay từ cổng 10 sang cổng 12",
+    "p": "p2.webp"
    },
    {
-    "chu": "Anna thấy Ben đặt cốc cà phê lên quầy làm thủ tục"
+    "chu": "Anna thấy Ben đặt cốc cà phê lên quầy làm thủ tục",
+    "p": "p3.webp"
    }
   ],
   "giaiThich": "Anna phát hiện hai va li giống nhau (câu 2–3), sửa cổng bay sang cổng 12 (câu 6), rồi thấy Ben đặt cốc cà phê lên quầy (câu 8)."
@@ -185,5 +188,10 @@
  "vaiThay": "Minh",
  "cauTreo": "Hai chiếc va li giống hệt nhau, liệu có ai cầm nhầm không?",
  "nguon": [],
- "duyet": "chua"
+ "duyet": "chua",
+ "anh": [
+  "p1.webp",
+  "p2.webp",
+  "p3.webp"
+ ]
 }

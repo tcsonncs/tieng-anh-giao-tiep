@@ -159,13 +159,16 @@
   "hoi": "Chuyện diễn ra theo thứ tự nào?",
   "tranh": [
    {
-    "chu": "Thầy Minh đổi giờ hẹn từ thứ Ba sang thứ Sáu lúc 10 giờ"
+    "chu": "Thầy Minh đổi giờ hẹn từ thứ Ba sang thứ Sáu lúc 10 giờ",
+    "p": "p1.webp"
    },
    {
-    "chu": "Anna đề nghị mua bánh tươi và trà ngọt"
+    "chu": "Anna đề nghị mua bánh tươi và trà ngọt",
+    "p": "p2.webp"
    },
    {
-    "chu": "Thầy Minh đùa rằng Ben sẽ mang cà phê chứ không mang phấn"
+    "chu": "Thầy Minh đùa rằng Ben sẽ mang cà phê chứ không mang phấn",
+    "p": "p3.webp"
    }
   ],
   "giaiThich": "Thầy Minh chỉnh lại giờ họp sang thứ Sáu 10 giờ (câu 2), Anna bàn mua bánh và trà (câu 5), rồi hai người đùa về Ben (câu 7–8)."
@@ -182,5 +185,10 @@
  "vaiThay": "Minh",
  "cauTreo": "Ai sẽ ra sân bay đón vị khách bí ẩn vào sáng thứ Sáu?",
  "nguon": [],
- "duyet": "chua"
+ "duyet": "chua",
+ "anh": [
+  "p1.webp",
+  "p2.webp",
+  "p3.webp"
+ ]
 }

@@ -31,7 +31,7 @@
    "ten": "Bữa trưa của ai",
    "tuan": 1,
    "chang": 1,
-   "tranh": false
+   "tranh": true
   },
   {
    "id": "T005",
@@ -39,7 +39,7 @@
    "ten": "Quyển sổ của Linh",
    "tuan": 1,
    "chang": 1,
-   "tranh": false
+   "tranh": true
   },
   {
    "id": "T006",
@@ -47,7 +47,7 @@
    "ten": "Hình tam giác trên bảng",
    "tuan": 1,
    "chang": 1,
-   "tranh": false
+   "tranh": true
   },
   {
    "id": "T007",
@@ -55,7 +55,7 @@
    "ten": "Lộ diện",
    "tuan": 1,
    "chang": 1,
-   "tranh": false
+   "tranh": true
   },
   {
    "id": "T008",
@@ -63,7 +63,7 @@
    "ten": "Trời mưa",
    "tuan": 2,
    "chang": 1,
-   "tranh": false
+   "tranh": true
   },
   {
    "id": "T009",
@@ -71,7 +71,7 @@
    "ten": "Đi chợ",
    "tuan": 2,
    "chang": 1,
-   "tranh": false
+   "tranh": true
   },
   {
    "id": "T010",
@@ -79,7 +79,7 @@
    "ten": "Hỏi đường",
    "tuan": 2,
    "chang": 1,
-   "tranh": false
+   "tranh": true
   },
   {
    "id": "T011",
@@ -87,7 +87,7 @@
    "ten": "Bữa tối cuối tuần",
    "tuan": 2,
    "chang": 1,
-   "tranh": false
+   "tranh": true
   },
   {
    "id": "T012",
@@ -95,7 +95,7 @@
    "ten": "Lộ diện",
    "tuan": 2,
    "chang": 1,
-   "tranh": false
+   "tranh": true
   },
   {
    "id": "T013",
@@ -103,7 +103,7 @@
    "ten": "Bức thư",
    "tuan": 3,
    "chang": 1,
-   "tranh": false
+   "tranh": true
   },
   {
    "id": "T014",
@@ -111,7 +111,7 @@
    "ten": "Hẹn họp",
    "tuan": 3,
    "chang": 1,
-   "tranh": false
+   "tranh": true
   },
   {
    "id": "T015",
@@ -119,7 +119,7 @@
    "ten": "Đón ở sân bay",
    "tuan": 3,
    "chang": 1,
-   "tranh": false
+   "tranh": true
   },
   {
    "id": "T016",
@@ -127,7 +127,7 @@
    "ten": "Nhầm người",
    "tuan": 3,
    "chang": 1,
-   "tranh": false
+   "tranh": true
   },
   {
    "id": "T017",
@@ -135,7 +135,7 @@
    "ten": "Lộ diện",
    "tuan": 3,
    "chang": 1,
-   "tranh": false
+   "tranh": true
   },
   {
    "id": "T018",
@@ -143,7 +143,7 @@
    "ten": "Ở quầy làm thủ tục",
    "tuan": 4,
    "chang": 1,
-   "tranh": false
+   "tranh": true
   },
   {
    "id": "T019",
@@ -151,7 +151,7 @@
    "ten": "Khách sạn",
    "tuan": 4,
    "chang": 1,
-   "tranh": false
+   "tranh": true
   },
   {
    "id": "T020",
@@ -159,7 +159,7 @@
    "ten": "Va li toàn phấn màu",
    "tuan": 4,
    "chang": 1,
-   "tranh": false
+   "tranh": true
   },
   {
    "id": "T021",
@@ -167,7 +167,7 @@
    "ten": "Bài báo cáo của Anna",
    "tuan": 4,
    "chang": 1,
-   "tranh": false
+   "tranh": true
   },
   {
    "id": "T022",
@@ -175,7 +175,7 @@
    "ten": "Lộ diện và về nhà",
    "tuan": 4,
    "chang": 1,
-   "tranh": false
+   "tranh": true
   }
  ]
 }

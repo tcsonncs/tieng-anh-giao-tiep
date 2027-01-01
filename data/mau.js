@@ -44,7 +44,7 @@ window.APP_DATA.mau = [
    mau: ['I would like to *share* my *research* on teaching fractions.', 'I would like to present my research on bilingual teaching.'],
    vi: 'Tôi muốn chia sẻ nghiên cứu của mình về việc dạy phân số.', duyet: 'chua' },
  { id: 'GC11', nhom: 'Giảng Toán', khung: 'To find the area of a rectangle, we ___ the ___ by the ___.', tinhhuong: 'Giải thích cách tính diện tích hình chữ nhật',
-   goiy: ['multiply', 'divide', 'length', 'width'],
+   goiy: ['multiply', 'length', 'width'],
    mau: ['To find the *area* of a rectangle, we *multiply* the *length* by the *width*.', 'To find the area of a rectangle, we multiply the width by the length.'],
    vi: 'Để tính diện tích hình chữ nhật, ta nhân chiều dài với chiều rộng.', duyet: 'chua' },
  { id: 'GC12', nhom: 'Hỏi đáp – gợi mở', khung: 'Do you have any ___ about ___?', tinhhuong: 'Hỏi lớp còn thắc mắc gì không',

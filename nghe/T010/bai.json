@@ -161,13 +161,16 @@
   "hoi": "Chuyện diễn ra theo thứ tự nào?",
   "tranh": [
    {
-    "chu": "Thầy Minh chỉ vòng tròn trên bản đồ"
+    "chu": "Thầy Minh chỉ vòng tròn trên bản đồ",
+    "p": "p1.webp"
    },
    {
-    "chu": "Anna hỏi thứ Bảy tiệm có mở cửa không"
+    "chu": "Anna hỏi thứ Bảy tiệm có mở cửa không",
+    "p": "p2.webp"
    },
    {
-    "chu": "Thầy Minh nhận ra hai người đi nhầm cầu"
+    "chu": "Thầy Minh nhận ra hai người đi nhầm cầu",
+    "p": "p3.webp"
    }
   ],
   "giaiThich": "Thầy Minh chỉ bản đồ (câu 2), Anna hỏi giờ mở cửa thứ Bảy (câu 5), rồi thầy nhận ra đi nhầm cầu (câu 8)."
@@ -184,5 +187,10 @@
  "vaiThay": "Minh",
  "cauTreo": "Không tìm được tiệm ô, bữa tối cuối tuần có manh mối mới nào không?",
  "nguon": [],
- "duyet": "chua"
+ "duyet": "chua",
+ "anh": [
+  "p1.webp",
+  "p2.webp",
+  "p3.webp"
+ ]
 }

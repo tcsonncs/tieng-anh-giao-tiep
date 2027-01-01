@@ -179,5 +179,10 @@
  "vaiThay": "Ben",
  "cauTreo": "Nếu ô của Ben màu xanh dương, vậy chiếc ô đỏ là của ai?",
  "nguon": [],
- "duyet": "chua"
+ "duyet": "chua",
+ "anh": [
+  "p1.webp",
+  "p2.webp",
+  "p3.webp"
+ ]
 }
