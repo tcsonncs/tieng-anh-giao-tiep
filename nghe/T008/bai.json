@@ -4,7 +4,7 @@
  "tuan": 2,
  "chang": 1,
  "ten": "Trời mưa",
- "boiCanh": "Trời mưa to. Anna nhặt được một chiếc ô đỏ ngoài hành lang.",
+ "boiCanh": "Trời mưa to. Cô Vy, đồng nghiệp mới, gặp Anna ngoài hành lang.",
  "tuMoi": [
   {
    "en": "wet",
@@ -18,30 +18,30 @@
  "cau": [
   {
    "n": 1,
-   "vai": "Anna",
-   "en": "Minh, look! It is raining outside.",
-   "vi": "Thầy Minh, nhìn kìa! Ngoài trời đang mưa.",
+   "vai": "Vy",
+   "en": "Hi! I am Vy. I am new here.",
+   "vi": "Chào chị! Em là Vy, em mới đến.",
    "khoa": [
-    "raining",
-    "outside"
+    "new"
    ],
    "mp3": "c01.mp3"
   },
   {
    "n": 2,
-   "vai": "Minh",
-   "en": "Yes. Do you have an umbrella?",
-   "vi": "Đúng rồi. Cô có ô không?",
+   "vai": "Anna",
+   "en": "Nice to meet you, Vy. It is raining outside.",
+   "vi": "Rất vui được gặp em, Vy. Ngoài trời đang mưa.",
    "khoa": [
-    "umbrella"
+    "raining",
+    "outside"
    ],
    "mp3": "c02.mp3"
   },
   {
    "n": 3,
-   "vai": "Anna",
-   "en": "I found this red umbrella in the hall.",
-   "vi": "Tôi nhặt được chiếc ô đỏ này ngoài hành lang.",
+   "vai": "Vy",
+   "en": "Look! A red umbrella in the hall.",
+   "vi": "Nhìn kìa! Một chiếc ô đỏ ngoài hành lang.",
    "khoa": [
     "red",
     "hall"
@@ -50,9 +50,9 @@
   },
   {
    "n": 4,
-   "vai": "Minh",
+   "vai": "Anna",
    "en": "Wait. It is not wet at all!",
-   "vi": "Khoan đã. Nó chẳng ướt chút nào!",
+   "vi": "Khoan. Nó chẳng ướt chút nào!",
    "khoa": [
     "not wet"
    ],
@@ -60,43 +60,42 @@
   },
   {
    "n": 5,
-   "vai": "Anna",
-   "en": "Look here. A small triangle and a circle.",
-   "vi": "Nhìn chỗ này này. Một hình tam giác nhỏ và một vòng tròn.",
+   "vai": "Vy",
+   "en": "Is it yours, Anna?",
+   "vi": "Ô của chị à, chị Anna?",
    "khoa": [
-    "triangle",
-    "circle"
+    "yours"
    ],
    "mp3": "c05.mp3"
   },
   {
    "n": 6,
-   "vai": "Minh",
-   "en": "Is it Linh's? Check her notebook.",
-   "vi": "Có phải của cô Linh không? Xem sổ của cô ấy thử.",
+   "vai": "Anna",
+   "en": "No. Look, a small triangle and a circle.",
+   "vi": "Không. Nhìn này, một hình tam giác nhỏ và một vòng tròn.",
    "khoa": [
-    "Linh",
-    "notebook"
+    "triangle",
+    "circle"
    ],
    "mp3": "c06.mp3"
   },
   {
    "n": 7,
-   "vai": "Anna",
-   "en": "No, Linh has a green umbrella.",
-   "vi": "Không, cô Linh dùng ô màu xanh lá.",
+   "vai": "Vy",
+   "en": "Not wet on a wet day? That is funny.",
+   "vi": "Ngày mưa mà ô không ướt? Lạ thật.",
    "khoa": [
-    "green"
+    "wet"
    ],
    "mp3": "c07.mp3"
   },
   {
    "n": 8,
-   "vai": "Minh",
-   "en": "Not wet on a wet day! So funny.",
-   "vi": "Ngày mưa mà ô không ướt! Buồn cười thật.",
+   "vai": "Anna",
+   "en": "Let's find the owner.",
+   "vi": "Mình đi tìm chủ chiếc ô nhé.",
    "khoa": [
-    "wet"
+    "owner"
    ],
    "mp3": "c08.mp3"
   }
@@ -122,15 +121,15 @@
   },
   {
    "kieu": "dem",
-   "cau": 2,
-   "dapAn": 6
+   "cau": 3,
+   "dapAn": 7
   },
   {
    "kieu": "dien",
-   "cau": 7,
-   "che": "green",
+   "cau": 3,
+   "che": "red",
    "nhieu": [
-    "red",
+    "green",
     "blue"
    ]
   }
@@ -138,18 +137,18 @@
  "doan": {
   "hoi": "Chuyện gì sắp xảy ra?",
   "chon": [
-   "Anna nhặt được một chiếc ô đỏ lạ",
-   "Thầy Minh làm rơi kính ngoài sân",
+   "Cô Vy mới đến và thấy một chiếc ô đỏ lạ",
+   "Anna làm rơi kính ngoài sân",
    "Lớp học phải chuyển sang phòng khác"
   ],
   "dung": 0
  },
  "yChinh": {
-  "hoi": "Điều gì khiến thầy Minh và Anna chú ý?",
+  "hoi": "Điều gì khiến Vy và Anna chú ý?",
   "chon": [
    "Chiếc ô đỏ bị rách",
    "Chiếc ô đỏ ngoài hành lang không ướt và có hình vẽ lạ",
-   "Cô Linh quên mang sổ tay"
+   "Cô Vy quên mang sổ tay"
   ],
   "dung": 1
  },
@@ -162,11 +161,11 @@
     "tranh": ""
    },
    {
-    "chu": "rất ướt, có tên thầy Minh",
+    "chu": "rất ướt, có tên cô Vy",
     "tranh": ""
    },
    {
-    "chu": "màu xanh lá, của cô Linh",
+    "chu": "màu xanh lá, của cô Anna",
     "tranh": ""
    },
    {
@@ -177,10 +176,9 @@
   "dung": 0,
   "cauChot": [
    4,
-   5,
-   7
+   6
   ],
-  "giaiThich": "Câu 4 nói ô không ướt (not wet), câu 5 nói có hình tam giác và vòng tròn, câu 7 loại cô Linh vì ô của cô ấy màu xanh lá."
+  "giaiThich": "Câu 4 nói ô không ướt (not wet). Câu 6 nói có hình tam giác và vòng tròn, và Anna bảo không phải ô của mình."
  },
  "chot": [
   3,
@@ -189,9 +187,9 @@
  "kho": [
   3,
   4,
-  5
+  6
  ],
- "vaiThay": "Minh",
+ "vaiThay": "Anna",
  "cauTreo": "Chiếc ô đỏ có hình tam giác và vòng tròn là của ai?",
  "nguon": [],
  "duyet": "chua",

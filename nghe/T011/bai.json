@@ -4,7 +4,7 @@
  "tuan": 2,
  "chang": 1,
  "ten": "Bữa tối cuối tuần",
- "boiCanh": "Cuối tuần, nhóm đồng nghiệp hẹn ăn tối ở nhà thầy Minh. Cô Linh mang giỏ trái cây đến trước.",
+ "boiCanh": "Cuối tuần, cả nhóm hẹn ăn tối ở nhà thầy Minh. Vy đến sớm giúp.",
  "tuMoi": [
   {
    "en": "guest",
@@ -18,9 +18,9 @@
  "cau": [
   {
    "n": 1,
-   "vai": "Linh",
+   "vai": "Vy",
    "en": "Hello, Minh! Here is a fruit basket.",
-   "vi": "Chào thầy Minh! Giỏ trái cây đây ạ.",
+   "vi": "Chào thầy Minh! Em mang giỏ trái cây đến.",
    "khoa": [
     "fruit",
     "basket"
@@ -30,8 +30,8 @@
   {
    "n": 2,
    "vai": "Minh",
-   "en": "Come in! The fruit looks very fresh.",
-   "vi": "Mời cô vào! Trái cây trông tươi quá.",
+   "en": "Come in, Vy! The fruit looks very fresh.",
+   "vi": "Mời em vào, Vy! Trái cây trông tươi quá.",
    "khoa": [
     "fresh"
    ],
@@ -39,9 +39,9 @@
   },
   {
    "n": 3,
-   "vai": "Linh",
+   "vai": "Vy",
    "en": "Yes, very sweet. Where is our guest?",
-   "vi": "Vâng, ngọt lắm. Vị khách của chúng ta đâu rồi?",
+   "vi": "Vâng, ngọt lắm ạ. Khách của mình đâu rồi?",
    "khoa": [
     "sweet",
     "guest"
@@ -61,11 +61,11 @@
   },
   {
    "n": 5,
-   "vai": "Linh",
-   "en": "Look at my notebook. I asked Anna.",
-   "vi": "Xem sổ tay của tôi này. Tôi có hỏi Anna.",
+   "vai": "Vy",
+   "en": "I will set the table. I asked Anna, too.",
+   "vi": "Để em bày bàn. Em cũng hỏi chị Anna rồi.",
    "khoa": [
-    "notebook",
+    "table",
     "Anna"
    ],
    "mp3": "c05.mp3"
@@ -74,7 +74,7 @@
    "n": 6,
    "vai": "Minh",
    "en": "What did Anna say about the umbrella?",
-   "vi": "Anna nói gì về chiếc ô thế?",
+   "vi": "Anna nói gì về chiếc ô?",
    "khoa": [
     "umbrella"
    ],
@@ -82,9 +82,9 @@
   },
   {
    "n": 7,
-   "vai": "Linh",
+   "vai": "Vy",
    "en": "Anna said Ben lost his blue umbrella.",
-   "vi": "Anna bảo Ben làm mất chiếc ô màu xanh dương.",
+   "vi": "Chị ấy bảo Ben làm mất chiếc ô màu xanh dương.",
    "khoa": [
     "lost",
     "blue"
@@ -124,7 +124,7 @@
   {
    "kieu": "dem",
    "cau": 2,
-   "dapAn": 7
+   "dapAn": 8
   },
   {
    "kieu": "dien",
@@ -139,30 +139,30 @@
  "doan": {
   "hoi": "Chuyện gì sắp xảy ra?",
   "chon": [
-   "Cô Linh mang trái cây đến bữa tối và có manh mối mới",
+   "Cô Vy mang trái cây đến bữa tối và có manh mối mới",
    "Thầy Minh đi du lịch cuối tuần",
    "Ben nấu bữa tối cho cả khoa"
   ],
   "dung": 0
  },
  "yChinh": {
-  "hoi": "Cô Linh cho thầy Minh biết điều gì?",
+  "hoi": "Cô Vy cho thầy Minh biết điều gì?",
   "chon": [
    "Anna không ăn được trái cây ngọt",
    "Ben đã làm mất chiếc ô màu xanh dương",
-   "Cô Linh làm mất quyển sổ tay"
+   "Cô Vy làm mất quyển sổ tay"
   ],
   "dung": 1
  },
  "luot2": {
   "kieu": "kelai",
   "hoi": "Thầy kể lại manh mối mới trong một câu tiếng Việt.",
-  "mau": "Cô Linh ghi trong sổ tay lời Anna kể rằng Ben đã làm mất chiếc ô màu xanh dương.",
+  "mau": "Cô Vy kể lại lời Anna rằng Ben đã làm mất chiếc ô màu xanh dương.",
   "y": [
-   "Cô Linh ghi lời Anna trong sổ tay",
+   "Cô Vy kể lại lời Anna",
    "Ben đã làm mất chiếc ô màu xanh dương"
   ],
-  "giaiThich": "Ý chốt ở câu 5 và câu 7 (bẫy ai nói: cô Linh kể lại điều Anna nói về Ben)."
+  "giaiThich": "Ý chốt ở câu 7 (bẫy ai nói: cô Vy kể lại điều Anna nói về Ben)."
  },
  "chot": [
   3,

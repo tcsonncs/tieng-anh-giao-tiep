@@ -1,5 +1,5 @@
 /* sw.js - lưu file app để chạy khi mất mạng. Đổi file nào thì TĂNG SỐ CACHE bên dưới. */
-var CACHE = 'tagt-v37';
+var CACHE = 'tagt-v38';
 var FILES = ['./', 'index.html', 'style.css', 'nghe.css', 'app.js', 'nghe.js', 'buoi.js', 'do.js', 'ranh.js', 'tin.js', 'nha.js', 'nha.css', 'nghe/vy/chao.mp4', 'nghe/vy/nen1.mp4', 'nghe/vy/nen2.mp4', 'nghe/vy/nen3.mp4', 'nghe/vy/chao.jpg', 'nghe/muc_luc.json', 'nghe/tin/tin.json',
   'nghe/T001/bai.json', 'nghe/T002/bai.json', 'nghe/T003/bai.json', 'nghe/T004/bai.json', 'nghe/T005/bai.json', 'nghe/T006/bai.json', 'nghe/T007/bai.json',
   'nghe/T008/bai.json', 'nghe/T009/bai.json', 'nghe/T010/bai.json', 'nghe/T011/bai.json', 'nghe/T012/bai.json', 'nghe/T013/bai.json', 'nghe/T014/bai.json', 'nghe/T015/bai.json', 'nghe/T016/bai.json', 'nghe/T017/bai.json', 'nghe/T018/bai.json', 'nghe/T019/bai.json', 'nghe/T020/bai.json', 'nghe/T021/bai.json', 'nghe/T022/bai.json', 'nghe/do/de_a.json', 'nghe/do/de_b.json', 'nghe/do/de_c.json', 'nghe/do/de_d.json',

@@ -4,7 +4,7 @@
  "tuan": 2,
  "chang": 1,
  "ten": "Hỏi đường",
- "boiCanh": "Thầy Minh và Anna đi tìm tiệm bán ô gần cầu cũ để hỏi thăm.",
+ "boiCanh": "Anna và Vy đi tìm tiệm bán ô gần cầu cũ để hỏi thăm.",
  "tuMoi": [
   {
    "en": "sign",
@@ -19,8 +19,8 @@
   {
    "n": 1,
    "vai": "Anna",
-   "en": "Where is the umbrella shop, Minh?",
-   "vi": "Tiệm bán ô ở đâu thế thầy Minh?",
+   "en": "Where is the umbrella shop, Vy?",
+   "vi": "Tiệm bán ô ở đâu thế Vy?",
    "khoa": [
     "shop"
    ],
@@ -28,9 +28,9 @@
   },
   {
    "n": 2,
-   "vai": "Minh",
+   "vai": "Vy",
    "en": "Look at the map. See this circle?",
-   "vi": "Nhìn bản đồ này. Cô thấy vòng tròn này không?",
+   "vi": "Chị nhìn bản đồ. Chị thấy vòng tròn này không?",
    "khoa": [
     "map",
     "circle"
@@ -50,9 +50,9 @@
   },
   {
    "n": 4,
-   "vai": "Minh",
+   "vai": "Vy",
    "en": "Cross the bridge, not the park.",
-   "vi": "Đi qua cây cầu, không phải công viên.",
+   "vi": "Mình đi qua cầu, không đi qua công viên.",
    "khoa": [
     "bridge",
     "park"
@@ -62,7 +62,7 @@
   {
    "n": 5,
    "vai": "Anna",
-   "en": "Is it open on Saturday?",
+   "en": "Is the shop open on Saturday?",
    "vi": "Thứ Bảy tiệm có mở cửa không?",
    "khoa": [
     "open",
@@ -72,9 +72,9 @@
   },
   {
    "n": 6,
-   "vai": "Minh",
+   "vai": "Vy",
    "en": "Yes. It is only closed on Sunday.",
-   "vi": "Có. Tiệm chỉ đóng cửa Chủ nhật thôi.",
+   "vi": "Có ạ. Tiệm chỉ đóng cửa Chủ nhật.",
    "khoa": [
     "closed",
     "Sunday"
@@ -94,9 +94,9 @@
   },
   {
    "n": 8,
-   "vai": "Minh",
-   "en": "Oh! This is not the right bridge!",
-   "vi": "Ôi! Không phải cây cầu này!",
+   "vai": "Vy",
+   "en": "Oh no! This is not the right bridge!",
+   "vi": "Ôi không! Nhầm cầu rồi!",
    "khoa": [
     "not",
     "right bridge"
@@ -126,7 +126,7 @@
   {
    "kieu": "dem",
    "cau": 5,
-   "dapAn": 5
+   "dapAn": 6
   },
   {
    "kieu": "dien",
@@ -150,7 +150,7 @@
  "yChinh": {
   "hoi": "Chuyện chính của tập này là gì?",
   "chon": [
-   "Thầy Minh và Anna tìm đường tới tiệm ô và thầy dẫn nhầm cầu",
+   "Anna và Vy tìm đường tới tiệm ô và Vy dẫn nhầm cầu",
    "Tiệm ô đóng cửa cả tuần",
    "Hai người bị lạc trong công viên"
   ],
@@ -161,7 +161,7 @@
   "hoi": "Chuyện diễn ra theo thứ tự nào?",
   "tranh": [
    {
-    "chu": "Thầy Minh chỉ vòng tròn trên bản đồ",
+    "chu": "Vy chỉ vòng tròn trên bản đồ",
     "p": "p1.webp"
    },
    {
@@ -169,11 +169,11 @@
     "p": "p2.webp"
    },
    {
-    "chu": "Thầy Minh nhận ra hai người đi nhầm cầu",
+    "chu": "Vy nhận ra hai người đi nhầm cầu",
     "p": "p3.webp"
    }
   ],
-  "giaiThich": "Thầy Minh chỉ bản đồ (câu 2), Anna hỏi giờ mở cửa thứ Bảy (câu 5), rồi thầy nhận ra đi nhầm cầu (câu 8)."
+  "giaiThich": "Vy chỉ bản đồ (câu 2), Anna hỏi giờ mở cửa thứ Bảy (câu 5), rồi Vy nhận ra đi nhầm cầu (câu 8)."
  },
  "chot": [
   4,
@@ -184,7 +184,7 @@
   4,
   6
  ],
- "vaiThay": "Minh",
+ "vaiThay": "Anna",
  "cauTreo": "Không tìm được tiệm ô, bữa tối cuối tuần có manh mối mới nào không?",
  "nguon": [],
  "duyet": "chua",
