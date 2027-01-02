@@ -5,22 +5,16 @@
 'use strict';
 
 var MOC = [3, 7, 15, 30, 60, 100];
-// chao.mp4: cô Vy nói, có tiếng. nen.mp4: không tiếng, lặp mãi để cô luôn cử động.
-var VIDEO = 'nghe/vy/chao.mp4', NEN = 'nghe/vy/nen.mp4', ANH = 'nghe/vy/chao.jpg';
-var C = null, dichVi = false, vNen = null, vNoi = null, daChao = false;
+// chao.mp4: cô Vy chào, có tiếng. nen1..3.mp4: đứng chờ, không tiếng, phát xen kẽ ngẫu nhiên cho tự nhiên.
+var VIDEO = 'nghe/vy/chao.mp4', NEN = ['nghe/vy/nen1.mp4', 'nghe/vy/nen2.mp4', 'nghe/vy/nen3.mp4'], ANH = 'nghe/vy/chao.jpg';
+var C = null, dichVi = false, vNen = [], vNoi = null, dang = null, daChao = false;
+var CHAO_EN = "Hello! I'm so glad you're back. Let's start.", CHAO_VI = 'Chào Thầy! Em vui vì Thầy đã quay lại. Mình bắt đầu nhé.';
 
 function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
 function anhTap(id) { return 'nghe/' + encodeURIComponent(id) + '/p1.webp'; }
 function phutHomNay() { return Math.floor(C.st().phut[C.ngay()] || 0); }
 
-function loiChao() {
-  var g = new Date().getHours(), buoi = g < 11 ? 'morning' : g < 18 ? 'afternoon' : 'evening';
-  var moi = !Object.keys(C.st().xong).length;
-  return {
-    en: 'Good ' + buoi + '! ' + (moi ? "I'm Vy. Nice to meet you." : "I'm so glad you're back."),
-    vi: 'Chào Thầy! ' + (moi ? 'Em là Vy. Rất vui được gặp Thầy.' : 'Em vui vì Thầy đã quay lại.')
-  };
-}
+function loiChao() { return { en: CHAO_EN, vi: CHAO_VI }; }   // đúng câu cô nói trong chao.mp4
 
 // ---------- đường tuần: mỗi tập một trạm, cuối đường là rương ----------
 function duongTuan(t) {
@@ -63,54 +57,67 @@ function giua(t) {
 }
 
 // ---------- video cô Vy ----------
-// Hai thẻ video giữ nguyên suốt phiên, mỗi lần dựng lại màn thì gắn vào: lời chào không bị cắt, hình không nháy.
-function chay(v) { var p = v.play(); return p || Promise.resolve(); }
+// Các thẻ video giữ nguyên suốt phiên, mỗi lần dựng lại màn thì gắn vào. Đổi đoạn bằng cách hiện mờ dần đè lên đoạn cũ.
+function chay(v) { return v.play() || Promise.resolve(); }
 function nap(v, tep) {
   v.src = tep;   // chạy ngay cả khi chưa tải xong blob
   if (!window.fetch) return;
   fetch(tep).then(function (r) { if (!r.ok) throw new Error(r.status); return r.blob(); }).then(function (b) {
-    if (!v.paused && v === vNoi) return;   // đang nói thì không đổi nguồn
+    if (!v.paused || v === dang) return;   // đang chiếu thì không đổi nguồn
     v.src = URL.createObjectURL(new Blob([b], { type: 'video/mp4' }));
-    if (v === vNen && v.isConnected && vNoi.paused) chay(v).catch(function () {});
   }).catch(function () { /* giữ nguồn thẳng */ });
 }
-function taoVideo(lop, nhan) {
+function taoVideo(nhan) {
   var v = document.createElement('video');
-  v.className = 'vy-video ' + lop; v.setAttribute('playsinline', ''); v.preload = 'auto'; v.poster = ANH; v.setAttribute('aria-label', nhan);
+  v.className = 'vy-video'; v.setAttribute('playsinline', ''); v.preload = 'auto'; v.poster = ANH; v.setAttribute('aria-label', nhan);
   v.addEventListener('click', noi);
   return v;
 }
-function veNen() {   // nói xong hoặc bị ngắt: quay về vòng cử động, khung đầu khớp khung cuối lời chào
-  if (!vNoi) return;
-  vNoi.classList.remove('on');
-  try { vNen.currentTime = 0; } catch (e) {}
-  chay(vNen).catch(function () {});
+function hien(v) {   // đoạn mới hiện dần, đoạn cũ nằm dưới cho tới khi che kín
+  [vNoi].concat(vNen).forEach(function (x) { x.classList.toggle('duoi', x === dang && x !== v); x.classList.toggle('on', x === v); });
+  dang = v;
+}
+function doiDung() {   // chọn một đoạn đứng chờ khác đoạn đang chiếu
+  var ds = vNen.filter(function (x) { return x !== dang; });
+  var v = ds[Math.floor(Math.random() * ds.length)];
+  if (!v) return;
+  try { v.currentTime = 0; } catch (e) {}
+  v.playbackRate = 0.9 + Math.random() * 0.1;
+  chay(v).then(function () { hien(v); }).catch(function () {});
 }
 function noi() {
   if (!vNoi) return;
   vNoi.muted = false;
   try { vNoi.currentTime = 0; } catch (e) {}
   chay(vNoi).then(function () {
-    daChao = true; vNoi.classList.add('on'); vNen.pause();
+    daChao = true; hien(vNoi);
+    vNen.forEach(function (x) { x.pause(); });
     var n = document.querySelector('.vy-nghe'); if (n) n.remove();
   }).catch(function () { /* máy chặn tự phát tiếng: chờ Thầy chạm nút */ });
 }
 function chayVideo() {
   var h = document.querySelector('.vy-hero'); if (!h) return;
-  var moi = !vNen;
+  var moi = !vNoi;
   if (moi) {
-    vNen = taoVideo('vy-nen', 'Cô Vy'); vNen.muted = true; vNen.loop = true; vNen.setAttribute('muted', '');
-    vNoi = taoVideo('vy-noi', 'Cô Vy chào');
-    vNoi.addEventListener('ended', veNen);
-    vNoi.addEventListener('pause', function () { if (vNoi.classList.contains('on') && !vNoi.ended && vNoi.isConnected) veNen(); });
-    nap(vNen, NEN); nap(vNoi, VIDEO);
+    vNoi = taoVideo('Cô Vy chào');
+    vNen = NEN.map(function () { var v = taoVideo('Cô Vy'); v.muted = true; v.setAttribute('muted', ''); return v; });
+    vNen.concat(vNoi).forEach(function (v) {
+      v.addEventListener('ended', function () { if (v === dang) doiDung(); });
+    });
+    nap(vNoi, VIDEO);
+    vNen.forEach(function (v, i) { nap(v, NEN[i]); });
+    dang = vNen[0]; dang.classList.add('on');
   }
-  h.insertBefore(vNoi, h.firstChild); h.insertBefore(vNen, vNoi);
-  if (vNoi.paused) { vNoi.classList.remove('on'); chay(vNen).catch(function () {}); }
+  var truoc = h.firstChild;
+  vNen.concat(vNoi).forEach(function (v) { h.insertBefore(v, truoc); });
+  if (dang === vNoi && vNoi.paused) doiDung(); else if (dang.paused) chay(dang).catch(function () {});
   if (moi) noi();
 }
 // iPhone tạm dừng video khi chuyển app hoặc tiết kiệm pin: mở lại hay chạm vào màn hình thì cho chạy tiếp.
-function danhThuc() { if (!document.hidden && vNen && vNen.isConnected && vNen.paused && vNoi.paused) chay(vNen).catch(function () {}); }
+function danhThuc() {
+  if (document.hidden || !dang || !dang.isConnected || !dang.paused) return;
+  if (dang === vNoi || dang.ended) doiDung(); else chay(dang).catch(function () {});
+}
 document.addEventListener('visibilitychange', danhThuc);
 window.addEventListener('pageshow', danhThuc);
 document.addEventListener('touchend', danhThuc, { passive: true });
