@@ -23,7 +23,7 @@ var ID_RE = /^[A-Za-z0-9_-]{1,40}$/;
 function defaults() {
   return { cards: {}, days: {}, streak: { last: '', count: 0 }, mathSeen: {}, custom: [],
     l: { dict: 0, lia: 0, dlg: {} }, ls: null, sp: null, n: { rx: 0, rxOk: 0, sh: 0, shOk: 0, gc: 0, gcOk: 0, dl: 0, dlOk: 0, nv: 0, nvOk: 0, em: 0 },
-    set: { hideKnown: true, unrev: true, newPerDay: 5, theme: 'light', voice: '', rec: true, asr: true, kem: true } };
+    set: { hideKnown: true, unrev: true, newPerDay: 5, theme: 'auto', phut: 10, voice: '', rec: true, asr: true, kem: true, may: true } };
 }
 function isObj(x) { return !!x && typeof x === 'object' && !Array.isArray(x); }
 function num(x, d) { x = Number(x); return isFinite(x) ? x : d; }
@@ -36,7 +36,7 @@ function normalize(o) {
     if (id !== '__proto__' && isObj(p)) s.cards[id] = { box: Math.min(5, Math.max(1, Math.round(num(p.box, 1)))), due: Math.round(num(p.due, 0)) };
   });
   if (isObj(o.days)) Object.keys(o.days).forEach(function (k) { if (DATE_RE.test(k)) s.days[k] = true; });
-  if (isObj(o.streak)) s.streak = { last: DATE_RE.test(o.streak.last) ? o.streak.last : '', count: Math.max(0, Math.round(num(o.streak.count, 0))) };
+  if (isObj(o.streak)) s.streak = { last: DATE_RE.test(o.streak.last) ? o.streak.last : '', count: Math.max(0, Math.round(num(o.streak.count, 0))), nghi: Math.max(0, Math.round(num(o.streak.nghi, 0))) };
   if (isObj(o.mathSeen)) Object.keys(o.mathSeen).forEach(function (k) { if (k !== '__proto__') s.mathSeen[k] = String(o.mathSeen[k]).slice(0, 10); });
   if (Array.isArray(o.custom)) s.custom = o.custom.filter(isObj).map(function (c, i) {
     var id = String(c.id || '').replace(/[^A-Za-z0-9_-]/g, '') || ('U' + Date.now() + i);
@@ -78,7 +78,7 @@ function normalize(o) {
   var st = isObj(o.set) ? o.set : {};
   s.set = { hideKnown: st.hideKnown !== false, unrev: st.unrev !== false,
     newPerDay: [3, 5, 8].indexOf(Number(st.newPerDay)) >= 0 ? Number(st.newPerDay) : 5,
-    theme: st.kem && st.theme === 'dark' ? 'dark' : 'light', voice: String(st.voice || ''), rec: st.rec !== false, asr: st.asr !== false, kem: true };   // lần đầu mở bản mới: chuyển sang nền kem một lần
+    theme: st.may && (st.theme === 'dark' || st.theme === 'light') ? st.theme : 'auto', may: true, phut: [5, 10, 15].indexOf(Number(st.phut)) >= 0 ? Number(st.phut) : 10, voice: String(st.voice || ''), rec: st.rec !== false, asr: st.asr !== false, kem: true };   // lần đầu mở bản mới: chuyển sang nền kem một lần
   return s;
 }
 function load() {
@@ -237,10 +237,25 @@ function renderSession(v) {
   v.innerHTML = h;
 }
 function yesterdayKey() { var y = new Date(); y.setDate(y.getDate() - 1); return ymd(y); }
-function shownStreak() { return (S.streak.last === ymd() || S.streak.last === yesterdayKey()) ? S.streak.count : 0; }
+function tuanSo(n) { return Math.floor((n + 3) / 7); }          // day 0 là thứ Năm, nên +3 để tuần bắt đầu thứ Hai
+function cachNgay(k) {          // số ngày từ ngày k (yyyy-mm-dd) đến hôm nay
+  if (!DATE_RE.test(k)) return 999;
+  var p = k.split('-'); return dayNum() - dayNum(new Date(+p[0], p[1] - 1, +p[2]));
+}
+function conNghi(n) { return S.streak.nghi !== tuanSo(n) ? 1 : 0; }
+function shownStreak() {
+  var g = cachNgay(S.streak.last);
+  return g <= 1 || (g === 2 && conNghi(dayNum() - 1)) ? S.streak.count : 0;
+}
 function tinhNgay() {          // một ngày có học: dùng chung cho thẻ câu và buổi nghe
   var tk = ymd();
-  if (S.streak.last !== tk) { S.streak.count = S.streak.last === yesterdayKey() ? S.streak.count + 1 : 1; S.streak.last = tk; }
+  if (S.streak.last !== tk) {
+    var g = cachNgay(S.streak.last);
+    if (g === 1) S.streak.count++;
+    else if (g === 2 && conNghi(dayNum() - 1)) { S.streak.count++; S.streak.nghi = tuanSo(dayNum() - 1); }
+    else S.streak.count = 1;
+    S.streak.last = tk;
+  }
   S.days[tk] = true; save();
   return S.streak.count;
 }
@@ -349,6 +364,13 @@ function canhBao() {
     (canSpeak ? '' : '<div class="warn">Trình duyệt này không đọc được tiếng Anh. Hãy mở bằng Safari trên iPhone.</div>');
 }
 
+window.NHA.khoiTao({
+  st: function () { return NGS; }, ml: function () { return ML; }, ten: function (m) { return tenBai(m); },
+  tuan: function (n) { return 'Tuần ' + n + (TEN_TUAN[n] ? ': ' + TEN_TUAN[n] : ''); },
+  chuoi: function () { return shownStreak(); }, nghiCon: function () { return conNghi(dayNum()); },
+  phutMucTieu: function () { return S.set.phut; }, ngay: function () { return ymd(); }, ic: function (n) { return IC(n); }
+});
+
 window.BUOI.khoiTao({
   st: function () { return NGS; }, luu: function () { NG.luu(KHO_NGHE, NGS); }, ve: function () { if (VIEW === 'nghx') render(); },
   hom: function () { return dayNum(); }, ngay: function () { return ymd(); }, xongNgay: tinhNgay, cai: function () { return S.set; }
@@ -373,24 +395,14 @@ function nutBaiDo() {
 
 // ---------- màn Hôm nay ----------
 function renderHome(v) {
-  var t = baiHomNay(), phut = NG.tongPhut(NGS);
-  var h = '<div class="ng-top"><p>Chuỗi <b>' + shownStreak() + '</b> ngày · <b>' + phut + '</b> phút đã nghe</p>' +
-    '<button class="ghost iconbtn" data-act="theme" aria-label="' + (S.set.theme === 'dark' ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối') + '">' + IC(S.set.theme === 'dark' ? 'sun' : 'moon') + '</button></div>';
+  var t = baiHomNay(), toi = document.documentElement.getAttribute('data-theme') === 'dark';
+  var h = NHA.dauTrang('<button class="vy-mode" data-act="theme" aria-label="' + (toi ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối') + '">' + IC(toi ? 'sun' : 'moon') + '</button>');
   if (!t) h += '<h1 class="ng-hello">Chào Thầy!</h1><div class="card"><p>' + (mlLoi ? 'Chưa tải được danh sách bài nghe. Khi có mạng, Thầy đóng app rồi mở lại.' : 'Đang tải danh sách bài nghe…') + '</p></div>';
-  else {
-    var ten = tenBai(t.m), noi = ten.charAt(0).toLowerCase() + ten.slice(1);
-    h += '<h1 class="ng-hello">Chào Thầy, hôm nay ' + (t.kieu === 'on' ? 'ôn lại ' : t.kieu === 'tiep' ? 'nghe tiếp ' : 'nghe ') + esc(noi).replace(/ (\d+)$/, '&nbsp;$1') + '</h1>' +
-      '<div class="ng-cover"' + (t.m.tranh ? ' style="background-image:linear-gradient(transparent 40%,rgba(0,0,0,.65)),url(nghe/' + encodeURIComponent(t.m.id) + '/p1.webp)"' : '') + '><b>' + esc(ten) + ' · ' + esc(t.m.ten) + '</b><span>Room 207</span></div>' +
-      '<button class="pri big" data-act="nghoc">' + (t.kieu === 'tiep' ? 'Học tiếp · bước ' + (NGS.dang.buoc + 1) + '/7' : 'Học hôm nay · 10 phút') + '</button>' +
-      '<button class="soft" data-act="ngranh">Nghe rảnh tay · 10 phút</button>';
-    var tuan = t.m.tuan, trong = NG.danhSach(ML).filter(function (m) { return m.tuan === tuan; });
-    var roi = trong.filter(function (m) { return NGS.xong[m.id]; }).length;
-    h += '<button class="ng-link" data-go="ngmap"><b>Hành trình</b><span>Tuần ' + esc(tuan) + (TEN_TUAN[tuan] ? ': ' + TEN_TUAN[tuan] : '') + ' · đã học ' + roi + '/' + trong.length + '</span>' +
-      '<span class="ng-bar" aria-hidden="true"><i style="width:' + Math.round(roi / Math.max(1, trong.length) * 100) + '%"></i></span></button>';
-  }
+  else h += NHA.giua(t);
   h += '<button class="ng-link" data-act="tin"><b>Tin tuần này</b><span>Chính trị, kinh tế, crypto, AI, dạy Toán · tiếng Anh dễ</span></button>';
   h += nutBaiDo() + '<button class="ng-link" data-go="kho"><b>Kho luyện thêm</b><span>Thẻ câu, luyện nói, nhập vai, email, từ điển Toán</span></button>';
   v.innerHTML = h + canhBao();
+  NHA.chayVideo();
 }
 
 TIN.gan({ ve: function () { if (VIEW === 'tin') render(); }, tocDo: function () { return NGS.tocDo; }, ic: IC });
@@ -440,9 +452,10 @@ function renderSettings(v) {
     '<label class="set">Thẻ đã quen: ẩn câu mẫu, chỉ hiện tình huống<input type="checkbox" data-set="hideKnown"' + (S.set.hideKnown ? ' checked' : '') + '></label>' +
     '<label class="set">Hiện cả nội dung chưa duyệt (bản thử)<input type="checkbox" data-set="unrev"' + (S.set.unrev ? ' checked' : '') + '></label>' +
     '<label class="set">Thẻ mới mỗi buổi<select data-set="newPerDay" style="width:90px">' + [3, 5, 8].map(function (n) { return '<option' + (S.set.newPerDay === n ? ' selected' : '') + '>' + n + '</option>'; }).join('') + '</select></label>' +
-    '<label class="set">Giao diện<select data-set="theme" style="width:140px">' + [['light', 'Sáng'], ['dark', 'Tối']].map(function (o) { return '<option value="' + o[0] + '"' + (S.set.theme === o[0] ? ' selected' : '') + '>' + o[1] + '</option>'; }).join('') + '</select></label>' +
+    '<label class="set">Giao diện<select data-set="theme" style="width:140px">' + [['auto', 'Theo máy'], ['light', 'Sáng'], ['dark', 'Tối']].map(function (o) { return '<option value="' + o[0] + '"' + (S.set.theme === o[0] ? ' selected' : '') + '>' + o[1] + '</option>'; }).join('') + '</select></label>' +
     '<label class="set">Giọng đọc<select data-set="voice" style="width:200px"><option value="">Tự chọn giọng Mỹ</option>' + vs + '</select></label>' +
     '<h2>Buổi nghe 10 phút</h2>' +
+    '<label class="set">Mục tiêu mỗi ngày<select data-set="phut" style="width:120px">' + [5, 10, 15].map(function (n) { return '<option value="' + n + '"' + (S.set.phut === n ? ' selected' : '') + '>' + n + ' phút</option>'; }).join('') + '</select></label>' +
     '<label class="set">Tốc độ giọng phim<select data-nghe="tocDo" style="width:110px">' + [0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1].map(function (n) { return '<option value="' + n + '"' + (NGS.tocDo === n ? ' selected' : '') + '>' + String(n).replace('.', ',') + '×</option>'; }).join('') + '</select></label>' +
     '<label class="set">Gợi ý trước khi trả lời<select data-nghe="gocY" style="width:140px"><option value="1"' + (NGS.gocY !== 0 ? ' selected' : '') + '>Đủ 4 nấc</option><option value="0"' + (NGS.gocY === 0 ? ' selected' : '') + '>Chỉ 2 nấc</option></select></label>' +
     '<h2>Luyện nói</h2>' +
@@ -454,7 +467,12 @@ function renderSettings(v) {
     '<p class="th" style="margin-top:8px">File sao lưu chỉ có tiến độ (cả phần nghe) và câu Thầy thêm, không có dữ liệu ai khác.</p>' +
     '<h2>Xoá tiến độ</h2><button data-act="reset" style="color:var(--bad)">Xoá toàn bộ tiến độ trong máy</button>';
 }
-function applyTheme() { document.documentElement.setAttribute('data-theme', S.set.theme === 'dark' ? 'dark' : 'light'); }
+var MAY_TOI = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+function applyTheme() {
+  var toi = S.set.theme === 'dark' || (S.set.theme === 'auto' && MAY_TOI && MAY_TOI.matches);
+  document.documentElement.setAttribute('data-theme', toi ? 'dark' : 'light');
+}
+if (MAY_TOI && MAY_TOI.addEventListener) MAY_TOI.addEventListener('change', function () { applyTheme(); if (VIEW === 'home') render(); });
 
 // ---------- luyện nghe (giai đoạn 2) ----------
 // Tiến độ bài đang làm lưu ở S.ls = { mode, q: [id...], r: [kết quả từng mục đã làm] }; mục kế tiếp = r.length, nên tải lại vẫn tiếp được.
@@ -1155,6 +1173,10 @@ function act(a, b) {
   if (a === 'ngranh') { var br = baiHomNay(); if (!br || !br.m || VIEW !== 'home') return; go('ngranh'); RANH.mo(br.m); render(); return; }
   if (VIEW === 'ngranh' && a.indexOf('ra') === 0) { RANH.bam(a); return; }
   if (a === 'tin') { go('tin'); TIN.mo(); return; }
+  if (a === 'vydich') { NHA.dich(); render(); return; }
+  if (a === 'vynoi') { say(NHA.loiEn(), 'normal'); var vd = document.querySelector('.vy-video'); if (vd && vd.src) { vd.currentTime = 0; var pv = vd.play(); if (pv) pv.catch(function () {}); } return; }
+  if (a === 'mucphut') { S.set.phut = S.set.phut === 5 ? 10 : S.set.phut === 10 ? 15 : 5; save(); render(); return; }
+  if (a === 'ditiep') { if (Date.now() - lastAct < 500) return; go('home'); act('nghoc', b); return; }
   if (VIEW === 'tin' && a.indexOf('ti') === 0) { TIN.bam(a, b); return; }
   if (a === 'nghoc') {
     var bh = baiHomNay(); if (!bh || !bh.m || VIEW !== 'home') return;
@@ -1276,7 +1298,7 @@ function act(a, b) {
     case 'topen': stopVoice(); MATH.open = b.dataset.id; render(); break;
     case 'tback': stopVoice(); MATH.open = null; render(); break;
     case 'lopen': stopVoice(); LIB.open = b.dataset.id; render(); break;
-    case 'theme': S.set.theme = S.set.theme === 'dark' ? 'light' : 'dark'; save(); applyTheme(); render(); break;
+    case 'theme': S.set.theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'; save(); applyTheme(); render(); break;
     case 'lback': stopVoice(); LIB.open = null; render(); break;
     case 'addc': {
       var en = $('#ae').value.trim(), vi = $('#av').value.trim();
@@ -1333,7 +1355,7 @@ document.addEventListener('change', function (e) {
   } else if (t.dataset.nghe === 'tocDo' || t.dataset.nghe === 'gocY') {
     NGS[t.dataset.nghe] = Number(t.value); NGS = NG.lamSach(NGS); NG.luu(KHO_NGHE, NGS);
   } else if (t.dataset.set) {
-    var k = t.dataset.set, val = t.type === 'checkbox' ? t.checked : (k === 'newPerDay' ? parseInt(t.value, 10) : t.value);
+    var k = t.dataset.set, val = t.type === 'checkbox' ? t.checked : (k === 'newPerDay' || k === 'phut' ? parseInt(t.value, 10) : t.value);
     if (k === 'unrev' && val === false && (S.sp || S.ls) && !confirm('Tắt hiện nội dung chưa duyệt có thể làm bài nói/nghe đang dở không tiếp được (vì mọi nội dung mới đều chưa duyệt). Vẫn tắt?')) { t.checked = true; return; }
     S.set[k] = val; save(); applyTheme();
   }

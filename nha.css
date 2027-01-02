@@ -1,0 +1,52 @@
+/* nha.css - màn Hôm nay có cô Vy và màn cuối tập. Màu riêng của màn này, theo sáng/tối. */
+:root{--vy-acc:#7A1F2B;--vy-gold:#8A6414;--vy-soft:#F4E7E4;--vy-nen:#F5F0E4;--vy-bub:rgba(255,251,247,.93)}
+:root[data-theme="dark"]{--vy-acc:#A82E3F;--vy-gold:#E0B456;--vy-soft:#3A2626;--vy-nen:#2A201A;--vy-bub:rgba(34,25,22,.9)}
+
+.vy-hero{position:relative;height:392px;margin:calc(-20px) -18px 8px;background:var(--vy-nen);overflow:hidden}
+.vy-video{position:absolute;right:0;bottom:0;width:392px;height:392px;object-fit:cover;background:var(--vy-nen)}
+.vy-hero::after{content:"";position:absolute;inset:auto 0 0 0;height:56px;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+:root[data-theme="dark"] .vy-video{filter:brightness(.86)}
+:root[data-theme="dark"] .vy-hero{background:#CFCBC0;border-radius:0 0 28px 28px}
+@media (min-width:430px){.vy-video{-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%);mask-image:linear-gradient(90deg,transparent,#000 12%)}}
+.vy-bar{position:absolute;z-index:3;top:14px;left:14px;right:14px;display:flex;justify-content:space-between;align-items:center}
+.vy-chip{display:flex;align-items:center;gap:6px;background:rgba(15,10,10,.6);color:#fff;border-radius:99px;padding:6px 14px;font-size:.88rem}
+.vy-right{display:flex;align-items:center;gap:8px}
+.vy-right button{min-height:0;padding:0;box-shadow:none;border:0;border-radius:50%}
+.vy-right .vy-mode{width:40px;height:40px;background:rgba(15,10,10,.6);color:#fff}
+.vy-right .vy-ring{width:58px;height:58px;background:conic-gradient(#E0B456 0 var(--pc),rgba(90,70,60,.35) var(--pc));display:grid;place-items:center}
+.vy-ring i{width:49px;height:49px;border-radius:50%;background:rgba(15,10,10,.78);color:#fff;font-style:normal;font-size:.8rem;font-weight:700;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
+.vy-ring small{font-size:.62rem;font-weight:400}
+.vy-say{position:absolute;z-index:2;left:12px;top:108px;width:42%;max-width:190px;background:var(--vy-bub);border:1px solid var(--line);border-radius:20px 20px 4px 20px;padding:8px 12px 10px;box-shadow:0 8px 22px rgba(60,30,20,.16)}
+.vy-who{display:flex;justify-content:space-between;align-items:center}.vy-who b{color:var(--vy-acc);font-size:.95rem}
+:root[data-theme="dark"] .vy-who b{color:var(--vy-gold)}
+button.vy-snd{min-height:0;width:36px;height:36px;padding:0;border:0;border-radius:50%;background:var(--vy-soft);box-shadow:none}
+button.vy-loi{display:block;min-height:0;width:100%;padding:2px 0 0;border:0;background:transparent;box-shadow:none;text-align:left;font-weight:400}
+.vy-loi span{display:block;font-family:Cambria,"Times New Roman",serif;font-size:1.02rem;line-height:1.35}
+.vy-loi small{display:block;color:var(--mute);font-size:.72rem;margin-top:5px}
+.vy-loi em{display:block;font-style:normal;font-size:.88rem;line-height:1.4;margin-top:5px}
+.vy-ep{display:flex;gap:14px;align-items:center}.vy-ep img{width:92px;height:72px;object-fit:cover;border-radius:14px;flex:none}
+.vy-ep small{display:block;color:var(--vy-gold);font-weight:700;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase}
+.vy-ep h1{font-family:Cambria,"Times New Roman",serif;font-size:1.35rem;margin:2px 0 0}
+.vy-cta{display:flex;gap:10px;margin:12px 0}
+.vy-cta button.pri{flex:1;min-height:60px;background:var(--vy-acc);color:#fff;border-radius:18px;font-size:1.05rem}
+.vy-cta button.pri:hover{background:var(--vy-acc)}
+.vy-cta .vy-tay{flex:none;width:80px;min-height:60px;padding:4px;flex-direction:column;gap:2px;border:0;border-radius:18px;background:var(--vy-soft);font-size:.72rem}
+.vy-sec{margin:0 0 12px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:11px 14px 13px}
+.vy-row{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:.9rem}.vy-row span{font-size:.76rem;color:var(--mute);text-align:right}
+.vy-path{display:flex;justify-content:space-between;align-items:center;margin-top:10px;position:relative;gap:2px}
+.vy-path::before{content:"";position:absolute;left:12px;right:12px;top:50%;border-top:2px dashed var(--line)}
+.vy-st{position:relative;flex:none;width:31px;height:31px;border-radius:50%;background:var(--card);border:2px solid var(--line);display:grid;place-items:center;color:var(--mute);font-weight:700;font-size:.85rem}
+.vy-st.x{background:var(--vy-acc);border-color:var(--vy-acc);color:#fff}
+.vy-st.now{border:3px solid var(--vy-gold);box-shadow:0 0 0 4px rgba(224,180,86,.28)}.vy-st.now:not(.x){color:var(--ink)}
+.vy-st.gift{border-color:var(--vy-gold)}
+.vy-moc{height:6px;background:var(--line);border-radius:9px;margin:18px 4px 9px;position:relative}.vy-moc i{display:block;height:100%;background:var(--vy-gold);border-radius:9px}
+.vy-moc u{position:absolute;top:-10px;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:var(--card);border:2px solid var(--line);text-decoration:none;font-size:.7rem;font-weight:700;display:grid;place-items:center}
+.vy-moc u.got{background:var(--vy-gold);border-color:var(--vy-gold);color:var(--card)}
+.vy-lua{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px;margin:0 0 12px}
+.vy-lua b{display:block;font-size:3rem;line-height:1.2;animation:vy-lay 1.4s ease-in-out infinite}
+.vy-lua strong{display:block;font-size:1.3rem}.vy-lua span{color:var(--mute)}
+@keyframes vy-lay{50%{transform:scale(1.12) rotate(-4deg)}}
+@media (prefers-reduced-motion:reduce){.vy-lua b{animation:none}}
+.vy-qua{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:0 14px;margin:0 0 12px}
+.vy-qua summary{min-height:56px;display:flex;align-items:center;font-weight:700;cursor:pointer}
+.vy-qua img{display:block;width:100%;border-radius:14px;margin:0 0 10px}

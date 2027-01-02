@@ -349,11 +349,10 @@ function veNoi(d) {
 function veKetQua() {
   var k = B.kq, bai = B.bai;
   return CONFETTI() + '<div class="winhead">' + MS('cheer', 110) + '<h1>Xong ' + esc(bai.ten) + (/[?!.]$/.test(bai.ten) ? '' : '!') + '</h1></div>' +
-    '<div class="card"><p>Đúng <b>' + Math.round(k.diem * 100) + '%</b> · Chuỗi <b>' + k.chuoi + '</b> ngày · <b>' + NG.tongPhut(C.st()) + '</b> phút đã nghe</p>' +
+    '<div class="card"><p>Đúng <b>' + Math.round(k.diem * 100) + '%</b> · <b>' + NG.tongPhut(C.st()) + '</b> phút đã nghe</p>' +
     (k.chinh === 'cham' ? '<p class="th">Hai bài liền còn khó, bài sau phát chậm hơn và nghe thêm một lượt.</p>' : '') +
     (k.chinh === 'nhanh' ? '<p class="th">Ba bài liền rất tốt, bài sau nhanh hơn một chút và ít gợi ý hơn.</p>' : '') + '</div>' +
-    (bai.cauTreo ? '<div class="card"><p class="tag">Tập sau</p><p class="en">' + esc(bai.cauTreo) + '</p></div>' : '') +
-    '<button class="pri big" data-go="home">Về màn hình chính</button>';
+    NHA.cuoiTap(bai, k.chuoi);
 }
 function ve(v) {
   var dau = '<button class="ghost ng-back" data-go="home">← Hôm nay</button>';
