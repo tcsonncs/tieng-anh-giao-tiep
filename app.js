@@ -1173,8 +1173,8 @@ function act(a, b) {
   if (a === 'ngranh') { var br = baiHomNay(); if (!br || !br.m || VIEW !== 'home') return; go('ngranh'); RANH.mo(br.m); render(); return; }
   if (VIEW === 'ngranh' && a.indexOf('ra') === 0) { RANH.bam(a); return; }
   if (a === 'tin') { go('tin'); TIN.mo(); return; }
-  if (a === 'vydich') { NHA.dich(); render(); return; }
-  if (a === 'vynoi') { say(NHA.loiEn(), 'normal'); var vd = document.querySelector('.vy-video'); if (vd && vd.src) { vd.currentTime = 0; var pv = vd.play(); if (pv) pv.catch(function () {}); } return; }
+  if (a === 'vydich') { NHA.dich(); return; }
+  if (a === 'vynoi') { stopVoice(); NHA.noi(); return; }
   if (a === 'mucphut') { S.set.phut = S.set.phut === 5 ? 10 : S.set.phut === 10 ? 15 : 5; save(); render(); return; }
   if (a === 'ditiep') { if (Date.now() - lastAct < 500) return; go('home'); act('nghoc', b); return; }
   if (VIEW === 'tin' && a.indexOf('ti') === 0) { TIN.bam(a, b); return; }
