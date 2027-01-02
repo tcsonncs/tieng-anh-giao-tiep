@@ -178,9 +178,10 @@ function xao(a, hat) {
   for (i = a.length - 1; i > 0; i--) { h = Math.imul(h ^ (h >>> 13), 1274126177); j = (h >>> 0) % (i + 1); t = a[i]; a[i] = a[j]; a[j] = t; }
   return a;
 }
+function dapAnCua(q) { return q.kieu === 'dien' ? q.che : q.dapAn; }     // dạng điền từ: đáp án chính là từ bị che
 function phuongAn(q, i) {
   if (q.kieu === 'dem') return [q.dapAn - 1, q.dapAn, q.dapAn + 1].map(String);
-  return xao([q.dapAn].concat(q.nhieu), B.bai.id + ':' + i);
+  return xao([dapAnCua(q)].concat(q.nhieu), B.bai.id + ':' + i);
 }
 function cauGoiY() {       // câu dùng cho gợi ý ở lượt 2
   var l = B.bai.luot2;
@@ -228,7 +229,7 @@ function cheTu(cau_, tu) {
 function veBatAm(d) {
   var ds = B.bai.batAm, i = Math.min(d.i, ds.length - 1), q = ds[i], c = cau(B.bai, q.cau);
   var tl = d.tl['ba' + i], chon = tl == null ? null : d.tl['c' + i], pa = phuongAn(q, i);
-  var dap = pa.indexOf(String(q.dapAn));
+  var dap = pa.indexOf(String(dapAnCua(q)));
   var hoi = q.kieu === 'dem' ? 'Câu này có mấy từ?' : q.kieu === 'dien' ? 'Từ nào còn thiếu?' : (q.hoi || 'Thầy nghe thấy từ nào?');
   var h = '<div class="card"><p>Câu ' + (i + 1) + '/' + ds.length + '. <b>' + esc(hoi) + '</b></p><div class="row">' + nutNghe(q.cau, 'Nghe', 'pri') + nut('nbphat', IC('turtle') + ' Nghe chậm', '', ' data-k="' + q.cau + '" data-cham="1"') + '</div>';
   if (q.kieu === 'dien' && tl == null) h += '<p class="en" lang="en">' + cheTu(c.en, q.che) + '</p>';
@@ -397,7 +398,7 @@ function bam(a, b) {
     var i = Math.min(d.i, bai.batAm.length - 1), q = bai.batAm[i];
     if (d.tl['ba' + i] != null) return;
     var pa = phuongAn(q, i); if (!(k >= 0 && k < pa.length)) return;
-    d.tl['c' + i] = k; d.tl['ba' + i] = pa[k] === String(q.dapAn) ? 1 : 0;
+    d.tl['c' + i] = k; d.tl['ba' + i] = pa[k] === String(dapAnCua(q)) ? 1 : 0;
     if (!d.tl['ba' + i]) themOn(q.cau);
   } else if (d.buoc === 2 && a === 'nbdoan') {
     if (d.tl.d != null || !(k >= 0 && k < bai.doan.chon.length)) return; d.tl.d = k;
